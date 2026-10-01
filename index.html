@@ -5,24 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Primary Meta Tags -->
-  <title>AMLAACH (המלאך) — Software Engineer</title>
-  <meta name="title" content="AMLAACH (המלאך) — Software Engineer">
-  <meta name="description" content="Personal site of AMLAACH (המלאך) — software engineer working on algorithms, systems engineering, AI infrastructure, and high-performance computing.">
-  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, HDDE, Otzaria Semantic Search, חיפוש סמנטי לאוצריא, Just Music, Software Engineer, Algorithms, Systems, AI, Rust, Python, JavaScript">
+  <title>AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI</title>
+  <meta name="title" content="AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI">
+  <meta name="description" content="Personal engineering site of AMLAACH (המלאך) — software engineer specializing in Rust, zero-allocation systems, hybrid semantic search, and low-level performance optimization.">
+  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, HDDE, Otzaria Semantic Search, חיפוש סמנטי לאוצריא, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, Vector Search">
   <meta name="author" content="AMLAACH">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#0a0d12">
+  <meta name="google-site-verification" content="google4c6f85691547b7d9.html">
   <link rel="canonical" href="https://amlaach.github.io/personal-site/">
 
   <!-- Open Graph & Social Cards -->
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://amlaach.github.io/personal-site/">
   <meta property="og:title" content="AMLAACH (המלאך) — Software Engineer">
-  <meta property="og:description" content="Software engineer working on algorithms, systems engineering, and AI infrastructure.">
+  <meta property="og:description" content="Systems & performance engineer working on zero-allocation architectures, algorithms, and local AI retrieval.">
   <meta property="og:site_name" content="AMLAACH">
   <meta property="og:locale" content="he_IL">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
   <meta property="profile:username" content="AMLAACH">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AMLAACH (המלאך) — Software Engineer">
+  <meta name="twitter:description" content="Systems & performance engineer working on zero-allocation architectures, algorithms, and local AI retrieval.">
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
@@ -33,7 +38,7 @@
         "@type": "WebSite",
         "@id": "https://amlaach.github.io/personal-site/#website",
         "url": "https://amlaach.github.io/personal-site/",
-        "name": "AMLAACH Personal Site",
+        "name": "AMLAACH Portfolio",
         "inLanguage": ["he-IL", "en-US", "fr-FR"]
       },
       {
@@ -46,7 +51,33 @@
         "sameAs": [
           "https://github.com/AMLAACH",
           "https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A"
+        ],
+        "knowsAbout": [
+          "Rust",
+          "Python",
+          "Systems Engineering",
+          "High Performance Computing",
+          "Zero-Allocation Architecture",
+          "Vector Search & Embeddings",
+          "Local AI Inference",
+          "Algorithms"
         ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "HDDE",
+        "programmingLanguage": "Rust",
+        "description": "Zero-allocation hierarchical utility and decision engine for real-time systems",
+        "codeRepository": "https://github.com/Amlaach/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture",
+        "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "Otzaria Semantic Search",
+        "programmingLanguage": "Python",
+        "description": "Hybrid BM25 and vector semantic search engine for Hebrew rabbinic literature",
+        "codeRepository": "https://github.com/Otzaria/otzaria-semantic-search",
+        "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
       }
     ]
   }
@@ -58,193 +89,479 @@
   <!-- Fonts & Stylesheet -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Heebo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Skip-to-content link -->
   <a href="#main-content" class="skip-to-content" data-i18n="a11y.skip">לתוכן המרכזי</a>
 
-  <!-- Header Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#intro" class="brand">AMLAACH</a>
+  <!-- Computational grid background -->
+  <canvas id="grid-canvas" class="grid-bg" aria-hidden="true"></canvas>
 
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="#projects" data-i18n="nav.projects">פרויקטים</a>
-        <a href="#philosophy" data-i18n="nav.philosophy">איך אני חושב</a>
-        <a href="#tech" data-i18n="nav.tech">טכנולוגיות</a>
-        <a href="#contact" data-i18n="nav.contact">צור קשר</a>
+  <!-- Layer progress indicator -->
+  <aside class="layer-progress" aria-hidden="true">
+    <div class="progress-line"></div>
+    <ul class="layer-dots">
+      <li><a href="#intro" class="dot active" data-layer="01"></a></li>
+      <li><a href="#projects" class="dot" data-layer="02"></a></li>
+      <li><a href="#philosophy" class="dot" data-layer="03"></a></li>
+      <li><a href="#experiments" class="dot" data-layer="04"></a></li>
+      <li><a href="#tech" class="dot" data-layer="05"></a></li>
+      <li><a href="#contact" class="dot" data-layer="06"></a></li>
+    </ul>
+  </aside>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container-fluid">
+      <a href="#intro" class="brand" aria-label="AMLAACH Home">
+        <span class="brand-name">AMLAACH</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+        <a href="#projects" class="nav-item" data-i18n="nav.projects">פרויקטים</a>
+        <a href="#philosophy" class="nav-item" data-i18n="nav.philosophy">עקרונות ליבה</a>
+        <a href="#experiments" class="nav-item" data-i18n="nav.experiments">מחקר</a>
+        <a href="#tech" class="nav-item" data-i18n="nav.tech">טכנולוגיות</a>
+        <a href="#contact" class="nav-item" data-i18n="nav.contact">צור קשר</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-selector" id="lang-selector"></div>
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
-          <span class="theme-icon">◐</span>
+        <div class="lang-selector" id="lang-selector" role="group" aria-label="Language Selector"></div>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="החלפת ערכת נושא (בהיר/כהה)">
+          <span class="theme-icon" aria-hidden="true">◐</span>
         </button>
       </div>
     </div>
   </header>
 
   <!-- Main Content -->
-  <main id="main-content" class="container">
+  <main id="main-content">
     
-    <!-- Intro Section -->
-    <section class="section intro-section" id="intro">
-      <h1 class="name-title">AMLAACH</h1>
-      <p class="role-subtitle" data-i18n="intro.role">מהנדס תוכנה • אלגוריתמים, מערכות ו-AI</p>
-      <p class="bio-text" data-i18n="intro.bio">
-        מפתח תוכנה מישראל המתמקד בקוד ליבה, ביצועים ומערכות. עובד בעיקר עם Rust ו-Python על אלגוריתמים, תשתיות חיפוש סמנטי ומערכות ללא הקצאות זיכרון.
-      </p>
-      <div class="social-links">
-        <a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer">GitHub (@AMLAACH)</a>
-        <span class="sep">•</span>
-        <a href="https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer">מתמחים טופ (המלאך)</a>
-      </div>
-    </section>
-
-    <!-- How I Think / Philosophy -->
-    <section class="section" id="philosophy">
-      <h2 class="section-heading" data-i18n="phil.heading">איך אני חושב</h2>
-      <div class="philosophy-box">
-        <p data-i18n="phil.p1">
-          אני מרוכז בנושאים שקל להתעלם מהם בתוכנה: דפוס ניצול זיכרון, מורכבות אלגוריתמית, מקביליות, ניצול L1/L2 Cache והמחיר הנסתר של אבסטרקציות מיותרות.
-        </p>
-        <p data-i18n="phil.p2">
-          לפני שמוסיפים עוד שכבת אופטימיזציה או שרתים נוספים, עדיף להבין בדיוק מה מעכב את הקוד על החומרה הקיימת.
-        </p>
-      </div>
-    </section>
-
-    <!-- Featured Projects -->
-    <section class="section" id="projects">
-      <h2 class="section-heading" data-i18n="proj.heading">פרויקטים</h2>
-      <p class="section-subtext" data-i18n="proj.subtext">קוד ומערכות שפיתחתי</p>
-
-      <div class="projects-list">
-        <!-- Project 1: HDDE -->
-        <article class="project-item">
-          <div class="project-header">
-            <h3 class="project-name">HDDE</h3>
-            <span class="tag tag-featured" data-i18n="proj.flagship">פרויקט דגל</span>
-            <span class="tech-tag">Rust</span>
-            <span class="tech-tag">Systems</span>
+    <!-- SECTION 1: IDENTITY -->
+    <section class="system-section" id="intro">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">01</span>
+            <span class="layer-name">/ IDENTITY</span>
           </div>
-          <p class="project-desc" data-i18n="proj.hddeDesc">
-            מנוע החלטות ללא הקצאות זיכרון (Zero-allocation decision engine) עבור מערכות בעלות ביצועים קריטיים.
-          </p>
-          <div class="project-details">
-            <p><strong data-i18n="proj.lblWhy">למה בניתי את זה:</strong> <span data-i18n="proj.hddeWhy">ביטול מוחלט של הקצאות זיכרון ב-heap בזמן הערכת עצי החלטה דינמיים.</span></p>
-            <p><strong data-i18n="proj.lblHow">איך זה עובד:</strong> <span data-i18n="proj.hddeHow">ייצוג הצומתים בתוך חוצצי זיכרון שטוחים ורציפים (מבנה SoA/ECS) השומר על המידע ב-Cache ומכסח latency.</span></p>
+
+          <div class="hero-header">
+            <div class="status-pill">
+              <span class="status-indicator" aria-hidden="true"></span>
+              <span class="status-text" data-i18n="intro.status">זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה</span>
+            </div>
+
+            <h1 class="hero-title" id="hero-title">
+              AMLAACH 
+              <sup class="technical-annotation">[המלאך]</sup>
+            </h1>
+            
+            <p class="role-subtitle" data-i18n="intro.role">מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה</p>
+            
+            <div class="domain-labels">
+              <span class="tech-label">Algorithms</span>
+              <span class="tech-label">Systems</span>
+              <span class="tech-label">Performance</span>
+              <span class="tech-label">AI</span>
+            </div>
+
+            <p class="bio-text" data-i18n="intro.bio">
+              בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust ו-Python. מתמחה בתכנון מערכות ללא הקצאות זיכרון (Zero-Allocation), מנועי חיפוש סמנטי היברידיים והרצת מודלי שפה מקומיים על חומרה צרכנית ללא תלות בענן.
+            </p>
           </div>
-          <div class="project-links">
-            <a href="https://github.com/Amlaach/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="link-github">
-              <span data-i18n="proj.linkGithub">GitHub Repository</span> &rarr;
+
+          <!-- Actionable CTAs -->
+          <div class="hero-actions">
+            <a href="#projects" class="sys-btn sys-btn-primary" data-i18n="intro.ctaProjects">Explore Systems <span class="arr">&rarr;</span></a>
+            <a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer" class="sys-btn sys-btn-secondary" data-i18n="intro.githubLink">
+              GitHub Profile
             </a>
           </div>
-        </article>
+        </div>
 
-        <!-- Project 2: Otzaria Semantic Search -->
-        <article class="project-item">
-          <div class="project-header">
-            <h3 class="project-name">Otzaria Semantic Search</h3>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">AI / Vector Search</span>
+        <div class="section-visual">
+          <div id="system-map" class="system-map-container" aria-hidden="true">
+            <!-- Fallback content for no-JS -->
+            <noscript>
+              <div class="fallback-map">
+                <p>System Map (JavaScript Required)</p>
+              </div>
+            </noscript>
           </div>
-          <p class="project-desc" data-i18n="proj.otzariaDesc">
-            מנוע חיפוש סמנטי היברידי לספריית "אוצריא" המשלב חיפוש לקסיקלי BM25 והטמעות וקטוריות צפופות.
-          </p>
-          <div class="project-details">
-            <p><strong data-i18n="proj.lblWhy">למה בניתי את זה:</strong> <span data-i18n="proj.otzariaWhy">אפשרות לחיפוש עמוק לפי משמעות והקשר במאות אלפי טקסטים תורניים, ולא רק לפי התאמת מילים מדויקת.</span></p>
-            <p><strong data-i18n="proj.lblHow">איך זה עובד:</strong> <span data-i18n="proj.otzariaHow">שימוש במודל Qwen3 0.6B שעבר התאמה למורפולוגיה עברית, עם שליפה מהירה מעל 594K קישורים בלוקאלי על מחשב רגיל.</span></p>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Otzaria/otzaria-semantic-search" target="_blank" rel="noopener noreferrer" class="link-github">
-              <span data-i18n="proj.linkGithub">GitHub Repository</span> &rarr;
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 3: Just Music -->
-        <article class="project-item">
-          <div class="project-header">
-            <h3 class="project-name">Just Music</h3>
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">Audio</span>
-          </div>
-          <p class="project-desc" data-i18n="proj.jmDesc">
-            נגן אודיו קל משקל ומהיר במיוחד ללא פרימוורקים כבדים.
-          </p>
-          <div class="project-details">
-            <p><strong data-i18n="proj.lblWhy">למה בניתי את זה:</strong> <span data-i18n="proj.jmWhy">נגן מוזיקה שנגלל ונפתח כהרף עין, מבוסס Web Audio API טהור וצריכת זיכרון אפסית.</span></p>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Amlaach/just-music" target="_blank" rel="noopener noreferrer" class="link-github">
-              <span data-i18n="proj.linkGithub">GitHub Repository</span> &rarr;
-            </a>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- Active Research & Experiments -->
-    <section class="section" id="experiments">
-      <h2 class="section-heading" data-i18n="exp.heading">מחקר וניסויים</h2>
-      <ul class="simple-list">
-        <li><strong data-i18n="exp.t1">הרצת AI על CPU:</strong> <span data-i18n="exp.i1">וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון להרצה מהירה של מודלים מקומיים על מעבדים ביתיים.</span></li>
-        <li><strong data-i18n="exp.t2">רוחב פס ב-MoE:</strong> <span data-i18n="exp.i2">חקירת צווארי בקבוק ב-RAM בעת החלפה דינמית של משקולות מומחים ברשתות Mixture-of-Experts.</span></li>
-        <li><strong data-i18n="exp.t3">חיפוש וקטורי בעברית:</strong> <span data-i18n="exp.i3">בדיקת טוקנייזרים מורפולוגיים והטמעות מקוונטזות (INT4/INT8) עבור עברית.</span></li>
-        <li><strong data-i18n="exp.t4">מבני נתונים ללא הקצאות:</strong> <span data-i18n="exp.i4">תכנון Arena allocators ו-Slab buffers ב-Rust לביצוע דטרמיניסטי.</span></li>
-      </ul>
-    </section>
+    <!-- SECTION 2: SYSTEMS -->
+    <section class="system-section" id="projects">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">02</span>
+            <span class="layer-name">/ SYSTEMS</span>
+          </div>
 
-    <!-- Tech Stack -->
-    <section class="section" id="tech">
-      <h2 class="section-heading" data-i18n="tech.heading">טכנולוגיות</h2>
-      <div class="tech-list">
-        <p><strong data-i18n="tech.lblCore">שפות וליבה:</strong> Rust, Python, JavaScript, HTML5/CSS3</p>
-        <p><strong data-i18n="tech.lblFields">תחומים:</strong> Algorithms, Systems Engineering, Vector Search, AI/ML, Security, Reverse Engineering</p>
+          <!-- Project 1: HDDE -->
+          <article class="sys-module project-featured" id="project-hdde">
+            <div class="module-header">
+              <div class="module-title-wrap">
+                <h3 class="module-title">HDDE</h3>
+                <span class="module-cat">DECISION ENGINE</span>
+              </div>
+              <div class="module-tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Zero-Allocation</span>
+                <span class="tech-tag">ECS/SoA</span>
+                <span class="tech-tag">Deterministic</span>
+              </div>
+            </div>
+            
+            <p class="module-desc" data-i18n="proj.hddeDesc">
+              מנוע החלטות דינמי ללא הקצאות זיכרון (Zero-allocation hierarchical utility & decision engine) המיועד למערכות זמן-אמת בעלות ביצועים קריטיים.
+            </p>
+            
+            <div class="sys-specs-grid">
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
+                <p class="node-val" data-i18n="proj.hddeWhy">ביטול מוחלט של הקצאות זיכרון דינמיות ב-Heap ומניעת פיצול זיכרון בזמן הערכת עצי החלטה.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
+                <p class="node-val" data-i18n="proj.hddeHow">ייצוג הצומתים בחוצצי זיכרון רציפים (מבנה SoA/ECS) השומר על המידע ב-L1/L2 Cache ומצמצם Latency.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
+                <p class="node-val" data-i18n="proj.hddeOutcome">0 הקצאות בנתיב הריצה הקריטי (Hot Path), תזמון דטרמיניסטי ועמידה בעומסים ללא GC pauses.</p>
+              </div>
+            </div>
+
+            <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
+
+            <a href="https://github.com/Amlaach/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+          </article>
+
+          <!-- Project 2: Otzaria Semantic Search -->
+          <article class="sys-module" id="project-otzaria">
+            <div class="module-header">
+              <div class="module-title-wrap">
+                <h3 class="module-title">Otzaria Semantic Search</h3>
+                <span class="module-cat">SEARCH ENGINE</span>
+              </div>
+              <div class="module-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">AI & Vector Search</span>
+                <span class="tech-tag">BM25 Hybrid</span>
+                <span class="tech-tag">Hebrew NLP</span>
+              </div>
+            </div>
+            
+            <p class="module-desc" data-i18n="proj.otzariaDesc">
+              מנוע חיפוש סמנטי היברידי לספריית "אוצריא" המשלב התאמה לקסיקלית מדויקת (BM25) עם הטמעות וקטוריות צפופות (Dense Embeddings).
+            </p>
+            
+            <div class="sys-specs-grid">
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
+                <p class="node-val" data-i18n="proj.otzariaWhy">אפשרות לחיפוש עמוק לפי משמעות והקשר במאות אלפי טקסטים תורניים, היכן שחיפוש מילים רגיל נכשל.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
+                <p class="node-val" data-i18n="proj.otzariaHow">שימוש במודל Qwen3 0.6B שעבר התאמה למורפולוגיה עברית, עם איחוד תוצאות מבוסס Reciprocal Rank Fusion.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
+                <p class="node-val" data-i18n="proj.otzariaOutcome">שליפה מהירה מעל 594,000 קישורים באופן מקומי לחלוטין (On-device) על מחשב אישי רגיל ללא GPU.</p>
+              </div>
+            </div>
+
+            <div class="project-diagram" id="diagram-otzaria" data-diagram="otzaria" aria-hidden="true"></div>
+
+            <a href="https://github.com/Otzaria/otzaria-semantic-search" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+          </article>
+
+          <!-- Project 3: Just Music -->
+          <article class="sys-module" id="project-jm">
+            <div class="module-header">
+              <div class="module-title-wrap">
+                <h3 class="module-title">Just Music</h3>
+                <span class="module-cat">AUDIO ENGINE</span>
+              </div>
+              <div class="module-tags">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Web Audio API</span>
+                <span class="tech-tag">Vanilla</span>
+              </div>
+            </div>
+            
+            <p class="module-desc" data-i18n="proj.jmDesc">
+              נגן אודיו קל משקל ומהיר במיוחד הבנוי על תקני רשת טהורים ללא פרימוורקים כבדים או חבילות צד-שלישי.
+            </p>
+            
+            <div class="sys-specs-grid">
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
+                <p class="node-val" data-i18n="proj.jmWhy">נגני אודיו מודרניים סובלים מ-Bloat של 50MB-100MB של פרימוורקים עבור משימת ניגון בסיסית.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
+                <p class="node-val" data-i18n="proj.jmHow">מימוש מבוסס Web Audio API ישיר ב-Vanilla JS ללא תלות בספריות חיצוניות ועם ניהול זיכרון הדוק.</p>
+              </div>
+              <div class="spec-node">
+                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
+                <p class="node-val" data-i18n="proj.jmOutcome">פתיחה וטעינה מיידית (< 50ms), צריכת RAM אפסית וניגון שמע נטול השהיות.</p>
+              </div>
+            </div>
+
+            <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
+
+            <a href="https://github.com/Amlaach/just-music" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+          </article>
+
+        </div>
       </div>
     </section>
 
-    <!-- Contact Form (GitHub Issues Prefill) -->
-    <section class="section" id="contact">
-      <h2 class="section-heading" data-i18n="contact.heading">שליחת הודעה</h2>
-      <p class="section-subtext" data-i18n="contact.subtext">ניתן לשלוח הודעה ישירות דרך GitHub Issue.</p>
-      
-      <form id="contact-form" class="contact-form">
-        <div class="form-group">
-          <label for="contact-name" data-i18n="contact.labelName">שם</label>
-          <input type="text" id="contact-name" class="form-control" placeholder="שם השולח" required data-i18n-placeholder="contact.phName">
+    <!-- SECTION 3: THINKING -->
+    <section class="system-section" id="philosophy">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">03</span>
+            <span class="layer-name">/ THINKING</span>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-module">
+              <div class="principle-meta">
+                <span class="sys-icon">CPU</span>
+                <span class="sys-anno">L1 &rarr; L2 &rarr; RAM</span>
+              </div>
+              <h3 class="principle-title" data-i18n="phil.p1Title">חומרה קודמת לאבסטרקציה</h3>
+              <p class="principle-desc" data-i18n="phil.p1Desc">
+                אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול L1/L2 Cache, וקטוריזציה ומחיר ה-Context Switching. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.
+              </p>
+            </div>
+
+            <div class="principle-module">
+              <div class="principle-meta">
+                <span class="sys-icon">MEM</span>
+                <span class="sys-anno">ARENA / SoA</span>
+              </div>
+              <h3 class="principle-title" data-i18n="phil.p2Title">דטרמיניזם וניהול זיכרון</h3>
+              <p class="principle-desc" data-i18n="phil.p2Desc">
+                במערכות ביצועים, הקצאות ב-Heap הן חוב טכני שמביא לפיצול זיכרון והשהיות בלתי צפויות. תכנון בעזרת Arena Allocators, SoA וחוצצים רציפים מאפשר תזמון מובטח וביצועים יציבים תחת עומס.
+              </p>
+            </div>
+
+            <div class="principle-module">
+              <div class="principle-meta">
+                <span class="sys-icon">SYS</span>
+                <span class="sys-anno">NO_BLOAT</span>
+              </div>
+              <h3 class="principle-title" data-i18n="phil.p3Title">פשטות רדיקלית (Zero Slop)</h3>
+              <p class="principle-desc" data-i18n="phil.p3Desc">
+                כל תלות חיצונית וכל שכבת הפשטה חייבות להצדיק את קיומן מדי יום. קוד נקי, ממוקד ומדויק מייצר פחות שטח פנים לתקלות, קל יותר לאימות ומחזיק מעמד לאורך שנים.
+              </p>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="form-group">
-          <label for="contact-title" data-i18n="contact.labelTitle">כותרת</label>
-          <input type="text" id="contact-title" class="form-control" placeholder="כותרת ההודעה" required data-i18n-placeholder="contact.phTitle">
+    <!-- SECTION 4: RESEARCH -->
+    <section class="system-section" id="experiments">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">04</span>
+            <span class="layer-name">/ RESEARCH</span>
+          </div>
+
+          <div class="research-lab-grid">
+            <div class="lab-module">
+              <div class="lab-header">
+                <span class="active-pulse"></span>
+                <h3 class="lab-title" data-i18n="exp.t1">הרצת AI על מעבדי CPU</h3>
+              </div>
+              <p class="lab-desc" data-i18n="exp.i1">וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-GPU ייעודי.</p>
+              <div class="signal-tags">
+                <span class="sig-tag">AVX2</span><span class="sig-tag">LLM</span>
+              </div>
+            </div>
+
+            <div class="lab-module">
+              <div class="lab-header">
+                <span class="active-pulse"></span>
+                <h3 class="lab-title" data-i18n="exp.t2">רוחב פס ב-MoE</h3>
+              </div>
+              <p class="lab-desc" data-i18n="exp.i2">חקירת צווארי בקבוק ב-RAM בעת החלפה דינמית של משקולות מומחים ברשתות Mixture-of-Experts ואופטימיזציית Cache Locality.</p>
+              <div class="signal-tags">
+                <span class="sig-tag">RAM</span><span class="sig-tag">Cache Locality</span>
+              </div>
+            </div>
+
+            <div class="lab-module">
+              <div class="lab-header">
+                <span class="active-pulse"></span>
+                <h3 class="lab-title" data-i18n="exp.t3">חיפוש וקטורי בעברית</h3>
+              </div>
+              <p class="lab-desc" data-i18n="exp.i3">בדיקת טוקנייזרים מורפולוגיים ייעודיים לעברית והטמעות מקוונטזות (INT4/INT8) לשליפה מדויקת ממאגרי טקסט היסטוריים ותורניים.</p>
+              <div class="signal-tags">
+                <span class="sig-tag">INT4/8</span><span class="sig-tag">NLP</span>
+              </div>
+            </div>
+
+            <div class="lab-module">
+              <div class="lab-header">
+                <span class="active-pulse"></span>
+                <h3 class="lab-title" data-i18n="exp.t4">מבני נתונים ללא הקצאות</h3>
+              </div>
+              <p class="lab-desc" data-i18n="exp.i4">תכנון ומימוש של Arena Allocators ו-Slab Buffers ב-Rust לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (Garbage Collector).</p>
+              <div class="signal-tags">
+                <span class="sig-tag">Arena</span><span class="sig-tag">Zero-GC</span>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="form-group">
-          <label for="contact-message" data-i18n="contact.labelMessage">הודעה</label>
-          <textarea id="contact-message" class="form-control" rows="4" placeholder="תוכן ההודעה..." required data-i18n-placeholder="contact.phMessage"></textarea>
+    <!-- SECTION 5: CAPABILITIES -->
+    <section class="system-section" id="tech">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">05</span>
+            <span class="layer-name">/ CAPABILITIES</span>
+          </div>
+
+          <div class="capabilities-matrix">
+            <div class="cap-layer">
+              <div class="cap-layer-name" data-i18n="tech.lblCore">Languages</div>
+              <div class="cap-chips">
+                <span class="cap-chip">Rust</span>
+                <span class="cap-chip">Python</span>
+                <span class="cap-chip">JavaScript (ES6+)</span>
+                <span class="cap-chip">C / C++ Primitives</span>
+                <span class="cap-chip">HTML5 / CSS3</span>
+              </div>
+            </div>
+
+            <div class="cap-layer">
+              <div class="cap-layer-name" data-i18n="tech.lblSystems">Systems</div>
+              <div class="cap-chips">
+                <span class="cap-chip cap-focus">Zero-Allocation</span>
+                <span class="cap-chip cap-focus">SoA / ECS</span>
+                <span class="cap-chip">L1/L2 Cache Locality</span>
+                <span class="cap-chip">SIMD (AVX2/NEON)</span>
+                <span class="cap-chip">Concurrency & Threads</span>
+              </div>
+            </div>
+
+            <div class="cap-layer">
+              <div class="cap-layer-name" data-i18n="tech.lblAi">Search/AI</div>
+              <div class="cap-chips">
+                <span class="cap-chip cap-focus">Vector Embeddings</span>
+                <span class="cap-chip">Hybrid BM25 + Dense</span>
+                <span class="cap-chip">Model Quantization (INT4/INT8)</span>
+                <span class="cap-chip">Local On-Device Inference</span>
+                <span class="cap-chip">Hebrew NLP</span>
+              </div>
+            </div>
+
+            <div class="cap-layer">
+              <div class="cap-layer-name" data-i18n="tech.lblTooling">Security/Tooling</div>
+              <div class="cap-chips">
+                <span class="cap-chip">Git / GitHub Actions</span>
+                <span class="cap-chip">Cargo & Toolchain</span>
+                <span class="cap-chip">Profiling & Benchmarking</span>
+                <span class="cap-chip">Linux / Windows Internals</span>
+                <span class="cap-chip">Web Audio API</span>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <button type="submit" class="btn-submit">
-          <span data-i18n="contact.btn">פתיחת Issue ב-GitHub</span> &rarr;
-        </button>
+    <!-- SECTION 6: CHANNEL -->
+    <section class="system-section" id="contact">
+      <div class="container layout-grid">
+        <div class="section-content">
+          <div class="layer-label">
+            <span class="layer-num">06</span>
+            <span class="layer-name">/ CHANNEL</span>
+          </div>
 
-        <p class="form-note" data-i18n="contact.note">
-          הטופס יפתח את GitHub עם ההודעה מוכנה לשליחה.
-        </p>
-      </form>
+          <div class="contact-system-layout">
+            <div class="channel-form-box">
+              <div class="channel-header">
+                <h3 class="channel-title" data-i18n="contact.formTitle">שליחת פנייה ישירה</h3>
+                <span class="channel-status" data-i18n="contact.formBadge">GitHub Issue Prefill</span>
+              </div>
+              
+              <form id="contact-form" class="sys-form">
+                <div class="sys-form-group">
+                  <label for="contact-name" data-i18n="contact.labelName">שם / כינוי</label>
+                  <input type="text" id="contact-name" class="sys-input" placeholder="שם השולח או הארגון" required data-i18n-placeholder="contact.phName">
+                </div>
+
+                <div class="sys-form-group">
+                  <label for="contact-title" data-i18n="contact.labelTitle">נושא הפנייה</label>
+                  <input type="text" id="contact-title" class="sys-input" placeholder="למשל: הזדמנות תעסוקה / ייעוץ במערכות Rust / פרויקט" required data-i18n-placeholder="contact.phTitle">
+                </div>
+
+                <div class="sys-form-group">
+                  <label for="contact-message" data-i18n="contact.labelMessage">תוכן ההודעה</label>
+                  <textarea id="contact-message" class="sys-input sys-textarea" rows="4" placeholder="תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת..." required data-i18n-placeholder="contact.phMessage"></textarea>
+                </div>
+
+                <button type="submit" class="sys-btn sys-btn-primary">
+                  <span data-i18n="contact.btn">המשך לפתיחת פנייה ב-GitHub</span>
+                </button>
+              </form>
+            </div>
+
+            <div class="channel-sidebar">
+              <div class="sys-info-block">
+                <h4 class="sys-info-title" data-i18n="contact.infoTitle">זמינות וזמן תגובה</h4>
+                <div class="sys-status">
+                  <span class="pulse-dot"></span>
+                  <span data-i18n="contact.statusText">מענה תוך 24–48 שעות בימי עבודה</span>
+                </div>
+                <p class="sys-info-desc" data-i18n="contact.infoText">
+                  כל פנייה נקראת ישירות. מתאים לפניות בנושאי הצעות עבודה במערכות ליבה, ייעוץ לביצועים, או שיתופי פעולה טכנולוגיים.
+                </p>
+              </div>
+
+              <div class="sys-info-block">
+                <h4 class="sys-info-title" data-i18n="contact.channelsTitle">ערוצים נוספים</h4>
+                <ul class="sys-links-list">
+                  <li><a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer">GitHub Profile &rarr;</a></li>
+                  <li><a href="https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer">מתמחים טופ (@המלאך) &rarr;</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
+  <!-- Site Footer -->
+  <footer class="system-footer">
     <div class="container footer-inner">
-      <span>&copy; <span id="year"></span> AMLAACH</span>
-      <a href="#intro" class="top-link" data-i18n="footer.top">↑ למעלה</a>
+      <div class="footer-copy">
+        <span class="sys-copyright">SYS_COPYRIGHT &copy; <span id="year">2026</span> AMLAACH</span>
+        <span class="footer-tagline" data-i18n="footer.tagline">הנדסת מערכות, ביצועים וקוד פתוח.</span>
+      </div>
+      <a href="#intro" class="top-link" id="back-to-top" data-i18n="footer.top">↑ חזרה לראש הדף</a>
     </div>
   </footer>
 
