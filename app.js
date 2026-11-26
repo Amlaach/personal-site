@@ -760,13 +760,23 @@
       
       const text = document.createElementNS(svgNS, 'text');
       text.setAttribute('x', n.x);
-      text.setAttribute('y', n.y + n.r + 15);
+      text.setAttribute('y', n.y + n.r + 17);
       text.setAttribute('text-anchor', 'middle');
       text.setAttribute('fill', 'currentColor');
-      text.setAttribute('font-size', n.isCenter ? '14px' : '10px');
+      text.setAttribute('font-size', n.isCenter ? '16px' : '13px');
+      text.setAttribute('font-weight', '600');
       text.setAttribute('font-family', 'monospace');
       text.textContent = n.label;
       
+      if (n.link) {
+        const hitArea = document.createElementNS(svgNS, 'circle');
+        hitArea.setAttribute('cx', n.x);
+        hitArea.setAttribute('cy', n.y);
+        hitArea.setAttribute('r', '26');
+        hitArea.setAttribute('fill', 'transparent');
+        g.appendChild(hitArea);
+      }
+
       g.appendChild(circle);
       g.appendChild(text);
       nodesGroup.appendChild(g);
