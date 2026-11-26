@@ -31,23 +31,9 @@
       'intro.status': 'זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה',
       'intro.role': 'מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה',
       'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust ו-Python. מתמחה בתכנון מערכות ללא הקצאות זיכרון (Zero-Allocation), מנועי חיפוש סמנטי היברידיים והרצת מודלי שפה מקומיים על חומרה צרכנית ללא תלות בענן.',
-      'intro.ctaProjects': 'סקירת פרויקטים וקוד ↓',
-      'intro.ctaContact': 'יצירת קשר ישירה',
+      'intro.ctaProjects': 'סקירת פרויקטים וקוד',
       'intro.githubLink': 'פרופיל GitHub',
 
-      'pillar.zeroAlloc.title': 'Zero-Allocation Systems',
-      'pillar.zeroAlloc.desc': 'ארכיטקטורות מבוססות SoA/ECS לביטול הקצאות ב-Heap ומניעת השהיות בלתי צפויות.',
-      'pillar.localAi.title': 'AI & Local Retrieval',
-      'pillar.localAi.desc': 'חיפוש היברידי (BM25 + Dense Vectors) ואינדוקס מקומי של מעל 594,000 רשומות ללא GPU.',
-      'pillar.hardware.title': 'Hardware-First Code',
-      'pillar.hardware.desc': 'ניצול ישיר של L1/L2 Cache, וקטוריזציית SIMD ומניעת שכבות הפשטה (bloat) מיותרות.',
-
-      'proj.heading': 'פרויקטים נבחרים',
-      'proj.badge': 'מערכות ליבה וקוד',
-      'proj.subtext': 'קוד ומערכות שפיתחתי — ביצועים, דטרמיניזם וחיפוש סמנטי',
-      'proj.flagship': 'פרויקט דגל',
-      'proj.tagProduction': 'Production',
-      'proj.tagTool': 'Zero Dependency',
       'proj.lblWhy': 'אתגר ארכיטקטוני',
       'proj.lblHow': 'פתרון הנדסי',
       'proj.lblOutcome': 'תוצאה בביצועים',
@@ -68,9 +54,6 @@
       'proj.jmHow': 'מימוש מבוסס Web Audio API ישיר ב-Vanilla JS ללא תלות בספריות חיצוניות ועם ניהול זיכרון הדוק.',
       'proj.jmOutcome': 'פתיחה וטעינה מיידית (< 50ms), צריכת RAM אפסית וניגון שמע נטול השהיות.',
 
-      'phil.heading': 'עקרונות הנדסיים',
-      'phil.badge': 'איך אני חושב',
-      'phil.subtext': 'עקרונות מנחים בתכנון מערכות, אופטימיזציה וכתיבת קוד ליבה',
       'phil.p1Title': 'חומרה קודמת לאבסטרקציה',
       'phil.p1Desc': 'אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול L1/L2 Cache, וקטוריזציה ומחיר ה-Context Switching. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.',
       'phil.p2Title': 'דטרמיניזם וניהול זיכרון',
@@ -78,9 +61,6 @@
       'phil.p3Title': 'פשטות רדיקלית (Zero Slop)',
       'phil.p3Desc': 'כל תלות חיצונית וכל שכבת הפשטה חייבות להצדיק את קיומן מדי יום. קוד נקי, ממוקד ומדויק מייצר פחות שטח פנים לתקלות, קל יותר לאימות ומחזיק מעמד לאורך שנים.',
 
-      'exp.heading': 'מחקר וניסויים פעילים',
-      'exp.badge': 'R&D',
-      'exp.subtext': 'חקירה מעשית של אלגוריתמים, ביצועי חומרה ומבני נתונים',
       'exp.t1': 'הרצת AI על מעבדי CPU',
       'exp.i1': 'וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-GPU ייעודי.',
       'exp.t2': 'רוחב פס ב-MoE',
@@ -90,20 +70,13 @@
       'exp.t4': 'מבני נתונים ללא הקצאות',
       'exp.i4': 'תכנון ומימוש של Arena Allocators ו-Slab Buffers ב-Rust לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (Garbage Collector).',
 
-      'tech.heading': 'ארגז כלים טכנולוגי',
-      'tech.badge': 'Stack',
-      'tech.subtext': 'טכנולוגיות, שפות ותחומי התמחות מעשיים',
       'tech.lblCore': 'שפות וליבה',
       'tech.lblSystems': 'מערכות וביצועים',
       'tech.lblAi': 'AI וחיפוש סמנטי',
       'tech.lblTooling': 'אבחון וסביבה',
 
-      'contact.heading': 'יצירת קשר ושיתוף פעולה',
-      'contact.badge': 'Get in Touch',
-      'contact.subtext': 'פתוח להצעות עבודה במערכות ליבה, אתגרי ביצועים וייעוץ ארכיטקטוני',
       'contact.formTitle': 'שליחת פנייה ישירה',
       'contact.formBadge': 'GitHub Issue Prefill',
-      'contact.formDesc': 'מלאו את הפרטים מטה. לחיצה על הכפתור תפתח עמוד פנייה מסודר ב-GitHub עם התוכן מוכן לשליחה.',
       'contact.labelName': 'שם / כינוי',
       'contact.phName': 'שם השולח או הארגון',
       'contact.labelTitle': 'נושא הפנייה',
@@ -111,7 +84,6 @@
       'contact.labelMessage': 'תוכן ההודעה',
       'contact.phMessage': 'תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת...',
       'contact.btn': 'המשך לפתיחת פנייה ב-GitHub',
-      'contact.note': 'הטופס אינו שומר מידע בשרת צד-שלישי — הנתונים מועברים ישירות לדפדפן שלכם לפתיחת ה-Issue.',
       'contact.infoTitle': 'זמינות וזמן תגובה',
       'contact.statusText': 'מענה תוך 24–48 שעות בימי עבודה',
       'contact.infoText': 'כל פנייה נקראת ישירות. מתאים לפניות בנושאי הצעות עבודה במערכות ליבה, ייעוץ לביצועים, או שיתופי פעולה טכנולוגיים.',
@@ -135,23 +107,9 @@
       'intro.status': 'Available for systems engineering, performance challenges & architecture',
       'intro.role': 'Software Engineer • Systems, Algorithms & High Performance',
       'intro.bio': 'Building deterministic, high-performance systems in Rust and Python. Specializing in zero-allocation memory architectures, hybrid semantic search engines, and efficient on-device AI inference without cloud dependencies.',
-      'intro.ctaProjects': 'Explore Projects & Code ↓',
-      'intro.ctaContact': 'Get in Touch',
+      'intro.ctaProjects': 'Explore Projects & Code',
       'intro.githubLink': 'GitHub Profile',
 
-      'pillar.zeroAlloc.title': 'Zero-Allocation Systems',
-      'pillar.zeroAlloc.desc': 'SoA / ECS patterns eliminating heap allocations and unpredictable latency in real-time execution.',
-      'pillar.localAi.title': 'AI & Local Retrieval',
-      'pillar.localAi.desc': 'Hybrid search (BM25 + Dense Vectors) indexing 594K+ items locally on consumer CPUs without GPU.',
-      'pillar.hardware.title': 'Hardware-First Code',
-      'pillar.hardware.desc': 'Direct L1/L2 cache locality, SIMD vectorization, and eliminating redundant abstraction bloat.',
-
-      'proj.heading': 'Featured Projects',
-      'proj.badge': 'Core Systems & Code',
-      'proj.subtext': 'Open-source systems and architectures I have designed and built',
-      'proj.flagship': 'Flagship Project',
-      'proj.tagProduction': 'Production',
-      'proj.tagTool': 'Zero Dependency',
       'proj.lblWhy': 'Architectural Challenge',
       'proj.lblHow': 'Engineering Solution',
       'proj.lblOutcome': 'Performance Outcome',
@@ -172,9 +130,6 @@
       'proj.jmHow': 'Direct Web Audio API implementation in vanilla JS with zero third-party packages and tight memory management.',
       'proj.jmOutcome': 'Instant cold start (< 50ms), near-zero RAM footprint, and completely stutter-free audio streaming.',
 
-      'phil.heading': 'Engineering Philosophy',
-      'phil.badge': 'How I Think',
-      'phil.subtext': 'Guiding principles in system design, optimization, and low-level code',
       'phil.p1Title': 'Hardware Precedes Abstraction',
       'phil.p1Desc': 'I care about the details that are easy to overlook: memory access patterns, L1/L2 cache locality, SIMD utilization, and context-switching overhead. Before throwing more servers or abstraction layers at a problem, understand exactly why code stalls on bare metal.',
       'phil.p2Title': 'Deterministic Memory Management',
@@ -182,9 +137,6 @@
       'phil.p3Title': 'Radical Simplicity (Zero Slop)',
       'phil.p3Desc': 'Every external dependency and abstraction layer must justify its weight daily. Focused, minimal code has smaller failure surface, is easier to formally audit, and reliably lasts for years.',
 
-      'exp.heading': 'Active Research & Experiments',
-      'exp.badge': 'R&D',
-      'exp.subtext': 'Hands-on exploration of algorithms, hardware limits, and data structures',
       'exp.t1': 'CPU AI Inference & SIMD',
       'exp.i1': 'SIMD (AVX2/NEON) vectorization and memory layouts to run quantized local language models fast on consumer CPUs without dedicated GPUs.',
       'exp.t2': 'MoE Memory Bandwidth',
@@ -194,20 +146,13 @@
       'exp.t4': 'Zero-Allocation Data Structures',
       'exp.i4': 'Designing Arena allocators and slab buffers in Rust for deterministic runtime behavior without garbage collection overhead.',
 
-      'tech.heading': 'Technical Tooling',
-      'tech.badge': 'Stack',
-      'tech.subtext': 'Core languages, systems primitives, and specialized domains',
       'tech.lblCore': 'Languages & Core',
       'tech.lblSystems': 'Systems & Architecture',
       'tech.lblAi': 'AI & Semantic Search',
       'tech.lblTooling': 'Diagnostics & Environment',
 
-      'contact.heading': 'Contact & Collaboration',
-      'contact.badge': 'Get in Touch',
-      'contact.subtext': 'Open to core systems engineering roles, high-performance consulting, and architecture reviews',
       'contact.formTitle': 'Direct Contact Inquiry',
       'contact.formBadge': 'GitHub Issue Prefill',
-      'contact.formDesc': 'Fill out the details below. Clicking submit will open a structured GitHub Issue ready to review and send.',
       'contact.labelName': 'Name / Handle',
       'contact.phName': 'Your name or organization',
       'contact.labelTitle': 'Subject',
@@ -215,7 +160,6 @@
       'contact.labelMessage': 'Message Content',
       'contact.phMessage': 'Describe the project scope, technical challenge, or opportunity...',
       'contact.btn': 'Proceed to Open Issue on GitHub',
-      'contact.note': 'This form stores no data on third-party servers — your input is processed locally to pre-populate the GitHub Issue.',
       'contact.infoTitle': 'Availability & Response',
       'contact.statusText': 'Response within 24–48 hours on business days',
       'contact.infoText': 'Every inquiry is read directly. Ideal for inquiries regarding systems engineering positions, performance consulting, or open-source collaboration.',
@@ -239,23 +183,9 @@
       'intro.status': 'Disponible pour missions d\'ingénierie système, performance & architecture',
       'intro.role': 'Ingénieur Logiciel • Systèmes, Algorithmes & Haute Performance',
       'intro.bio': 'Conception de systèmes déterministes et haute performance en Rust et Python. Spécialisé dans les architectures mémoire zéro allocation, les moteurs de recherche sémantique hybrides et l\'inférence IA locale sur matériel grand public.',
-      'intro.ctaProjects': 'Explorer les projets ↓',
-      'intro.ctaContact': 'Me contacter',
+      'intro.ctaProjects': 'Explorer les projets',
       'intro.githubLink': 'Profil GitHub',
 
-      'pillar.zeroAlloc.title': 'Systèmes Zéro Allocation',
-      'pillar.zeroAlloc.desc': 'Structures SoA / ECS éliminant l\'allocation dynamique sur le tas et les temps de pause imprévisibles.',
-      'pillar.localAi.title': 'IA & Recherche Locale',
-      'pillar.localAi.desc': 'Recherche hybride (BM25 + Vecteurs denses) indexant plus de 594 000 références en local sur CPU.',
-      'pillar.hardware.title': 'Code Axé Matériel',
-      'pillar.hardware.desc': 'Localité de cache L1/L2, vectorisation SIMD et suppression de l\'abstraction superflue.',
-
-      'proj.heading': 'Projets Sélectionnés',
-      'proj.badge': 'Systèmes & Code',
-      'proj.subtext': 'Code et architectures open source conçus et développés',
-      'proj.flagship': 'Projet Phare',
-      'proj.tagProduction': 'Production',
-      'proj.tagTool': 'Zéro Dépendance',
       'proj.lblWhy': 'Défi Architectural',
       'proj.lblHow': 'Solution Ingénierie',
       'proj.lblOutcome': 'Résultat Performance',
@@ -276,9 +206,6 @@
       'proj.jmHow': 'Implémentation directe Web Audio API en Vanilla JS sans dépendance tierce et avec gestion stricte de la mémoire.',
       'proj.jmOutcome': 'Démarrage instantané (< 50ms), empreinte RAM minime et streaming audio sans aucune saccade.',
 
-      'phil.heading': 'Principes d\'Ingénierie',
-      'phil.badge': 'Ma Vision',
-      'phil.subtext': 'Principes directeurs dans la conception système et le code bas niveau',
       'phil.p1Title': 'Le Matériel Précède l\'Abstraction',
       'phil.p1Desc': 'Je me focalise sur les points critiques : accès mémoire, cache L1/L2, vectorisation SIMD et coût du changement de contexte. Avant d\'ajouter des serveurs ou des couches d\'abstraction, il faut comprendre précisément où le code bute sur le matériel.',
       'phil.p2Title': 'Gestion Déterministe de la Mémoire',
@@ -286,9 +213,6 @@
       'phil.p3Title': 'Simplicité Radicale (Zéro Slop)',
       'phil.p3Desc': 'Chaque dépendance externe et chaque niveau d\'abstraction doivent justifier leur présence. Un code sobre et ciblé offre une surface d\'erreurs réduite et reste pérenne dans le temps.',
 
-      'exp.heading': 'Recherche & Expérimentations',
-      'exp.badge': 'R&D',
-      'exp.subtext': 'Exploration pratique des algorithmes et des limites du matériel',
       'exp.t1': 'Inférence IA sur CPU & SIMD',
       'exp.i1': 'Vectorisation SIMD (AVX2/NEON) et agencement mémoire pour exécuter des modèles quantifiés sur processeurs standards sans GPU dédié.',
       'exp.t2': 'Bande Passante RAM en MoE',
@@ -298,20 +222,13 @@
       'exp.t4': 'Structures Zéro Allocation',
       'exp.i4': 'Conception d\'allocateurs Arena et de buffers Slab en Rust pour un comportement déterministe sans ramasse-miettes.',
 
-      'tech.heading': 'Boîte à Outils Technique',
-      'tech.badge': 'Stack',
-      'tech.subtext': 'Langages, concepts système et environnements de travail',
       'tech.lblCore': 'Langages & Cœur',
       'tech.lblSystems': 'Systèmes & Architecture',
       'tech.lblAi': 'IA & Recherche Sémantique',
       'tech.lblTooling': 'Outils & Environnement',
 
-      'contact.heading': 'Contact & Collaboration',
-      'contact.badge': 'Get in Touch',
-      'contact.subtext': 'Ouvert aux opportunités en ingénierie système, optimisation de performance et revue d\'architecture',
       'contact.formTitle': 'Envoyer un Message Direct',
       'contact.formBadge': 'GitHub Issue Prefill',
-      'contact.formDesc': 'Remplissez le formulaire ci-dessous. Le bouton préparera un Issue GitHub structuré prêt à être envoyé.',
       'contact.labelName': 'Nom / Pseudo',
       'contact.phName': 'Votre nom ou organisation',
       'contact.labelTitle': 'Objet',
@@ -319,7 +236,6 @@
       'contact.labelMessage': 'Message',
       'contact.phMessage': 'Décrivez le projet, le défi technique ou l\'opportunité...',
       'contact.btn': 'Continuer vers GitHub Issue',
-      'contact.note': 'Ce formulaire ne stocke aucune donnée sur un serveur tiers — le traitement est entièrement local.',
       'contact.infoTitle': 'Disponibilité & Réponses',
       'contact.statusText': 'Réponse sous 24 à 48 heures ouvrées',
       'contact.infoText': 'Chaque message est lu personnellement. Idéal pour échanger sur des projets systèmes, de l\'optimisation de code ou de l\'open source.',
@@ -388,7 +304,7 @@
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       if (translations[lang] && translations[lang][key]) {
-        el.innerHTML = translations[lang][key];
+        el.textContent = translations[lang][key];
       }
     });
 
@@ -415,11 +331,20 @@
     }
   }
 
+  let redrawStaticGrid = null;
+
   function setTheme(theme) {
     currentTheme = theme;
     localStorage.setItem('amlaach_theme', theme);
     document.documentElement.setAttribute('data-theme', theme);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', theme === 'dark' ? '#060a12' : '#eef2f7');
+    }
     updateThemeToggleUI(theme);
+    if (typeof redrawStaticGrid === 'function') {
+      redrawStaticGrid();
+    }
   }
 
   // --------------------------------------------------------------------------
@@ -429,30 +354,41 @@
     const canvas = document.getElementById('grid-canvas');
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
-    
-    let width, height;
+    if (!ctx) return;
+
+    let width, height, dpr;
     let nodes = [];
     let connections = [];
-    let prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let prefersReducedMotion = motionQuery.matches;
+    let rafId = null;
+
+    function isAnimated() {
+      return !prefersReducedMotion && width >= 768;
+    }
+
     function resize() {
       width = window.innerWidth;
       height = window.innerHeight;
-      canvas.width = width;
-      canvas.height = height;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       initNodes();
+      renderFrame(performance.now());
+      syncLoop();
     }
-    
+
     function initNodes() {
       nodes = [];
       connections = [];
       const spacing = width < 480 ? 100 : (width < 768 ? 80 : 60);
       const cols = Math.ceil(width / spacing);
       const rows = Math.ceil(height / spacing);
-      
-      for(let i=0; i<=cols; i++) {
-        for(let j=0; j<=rows; j++) {
-          if(Math.random() > 0.7) {
+
+      for (let i = 0; i <= cols; i++) {
+        for (let j = 0; j <= rows; j++) {
+          if (Math.random() > 0.7) {
             nodes.push({
               x: i * spacing,
               y: j * spacing,
@@ -463,84 +399,112 @@
           }
         }
       }
-      
+
       const numConnections = width < 768 ? 0 : 3;
-      for(let i=0; i<numConnections; i++) {
-        if(nodes.length > 2) {
-          let n1 = nodes[Math.floor(Math.random() * nodes.length)];
-          let n2 = nodes[Math.floor(Math.random() * nodes.length)];
-          connections.push({ n1, n2, progress: 0, length: Math.hypot(n1.x - n2.x, n1.y - n2.y) });
+      for (let i = 0; i < numConnections; i++) {
+        if (nodes.length > 2) {
+          const n1 = nodes[Math.floor(Math.random() * nodes.length)];
+          const n2 = nodes[Math.floor(Math.random() * nodes.length)];
+          connections.push({ n1, n2, progress: 0 });
         }
       }
     }
-    
+
     let lastTime = 0;
     const fpsInterval = 1000 / 20; // 20fps
-    
-    function draw(time) {
-      requestAnimationFrame(draw);
-      if(time - lastTime < fpsInterval) return;
-      lastTime = time - (time % fpsInterval);
-      
+
+    function renderFrame(time) {
       ctx.clearRect(0, 0, width, height);
-      
+
       const spacing = width < 480 ? 100 : (width < 768 ? 80 : 60);
-      const isMobile = width < 768;
-      const animate = !prefersReducedMotion && !isMobile;
-      
+      const animate = isAnimated();
+
       const gridColor = currentTheme === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.05)';
-      const accentColor = currentTheme === 'dark' ? 'rgba(100,180,255,0.8)' : 'rgba(0,100,200,0.8)';
-      
+      const accentRgb = currentTheme === 'dark' ? '100,180,255' : '0,100,200';
+      const accentColor = `rgba(${accentRgb},0.8)`;
+
       ctx.strokeStyle = gridColor;
       ctx.lineWidth = 0.5;
       ctx.beginPath();
-      for(let x=0; x<=width; x+=spacing) {
+      for (let x = 0; x <= width; x += spacing) {
         ctx.moveTo(x, 0); ctx.lineTo(x, height);
       }
-      for(let y=0; y<=height; y+=spacing) {
+      for (let y = 0; y <= height; y += spacing) {
         ctx.moveTo(0, y); ctx.lineTo(width, y);
       }
       ctx.stroke();
-      
+
       nodes.forEach(n => {
         let op = n.baseOpacity;
         if (animate && n.active) {
           op = n.baseOpacity + Math.sin(time / 1000 + n.pulsePhase) * 0.07;
         }
-        ctx.fillStyle = currentTheme === 'dark' ? `rgba(255,255,255,${op})` : `rgba(0,0,0,${op})`;
-        if (n.active) {
-          ctx.fillStyle = accentColor.replace('0.8', (op * 2).toString());
-        }
+        ctx.fillStyle = n.active
+          ? `rgba(${accentRgb},${(op * 2).toFixed(3)})`
+          : (currentTheme === 'dark' ? `rgba(255,255,255,${op})` : `rgba(0,0,0,${op})`);
         ctx.beginPath();
         ctx.arc(n.x, n.y, 2, 0, Math.PI * 2);
         ctx.fill();
       });
-      
-      if(animate) {
+
+      if (animate) {
         connections.forEach(c => {
           ctx.strokeStyle = gridColor;
           ctx.beginPath();
           ctx.moveTo(c.n1.x, c.n1.y);
           ctx.lineTo(c.n2.x, c.n2.y);
           ctx.stroke();
-          
+
           c.progress += (fpsInterval / 8000); // 8 seconds to travel
           if (c.progress > 1) c.progress = 0;
-          
-          let px = c.n1.x + (c.n2.x - c.n1.x) * c.progress;
-          let py = c.n1.y + (c.n2.y - c.n1.y) * c.progress;
-          
+
+          const px = c.n1.x + (c.n2.x - c.n1.x) * c.progress;
+          const py = c.n1.y + (c.n2.y - c.n1.y) * c.progress;
+
           ctx.fillStyle = accentColor;
           ctx.beginPath();
-          ctx.arc(px, py, 1.5, 0, Math.PI*2);
+          ctx.arc(px, py, 1.5, 0, Math.PI * 2);
           ctx.fill();
         });
       }
     }
-    
+
+    function draw(time) {
+      if (!isAnimated()) {
+        rafId = null;
+        return;
+      }
+      rafId = requestAnimationFrame(draw);
+      if (time - lastTime < fpsInterval) return;
+      lastTime = time - (time % fpsInterval);
+      renderFrame(time);
+    }
+
+    function syncLoop() {
+      if (isAnimated() && rafId === null) {
+        rafId = requestAnimationFrame(draw);
+      } else if (!isAnimated() && rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
+
+    redrawStaticGrid = () => {
+      if (!isAnimated()) {
+        renderFrame(performance.now());
+      }
+    };
+
+    if (motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', (e) => {
+        prefersReducedMotion = e.matches;
+        renderFrame(performance.now());
+        syncLoop();
+      });
+    }
+
     window.addEventListener('resize', resize);
     resize();
-    requestAnimationFrame(draw);
   }
 
   // --------------------------------------------------------------------------
@@ -549,10 +513,7 @@
   function initSystemMap() {
     const container = document.getElementById('system-map');
     if (!container) return;
-    
-    const isMobile = window.innerWidth < 768;
-    if (isMobile) return; // Wait for resize or rely on CSS hiding
-    
+
     const svgNS = "http://www.w3.org/2000/svg";
     const svg = document.createElementNS(svgNS, 'svg');
     svg.setAttribute('width', '100%');
@@ -642,33 +603,42 @@
       g.appendChild(text);
       nodesGroup.appendChild(g);
       
-      g.addEventListener('mouseenter', () => {
-        circle.setAttribute('fill', 'var(--accent-color, #007acc)');
-        circle.setAttribute('fill-opacity', '1');
+      const highlightNode = (active) => {
+        circle.setAttribute('fill', active ? 'var(--accent, #38bdf8)' : 'currentColor');
+        circle.setAttribute('fill-opacity', active ? '1' : '0.8');
         Array.from(linesGroup.children).forEach(line => {
           if (line.dataset.source === n.id || line.dataset.target === n.id) {
-            line.setAttribute('stroke', 'var(--accent-color, #007acc)');
-            line.setAttribute('stroke-opacity', '0.8');
+            line.setAttribute('stroke', active ? 'var(--accent, #38bdf8)' : 'currentColor');
+            line.setAttribute('stroke-opacity', active ? '0.8' : '0.2');
           }
         });
-      });
-      g.addEventListener('mouseleave', () => {
-        circle.setAttribute('fill', 'currentColor');
-        circle.setAttribute('fill-opacity', '0.8');
-        Array.from(linesGroup.children).forEach(line => {
-          if (line.dataset.source === n.id || line.dataset.target === n.id) {
-            line.setAttribute('stroke', 'currentColor');
-            line.setAttribute('stroke-opacity', '0.2');
-          }
-        });
-      });
-      
+      };
+
+      g.addEventListener('mouseenter', () => highlightNode(true));
+      g.addEventListener('mouseleave', () => highlightNode(false));
+
       if (n.link) {
-        g.addEventListener('click', (e) => {
-          e.preventDefault();
+        const navigate = () => {
           const targetSection = document.querySelector(n.link);
           if (targetSection) {
             targetSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        };
+
+        g.classList.add('system-map-node');
+        g.setAttribute('tabindex', '0');
+        g.setAttribute('role', 'link');
+        g.setAttribute('aria-label', `Jump to ${n.label}`);
+        g.addEventListener('focus', () => highlightNode(true));
+        g.addEventListener('blur', () => highlightNode(false));
+        g.addEventListener('click', (e) => {
+          e.preventDefault();
+          navigate();
+        });
+        g.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            navigate();
           }
         });
       }
@@ -689,9 +659,19 @@
   function initScrollSpy() {
     const navLinks = document.querySelectorAll('.nav-links .nav-item');
     const sections = document.querySelectorAll('main section[id]');
-    const layerDots = document.querySelectorAll('.layer-progress .dot, .layer-progress .layer-item');
+    const layerDots = document.querySelectorAll('.layer-progress .dot');
 
     if (!('IntersectionObserver' in window) || sections.length === 0) return;
+
+    function setActiveSection(currentId) {
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+      });
+      layerDots.forEach(item => {
+        const target = item.getAttribute('href') ? item.getAttribute('href').replace('#', '') : '';
+        item.classList.toggle('active', target === currentId);
+      });
+    }
 
     const observerOptions = {
       root: null,
@@ -702,28 +682,19 @@
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          const currentId = entry.target.getAttribute('id');
-          navLinks.forEach(link => {
-            const href = link.getAttribute('href');
-            if (href === `#${currentId}`) {
-              link.classList.add('active');
-            } else {
-              link.classList.remove('active');
-            }
-          });
-          layerDots.forEach(item => {
-            const target = item.getAttribute('data-target') || (item.getAttribute('href') ? item.getAttribute('href').replace('#', '') : '');
-            if (target === currentId) {
-              item.classList.add('active');
-            } else {
-              item.classList.remove('active');
-            }
-          });
+          setActiveSection(entry.target.getAttribute('id'));
         }
       });
     }, observerOptions);
 
     sections.forEach(section => observer.observe(section));
+
+    const lastSectionId = sections[sections.length - 1].getAttribute('id');
+    window.addEventListener('scroll', () => {
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        setActiveSection(lastSectionId);
+      }
+    }, { passive: true });
   }
 
   // --------------------------------------------------------------------------
@@ -736,7 +707,9 @@
       sections.forEach(s => s.classList.add('visible'));
       return;
     }
-    
+
+    document.documentElement.classList.add('js-anim');
+
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -744,8 +717,8 @@
           obs.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.1 });
-    
+    }, { threshold: 0.08 });
+
     sections.forEach(s => {
       observer.observe(s);
     });
@@ -843,7 +816,7 @@
         messageContent
       ].join('\n');
 
-      const githubUrl = `https://github.com/Amlaach/personal-site/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+      const githubUrl = `https://github.com/AMLAACH/personal-site/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
 
       window.open(githubUrl, '_blank', 'noopener,noreferrer');
     });

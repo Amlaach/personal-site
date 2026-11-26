@@ -11,8 +11,7 @@
   <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, HDDE, Otzaria Semantic Search, חיפוש סמנטי לאוצריא, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, Vector Search">
   <meta name="author" content="AMLAACH">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0a0d12">
-  <meta name="google-site-verification" content="google4c6f85691547b7d9.html">
+  <meta name="theme-color" content="#060a12">
   <link rel="canonical" href="https://amlaach.github.io/personal-site/">
 
   <!-- Open Graph & Social Cards -->
@@ -68,7 +67,7 @@
         "name": "HDDE",
         "programmingLanguage": "Rust",
         "description": "Zero-allocation hierarchical utility and decision engine for real-time systems",
-        "codeRepository": "https://github.com/Amlaach/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture",
+        "codeRepository": "https://github.com/AMLAACH/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture",
         "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
       },
       {
@@ -91,7 +90,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Heebo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=2.0.1">
+  <!-- Prevent theme/direction flash before DOMContentLoaded -->
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem('amlaach_lang');
+        if (lang === 'en' || lang === 'fr' || lang === 'he') {
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+        }
+        var theme = localStorage.getItem('amlaach_theme');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css?v=2.0.2">
 </head>
 <body>
 
@@ -177,7 +193,10 @@
 
           <!-- Actionable CTAs -->
           <div class="hero-actions">
-            <a href="#projects" class="sys-btn sys-btn-primary" data-i18n="intro.ctaProjects">Explore Systems <span class="arr">&rarr;</span></a>
+            <a href="#projects" class="sys-btn sys-btn-primary">
+              <span data-i18n="intro.ctaProjects">Explore Systems</span>
+              <span class="arr" aria-hidden="true">&rarr;</span>
+            </a>
             <a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer" class="sys-btn sys-btn-secondary" data-i18n="intro.githubLink">
               GitHub Profile
             </a>
@@ -185,7 +204,7 @@
         </div>
 
         <div class="section-visual">
-          <div id="system-map" class="system-map-container" aria-hidden="true">
+          <div id="system-map" class="system-map-container">
             <!-- Fallback content for no-JS -->
             <noscript>
               <div class="fallback-map">
@@ -210,7 +229,7 @@
           <article class="sys-module project-featured" id="project-hdde">
             <div class="module-header">
               <div class="module-title-wrap">
-                <h3 class="module-title">HDDE</h3>
+                <h2 class="module-title">HDDE</h2>
                 <span class="module-cat">DECISION ENGINE</span>
               </div>
               <div class="module-tags">
@@ -242,14 +261,17 @@
 
             <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
 
-            <a href="https://github.com/Amlaach/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+            <a href="https://github.com/AMLAACH/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="sys-link">
+              <span data-i18n="proj.linkGithub">View System in GitHub</span>
+              <span class="arr" aria-hidden="true">&rarr;</span>
+            </a>
           </article>
 
           <!-- Project 2: Otzaria Semantic Search -->
           <article class="sys-module" id="project-otzaria">
             <div class="module-header">
               <div class="module-title-wrap">
-                <h3 class="module-title">Otzaria Semantic Search</h3>
+                <h2 class="module-title">Otzaria Semantic Search</h2>
                 <span class="module-cat">SEARCH ENGINE</span>
               </div>
               <div class="module-tags">
@@ -281,14 +303,17 @@
 
             <div class="project-diagram" id="diagram-otzaria" data-diagram="otzaria" aria-hidden="true"></div>
 
-            <a href="https://github.com/Otzaria/otzaria-semantic-search" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+            <a href="https://github.com/Otzaria/otzaria-semantic-search" target="_blank" rel="noopener noreferrer" class="sys-link">
+              <span data-i18n="proj.linkGithub">View System in GitHub</span>
+              <span class="arr" aria-hidden="true">&rarr;</span>
+            </a>
           </article>
 
           <!-- Project 3: Just Music -->
           <article class="sys-module" id="project-jm">
             <div class="module-header">
               <div class="module-title-wrap">
-                <h3 class="module-title">Just Music</h3>
+                <h2 class="module-title">Just Music</h2>
                 <span class="module-cat">AUDIO ENGINE</span>
               </div>
               <div class="module-tags">
@@ -319,7 +344,10 @@
 
             <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
 
-            <a href="https://github.com/Amlaach/just-music" target="_blank" rel="noopener noreferrer" class="sys-link" data-i18n="proj.linkGithub">View System in GitHub &rarr;</a>
+            <a href="https://github.com/AMLAACH/just-music" target="_blank" rel="noopener noreferrer" class="sys-link">
+              <span data-i18n="proj.linkGithub">View System in GitHub</span>
+              <span class="arr" aria-hidden="true">&rarr;</span>
+            </a>
           </article>
 
         </div>
@@ -341,7 +369,7 @@
                 <span class="sys-icon">CPU</span>
                 <span class="sys-anno">L1 &rarr; L2 &rarr; RAM</span>
               </div>
-              <h3 class="principle-title" data-i18n="phil.p1Title">חומרה קודמת לאבסטרקציה</h3>
+              <h2 class="principle-title" data-i18n="phil.p1Title">חומרה קודמת לאבסטרקציה</h2>
               <p class="principle-desc" data-i18n="phil.p1Desc">
                 אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול L1/L2 Cache, וקטוריזציה ומחיר ה-Context Switching. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.
               </p>
@@ -352,7 +380,7 @@
                 <span class="sys-icon">MEM</span>
                 <span class="sys-anno">ARENA / SoA</span>
               </div>
-              <h3 class="principle-title" data-i18n="phil.p2Title">דטרמיניזם וניהול זיכרון</h3>
+              <h2 class="principle-title" data-i18n="phil.p2Title">דטרמיניזם וניהול זיכרון</h2>
               <p class="principle-desc" data-i18n="phil.p2Desc">
                 במערכות ביצועים, הקצאות ב-Heap הן חוב טכני שמביא לפיצול זיכרון והשהיות בלתי צפויות. תכנון בעזרת Arena Allocators, SoA וחוצצים רציפים מאפשר תזמון מובטח וביצועים יציבים תחת עומס.
               </p>
@@ -363,7 +391,7 @@
                 <span class="sys-icon">SYS</span>
                 <span class="sys-anno">NO_BLOAT</span>
               </div>
-              <h3 class="principle-title" data-i18n="phil.p3Title">פשטות רדיקלית (Zero Slop)</h3>
+              <h2 class="principle-title" data-i18n="phil.p3Title">פשטות רדיקלית (Zero Slop)</h2>
               <p class="principle-desc" data-i18n="phil.p3Desc">
                 כל תלות חיצונית וכל שכבת הפשטה חייבות להצדיק את קיומן מדי יום. קוד נקי, ממוקד ומדויק מייצר פחות שטח פנים לתקלות, קל יותר לאימות ומחזיק מעמד לאורך שנים.
               </p>
@@ -386,7 +414,7 @@
             <div class="lab-module">
               <div class="lab-header">
                 <span class="active-pulse"></span>
-                <h3 class="lab-title" data-i18n="exp.t1">הרצת AI על מעבדי CPU</h3>
+                <h2 class="lab-title" data-i18n="exp.t1">הרצת AI על מעבדי CPU</h2>
               </div>
               <p class="lab-desc" data-i18n="exp.i1">וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-GPU ייעודי.</p>
               <div class="signal-tags">
@@ -397,7 +425,7 @@
             <div class="lab-module">
               <div class="lab-header">
                 <span class="active-pulse"></span>
-                <h3 class="lab-title" data-i18n="exp.t2">רוחב פס ב-MoE</h3>
+                <h2 class="lab-title" data-i18n="exp.t2">רוחב פס ב-MoE</h2>
               </div>
               <p class="lab-desc" data-i18n="exp.i2">חקירת צווארי בקבוק ב-RAM בעת החלפה דינמית של משקולות מומחים ברשתות Mixture-of-Experts ואופטימיזציית Cache Locality.</p>
               <div class="signal-tags">
@@ -408,7 +436,7 @@
             <div class="lab-module">
               <div class="lab-header">
                 <span class="active-pulse"></span>
-                <h3 class="lab-title" data-i18n="exp.t3">חיפוש וקטורי בעברית</h3>
+                <h2 class="lab-title" data-i18n="exp.t3">חיפוש וקטורי בעברית</h2>
               </div>
               <p class="lab-desc" data-i18n="exp.i3">בדיקת טוקנייזרים מורפולוגיים ייעודיים לעברית והטמעות מקוונטזות (INT4/INT8) לשליפה מדויקת ממאגרי טקסט היסטוריים ותורניים.</p>
               <div class="signal-tags">
@@ -419,7 +447,7 @@
             <div class="lab-module">
               <div class="lab-header">
                 <span class="active-pulse"></span>
-                <h3 class="lab-title" data-i18n="exp.t4">מבני נתונים ללא הקצאות</h3>
+                <h2 class="lab-title" data-i18n="exp.t4">מבני נתונים ללא הקצאות</h2>
               </div>
               <p class="lab-desc" data-i18n="exp.i4">תכנון ומימוש של Arena Allocators ו-Slab Buffers ב-Rust לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (Garbage Collector).</p>
               <div class="signal-tags">
@@ -501,7 +529,7 @@
           <div class="contact-system-layout">
             <div class="channel-form-box">
               <div class="channel-header">
-                <h3 class="channel-title" data-i18n="contact.formTitle">שליחת פנייה ישירה</h3>
+                <h2 class="channel-title" data-i18n="contact.formTitle">שליחת פנייה ישירה</h2>
                 <span class="channel-status" data-i18n="contact.formBadge">GitHub Issue Prefill</span>
               </div>
               
@@ -529,7 +557,7 @@
 
             <div class="channel-sidebar">
               <div class="sys-info-block">
-                <h4 class="sys-info-title" data-i18n="contact.infoTitle">זמינות וזמן תגובה</h4>
+                <h3 class="sys-info-title" data-i18n="contact.infoTitle">זמינות וזמן תגובה</h3>
                 <div class="sys-status">
                   <span class="pulse-dot"></span>
                   <span data-i18n="contact.statusText">מענה תוך 24–48 שעות בימי עבודה</span>
@@ -540,7 +568,7 @@
               </div>
 
               <div class="sys-info-block">
-                <h4 class="sys-info-title" data-i18n="contact.channelsTitle">ערוצים נוספים</h4>
+                <h3 class="sys-info-title" data-i18n="contact.channelsTitle">ערוצים נוספים</h3>
                 <ul class="sys-links-list">
                   <li><a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer">GitHub Profile &rarr;</a></li>
                   <li><a href="https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer">מתמחים טופ (@המלאך) &rarr;</a></li>
@@ -565,6 +593,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=2.0.1"></script>
+  <script src="app.js?v=2.0.2"></script>
 </body>
 </html>

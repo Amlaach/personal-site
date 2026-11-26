@@ -476,8 +476,17 @@ main {
   padding-block: var(--space-64);
   position: relative;
   border-bottom: 1px solid var(--border-subtle);
-  opacity: 0.96;
-  transition: opacity var(--transition-slow);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.js-anim .system-section {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.js-anim .system-section.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .system-section:last-of-type {
@@ -692,12 +701,19 @@ main {
   transform: scaleX(-1);
 }
 
-.sys-btn:hover .arr {
+.sys-btn:hover .arr,
+.sys-link:hover .arr {
   transform: translateX(4px);
 }
 
-[dir="rtl"] .sys-btn:hover .arr {
+[dir="rtl"] .sys-btn:hover .arr,
+[dir="rtl"] .sys-link:hover .arr {
   transform: scaleX(-1) translateX(4px);
+}
+
+.system-map-node:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 /* System Map Visualization Container */
@@ -772,15 +788,8 @@ main {
   width: 4px;
   height: 100%;
   background: var(--accent);
-  border-top-left-radius: var(--radius-lg);
-  border-bottom-left-radius: var(--radius-lg);
-}
-
-[dir="rtl"] .sys-module.project-featured::before {
-  border-top-left-radius: 0;
-  border-bottom-left-radius: 0;
-  border-top-right-radius: var(--radius-lg);
-  border-bottom-right-radius: var(--radius-lg);
+  border-start-start-radius: var(--radius-lg);
+  border-end-start-radius: var(--radius-lg);
 }
 
 .module-header {
