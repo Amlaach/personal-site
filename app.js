@@ -30,29 +30,67 @@
 
       'intro.status': 'זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה',
       'intro.role': 'מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה',
-      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust ו-Python. מתמחה בתכנון מערכות ללא הקצאות זיכרון (Zero-Allocation), מנועי חיפוש סמנטי היברידיים והרצת מודלי שפה מקומיים על חומרה צרכנית ללא תלות בענן.',
+      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), פורנזיקת Git והקשחת מערכות.',
       'intro.ctaProjects': 'סקירת פרויקטים וקוד',
       'intro.githubLink': 'פרופיל GitHub',
 
-      'proj.lblWhy': 'אתגר ארכיטקטוני',
-      'proj.lblHow': 'פתרון הנדסי',
-      'proj.lblOutcome': 'תוצאה בביצועים',
+      'void.journeyLabel': 'יש לי 14 שניות. תדהים אותי.',
+      'void.journeySub': 'חוויה שקטה — מומלץ לא למצמץ',
+      'void.skipLabel': 'אין לי זמן. ישר לתוצאות.',
+      'void.skipSub': 'דילוג ישיר לפרויקטים וליצירת קשר',
+
+      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.filterAll': 'ALL [05]',
+      'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'צפייה במאגר הקוד ב-GitHub',
+      'proj.inquireBtn': 'פתיחת ערוץ בנושא המערכת →',
+      'proj.inquireShort': 'ערוץ ישיר →',
+      'proj.lblPipeline': 'PIPELINE',
+      'proj.lblMemory': 'MEMORY MODEL',
+      'proj.lblEngine': 'EXHUMATION',
+      'proj.lblSecurity': 'SECURITY & CI',
+      'proj.lblIsolation': 'ISOLATION',
+      'proj.lblInvariant': 'ALLOWLIST GUARD',
 
-      'proj.hddeDesc': 'מנוע החלטות דינמי ללא הקצאות זיכרון (Zero-allocation hierarchical utility & decision engine) המיועד למערכות זמן-אמת בעלות ביצועים קריטיים.',
-      'proj.hddeWhy': 'ביטול מוחלט של הקצאות זיכרון דינמיות ב-Heap ומניעת פיצול זיכרון בזמן הערכת עצי החלטה.',
-      'proj.hddeHow': 'ייצוג הצומתים בחוצצי זיכרון רציפים (מבנה SoA/ECS) השומר על המידע ב-L1/L2 Cache ומצמצם Latency.',
-      'proj.hddeOutcome': '0 הקצאות בנתיב הריצה הקריטי (Hot Path), תזמון דטרמיניסטי ועמידה בעומסים ללא GC pauses.',
+      'proj.tokDesc': 'מנוע עימוד שולחני דטרמיניסטי מקצה לקצה עבור טיפוגרפיה עברית מתקדמת, טקסט דו-כיווני (Bidi), עימוד רב-תזרימי מסונכרן ("צורת הדף" חיה) והפקת קובצי דפוס תקניים (ISO 15930-1) ללא תלות במנוע הפריסה של הדפדפן.',
+      'proj.tokTabPipeline': '01 // DATA PIPELINE',
+      'proj.tokTabCrates': '02 // RUST CRATES (7)',
+      'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
+      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Val': 'אפס ספריות Polyfill בדפדפן (ללא Paged.js/Vivliostyle). כל גיאומטריית העמוד מחושבת ב-Rust (tok-typeset) ביחידות DTP Points ומוקרנת להיטל DOM קשיח.',
+      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Val': 'שבירת שורות גלובלית Knuth-Plass, פותר אילוצים Cassowary, שייפר מסורה (rustybuzz GPOS), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).',
+      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Val': 'PageDomVirtualizer שומר ב-DOM חלון פעיל של 3 עמודים בלבד ([K-1, K, K+1]), עם שכבת סמן דו-כיווני בקצב 120fps ותקשורת IPC בינארית (TOKB).',
+      'proj.crateCore': 'מודל TDM אי-מוטבילי, ropey B-Tree Rope, מזהי ULID, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.',
+      'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, עימוד 2–4 טורים בש"ס וחיתוך Scanline לצורת L.',
+      'proj.cratePdf': 'הפקה נייטיבית (pdf-writer) של PDF/X-1a:2001, DeviceCMYK, Spot Colors, TrimBox/BleedBox וטבלאות /ToUnicode.',
+      'proj.crateStorage': 'SQLite WAL חסין-קריסות + אריזה אטומית לקובץ .tok בדחיסת Zstandard ואימות SHA-256.',
+      'proj.cratePlugin': 'מנוע הרחבות טרנזקציונלי מוגבל משאבים (Fuel / Memory / Capabilities) לתוספי עימוד.',
+      'proj.crateIpc': 'פרוטוקול תקשורת בינארי (TOKB Binary Framing) להעברת פקודות וגיאומטריה בין תהליכים.',
+      'proj.crateCli': 'בינארי ה-CLI להרצת אצווה (Batch/CI) וגשר העימוד הראשי עבור מעטפת Electron המוקשחת.',
+      'proj.tokPre1': 'ייצוא ישיר לדפוס אופסט ודיגיטל עם DeviceCMYK, צבעי ספוט (Separation), סימני חיתוך ורישום, ובדיקות Preflight חיות.',
+      'proj.tokPre2': 'שמירת סביבת עבודה מיידית ב-SQLite WAL וגיבוש חבילות .tok דחוסות ב-Zstandard עם מניפסט מאומת SHA-256.',
+      'proj.tokPre3': 'מעטפת מבודדת (contextIsolation: true, sandbox: true, nodeIntegration: false) המאמתת סכמות IPC וחוסמת ניווט חיצוני.',
 
-      'proj.otzariaDesc': 'מנוע חיפוש סמנטי היברידי לספריית "אוצריא" המשלב התאמה לקסיקלית מדויקת (BM25) עם הטמעות וקטוריות צפופות (Dense Embeddings).',
-      'proj.otzariaWhy': 'אפשרות לחיפוש עמוק לפי משמעות והקשר במאות אלפי טקסטים תורניים, היכן שחיפוש מילים רגיל נכשל.',
-      'proj.otzariaHow': 'שימוש במודל Qwen3 0.6B שעבר התאמה למורפולוגיה עברית, עם איחוד תוצאות מבוסס Reciprocal Rank Fusion.',
-      'proj.otzariaOutcome': 'שליפה מהירה מעל 594,000 קישורים באופן מקומי לחלוטין (On-device) על מחשב אישי רגיל ללא GPU.',
+      'proj.hddeDesc': 'מנוע החלטות היררכי (Hierarchical Distributed Decision Engine) מבוסס Data-Oriented Design ו-Utility AI, המוטמע במנועי משחק וסימולציות דרך C-API.',
+      'proj.hddePipe': 'צנרת 7 שלבים רציפה: Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation.',
+      'proj.hddeMem': 'מערכי SoARegistry סטטיים מוקצים מראש — 0 הקצאות Heap בנתיב הריצה הקריטי ושמירה על L1/L2 Cache Locality.',
 
-      'proj.jmDesc': 'נגן אודיו קל משקל ומהיר במיוחד הבנוי על תקני רשת טהורים ללא פרימוורקים כבדים או חבילות צד-שלישי.',
-      'proj.jmWhy': 'נגני אודיו מודרניים סובלים מ-Bloat של 50MB-100MB של פרימוורקים עבור משימת ניגון בסיסית.',
-      'proj.jmHow': 'מימוש מבוסס Web Audio API ישיר ב-Vanilla JS ללא תלות בספריות חיצוניות ועם ניהול זיכרון הדוק.',
-      'proj.jmOutcome': 'פתיחה וטעינה מיידית (< 50ms), צריכת RAM אפסית וניגון שמע נטול השהיות.',
+      'proj.unforceDesc': 'מנוע פורנזיקה, CLI ושרת MCP לחילוץ קומיטים יתומים, שחזור ענפים שנמחקו ואיתור מפתחות API שנדרסו בהיסטוריית Git.',
+      'proj.unforcePipe': 'סריקת .git/objects/ ו-Reflogs (HEAD@{...}) לשחזור קובצי .env וקומיטים אבודים אחרי git push --force או reset --hard.',
+      'proj.unforceMem': 'זיהוי סודות באנטרופיית שאנון, כספת מוצפנת (Windows DPAPI + PBKDF2), ייצוא SARIF 2.1.0 ו-109 בדיקות Pytest.',
+
+      'proj.zerachDesc': 'סייר קבצים מוקשח ומבודד לעמדות מחשב ציבוריות, המבטל וקטורי תקיפה וגישה לא מורשית למערכת ההפעלה.',
+      'proj.zerachPipe': 'חסימה מוחלטת של כונן C:\\, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.',
+      'proj.zerachMem': 'פתיחה והעתקה רק לסיומות מאושרות (docx, xlsx, pdf, txt, csv, one) ומניעת זיוף סיומת בעת שינוי שם.',
+
+      'proj.jmDesc': 'נגן אודיו שולחני נייטיבי ב-Rust טהור עם צנרת שמע חסרת נעילות (Lock-Free) להשהיה אפסית.',
+      'proj.jmPipe': 'פענוח רב-פורמטי (MP3, FLAC, WAV, AAC, Opus, ALAC) מעל Symphonia ופלט ישיר דרך CPAL.',
+      'proj.jmMem': 'Ring Buffer ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (RTL/LTR).',
+
+      'proj.handoffText': 'סיימתם לסקור את המערכות? פתחו ערוץ תקשורת ישיר לארכיטקטורה, שיתוף פעולה או משרות ליבה.',
+      'proj.handoffBtn': 'מעבר ישיר ליצירת קשר (06 / CHANNEL)',
 
       'phil.p1Title': 'חומרה קודמת לאבסטרקציה',
       'phil.p1Desc': 'אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול L1/L2 Cache, וקטוריזציה ומחיר ה-Context Switching. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.',
@@ -65,8 +103,8 @@
       'exp.i1': 'וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-GPU ייעודי.',
       'exp.t2': 'רוחב פס ב-MoE',
       'exp.i2': 'חקירת צווארי בקבוק ב-RAM בעת החלפה דינמית של משקולות מומחים ברשתות Mixture-of-Experts ואופטימיזציית Cache Locality.',
-      'exp.t3': 'חיפוש וקטורי בעברית',
-      'exp.i3': 'בדיקת טוקנייזרים מורפולוגיים ייעודיים לעברית והטמעות מקוונטזות (INT4/INT8) לשליפה מדויקת ממאגרי טקסט היסטוריים ותורניים.',
+      'exp.t3': 'עיצוב טקסט מסורתי ו-Bidi',
+      'exp.i3': 'שייפרים דטרמיניסטיים לעברית וטעמי מקרא (UAX #9, rustybuzz GPOS), חיתוך פוליגונים בצורת L ונרמול קנוני של ניקוד.',
       'exp.t4': 'מבני נתונים ללא הקצאות',
       'exp.i4': 'תכנון ומימוש של Arena Allocators ו-Slab Buffers ב-Rust לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (Garbage Collector).',
 
@@ -106,29 +144,67 @@
 
       'intro.status': 'Available for systems engineering, performance challenges & architecture',
       'intro.role': 'Software Engineer • Systems, Algorithms & High Performance',
-      'intro.bio': 'Building deterministic, high-performance systems in Rust and Python. Specializing in zero-allocation memory architectures, hybrid semantic search engines, and efficient on-device AI inference without cloud dependencies.',
+      'intro.bio': 'Building deterministic, high-performance systems in Rust, Python, and C#. Specializing in typesetting kernels, zero-allocation memory architectures, Git history forensics, and hardened system tooling.',
       'intro.ctaProjects': 'Explore Projects & Code',
       'intro.githubLink': 'GitHub Profile',
 
-      'proj.lblWhy': 'Architectural Challenge',
-      'proj.lblHow': 'Engineering Solution',
-      'proj.lblOutcome': 'Performance Outcome',
+      'void.journeyLabel': 'I have 14 seconds. Impress me.',
+      'void.journeySub': 'Silent experience — try not to blink',
+      'void.skipLabel': 'No time. Straight to results.',
+      'void.skipSub': 'Skip directly to systems & contact',
+
+      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.filterAll': 'ALL [05]',
+      'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'View Repository on GitHub',
+      'proj.inquireBtn': 'Open Channel About System →',
+      'proj.inquireShort': 'Direct Channel →',
+      'proj.lblPipeline': 'PIPELINE',
+      'proj.lblMemory': 'MEMORY MODEL',
+      'proj.lblEngine': 'EXHUMATION',
+      'proj.lblSecurity': 'SECURITY & CI',
+      'proj.lblIsolation': 'ISOLATION',
+      'proj.lblInvariant': 'ALLOWLIST GUARD',
 
-      'proj.hddeDesc': 'Zero-allocation hierarchical utility & dynamic decision engine designed for real-time, performance-critical systems.',
-      'proj.hddeWhy': 'Completely eliminate heap memory allocations and fragmentation during dynamic decision tree evaluation.',
-      'proj.hddeHow': 'Contiguous memory buffer representation (SoA/ECS layout) keeping nodes inside L1/L2 cache and slashing latency.',
-      'proj.hddeOutcome': 'Zero allocations in the hot path, deterministic execution timing, and sustained throughput without GC pauses.',
+      'proj.tokDesc': 'End-to-end deterministic desktop publishing kernel for advanced Hebrew typography, UAX #9 Bidi text, synchronized multi-apparatus layouts, and native ISO 15930-1 (PDF/X-1a:2001) pre-press output with zero browser layout dependency.',
+      'proj.tokTabPipeline': '01 // DATA PIPELINE',
+      'proj.tokTabCrates': '02 // RUST CRATES (7)',
+      'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
+      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Val': 'Zero browser polyfills (no Paged.js/Vivliostyle). All page geometry is computed in Rust (tok-typeset) in exact DTP points and projected onto a rigid DOM.',
+      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Val': 'Global Knuth-Plass line breaking, Cassowary linear constraint solver, MasoreticShaper (rustybuzz GPOS), and 3-tier Hebrew justification (spacing → letter stretching → ±2% micro-tracking).',
+      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Val': 'PageDomVirtualizer keeps only a 3-page active window ([K-1, K, K+1]) in the DOM, paired with a 120fps dual-caret overlay and TOKB binary IPC framing.',
+      'proj.crateCore': 'Immutable TDM document tree, ropey B-Tree Rope, ULIDs, Hebrew gematria (taboo table), and canonical niqqud/te\'amim normalizer.',
+      'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, 2–4 column Talmudic co-pagination, and Scanline L-shape polygon wrapping.',
+      'proj.cratePdf': 'Native pdf-writer generator for PDF/X-1a:2001, DeviceCMYK, Spot Colors, TrimBox/BleedBox, and /ToUnicode CMap tables.',
+      'proj.crateStorage': 'Crash-resilient SQLite WAL workspace + atomic Zstandard-compressed .tok archive with SHA-256 manifest verification.',
+      'proj.cratePlugin': 'Deterministic transactional plugin host with strict Fuel / Memory / Capabilities resource bounds.',
+      'proj.crateIpc': 'TOKB binary framing protocol for cross-process command and geometry transport.',
+      'proj.crateCli': 'Headless batch/CI binary and primary layout bridge for the hardened Electron shell.',
+      'proj.tokPre1': 'Direct offset/digital pre-press output with DeviceCMYK, Spot Separation colors, crop/registration marks, and live Preflight checks.',
+      'proj.tokPre2': 'Instant SQLite WAL workspace persistence and atomic Zstandard .tok packaging with SHA-256 integrity verification.',
+      'proj.tokPre3': 'Hardened Electron shell (contextIsolation: true, sandbox: true, nodeIntegration: false) enforcing strict IPC schemas and blocking external navigation.',
 
-      'proj.otzariaDesc': 'Hybrid semantic search engine for the Otzaria library combining exact lexical matching (BM25) with dense vector embeddings.',
-      'proj.otzariaWhy': 'Enable deep semantic and conceptual search across hundreds of thousands of historical Hebrew texts where lexical search falls short.',
-      'proj.otzariaHow': 'Fine-tuned Qwen3 0.6B for Hebrew morphology, merging results via Reciprocal Rank Fusion.',
-      'proj.otzariaOutcome': 'Fast on-device retrieval across 594,000+ indexed cross-references running on standard consumer hardware without a GPU.',
+      'proj.hddeDesc': 'Data-oriented Hierarchical Distributed Decision Engine (ECS/SoA + Utility AI) written in Rust and embeddable via a zero-overhead C-API.',
+      'proj.hddePipe': '7-stage flat-array pipeline: Ingestion → Decay → A-Life Needs → Candidates → Utility → Commit → Propagation.',
+      'proj.hddeMem': 'Pre-allocated static SoARegistry arrays — 0 heap allocations in the hot path with strict L1/L2 cache locality.',
 
-      'proj.jmDesc': 'Ultra-lightweight, high-speed audio player built strictly on pure web standards without heavy frameworks or bundles.',
-      'proj.jmWhy': 'Modern audio apps ship 50MB-100MB of framework bloat for straightforward audio playback.',
-      'proj.jmHow': 'Direct Web Audio API implementation in vanilla JS with zero third-party packages and tight memory management.',
-      'proj.jmOutcome': 'Instant cold start (< 50ms), near-zero RAM footprint, and completely stutter-free audio streaming.',
+      'proj.unforceDesc': 'Git history forensics engine, CLI, and MCP server (JSON-RPC 2.0) to exhume dangling commits, restore deleted branches, and hunt leaked secrets.',
+      'proj.unforcePipe': 'Scans .git/objects/ and Reflogs (HEAD@{...}) to recover .env files and overwritten commits after git push --force or reset --hard.',
+      'proj.unforceMem': 'Shannon entropy secret detection, zero-knowledge vault (Windows DPAPI + PBKDF2), SARIF 2.1.0 export, and 109 Pytest tests.',
+
+      'proj.zerachDesc': 'Hardened, sandboxed C#/.NET file explorer engineered for locked-down public computer stations, eliminating OS traversal vectors.',
+      'proj.zerachPipe': 'Hard blocks C:\\ drive access, hidden files/folders, and protected software partitions at the explorer boundary.',
+      'proj.zerachMem': 'Strict extension allowlist (docx, xlsx, pdf, txt, csv, one) for open/copy operations and anti-spoofing rename guards.',
+
+      'proj.jmDesc': 'Native Pure Rust desktop audio player engineered around a lock-free, zero-allocation ring buffer pipeline.',
+      'proj.jmPipe': 'Multi-format decoding (MP3, FLAC, WAV, AAC, Opus, ALAC) via Symphonia with direct CPAL audio output.',
+      'proj.jmMem': 'Zero-allocation lock-free ring buffer in the audio thread, built-in graphic equalizer, and native RTL/LTR bidirectional UI.',
+
+      'proj.handoffText': 'Finished inspecting the systems? Open a direct channel for architecture consulting, open-source collaboration, or core engineering roles.',
+      'proj.handoffBtn': 'Proceed to Direct Channel (06 / CHANNEL)',
 
       'phil.p1Title': 'Hardware Precedes Abstraction',
       'phil.p1Desc': 'I care about the details that are easy to overlook: memory access patterns, L1/L2 cache locality, SIMD utilization, and context-switching overhead. Before throwing more servers or abstraction layers at a problem, understand exactly why code stalls on bare metal.',
@@ -141,8 +217,8 @@
       'exp.i1': 'SIMD (AVX2/NEON) vectorization and memory layouts to run quantized local language models fast on consumer CPUs without dedicated GPUs.',
       'exp.t2': 'MoE Memory Bandwidth',
       'exp.i2': 'Investigating RAM bandwidth bottlenecks during dynamic expert weight switching in Mixture-of-Experts architectures and optimizing cache locality.',
-      'exp.t3': 'Hebrew Vector Retrieval',
-      'exp.i3': 'Benchmarking morphological tokenizers and quantized embeddings (INT4/INT8) for precise semantic retrieval over complex historical texts.',
+      'exp.t3': 'Masoretic & Bidi Text Shaping',
+      'exp.i3': 'Deterministic Hebrew and cantillation shapers (UAX #9, rustybuzz GPOS), L-shape scanline polygon wrapping, and canonical niqqud normalization.',
       'exp.t4': 'Zero-Allocation Data Structures',
       'exp.i4': 'Designing Arena allocators and slab buffers in Rust for deterministic runtime behavior without garbage collection overhead.',
 
@@ -182,29 +258,67 @@
 
       'intro.status': 'Disponible pour missions d\'ingénierie système, performance & architecture',
       'intro.role': 'Ingénieur Logiciel • Systèmes, Algorithmes & Haute Performance',
-      'intro.bio': 'Conception de systèmes déterministes et haute performance en Rust et Python. Spécialisé dans les architectures mémoire zéro allocation, les moteurs de recherche sémantique hybrides et l\'inférence IA locale sur matériel grand public.',
+      'intro.bio': 'Conception de systèmes déterministes et haute performance en Rust, Python et C#. Spécialisé dans les moteurs de mise en page, les architectures zéro allocation, la forensique Git et les outils durcis.',
       'intro.ctaProjects': 'Explorer les projets',
       'intro.githubLink': 'Profil GitHub',
 
-      'proj.lblWhy': 'Défi Architectural',
-      'proj.lblHow': 'Solution Ingénierie',
-      'proj.lblOutcome': 'Résultat Performance',
+      'void.journeyLabel': 'J\'ai 14 secondes. Étonnez-moi.',
+      'void.journeySub': 'Expérience silencieuse — ne clignez pas des yeux',
+      'void.skipLabel': 'Pas le temps. Directement aux résultats.',
+      'void.skipSub': 'Accès direct aux systèmes et au contact',
+
+      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.filterAll': 'ALL [05]',
+      'proj.leadBadge': 'ARCHITECTURE PRINCIPALE',
       'proj.linkGithub': 'Voir le dépôt sur GitHub',
+      'proj.inquireBtn': 'Ouvrir un canal sur ce système →',
+      'proj.inquireShort': 'Canal direct →',
+      'proj.lblPipeline': 'PIPELINE',
+      'proj.lblMemory': 'MODÈLE MÉMOIRE',
+      'proj.lblEngine': 'EXHUMATION',
+      'proj.lblSecurity': 'SÉCURITÉ & CI',
+      'proj.lblIsolation': 'ISOLATION',
+      'proj.lblInvariant': 'LISTE BLANCHE',
 
-      'proj.hddeDesc': 'Moteur de décision hiérarchique dynamique zéro allocation conçu pour les systèmes temps réel critiques.',
-      'proj.hddeWhy': 'Élimination totale de l\'allocation dynamique sur le tas (heap) et de la fragmentation mémoire lors de l\'évaluation des arbres de décision.',
-      'proj.hddeHow': 'Disposition contiguë en mémoire (pattern SoA/ECS) maintenant les nœuds dans le cache CPU L1/L2 pour réduire la latence.',
-      'proj.hddeOutcome': 'Zéro allocation sur le chemin critique (Hot Path), timing déterministe et exécution continue sans pauses GC.',
+      'proj.tokDesc': 'Moteur de PAO déterministe de bout en bout pour la typographie hébraïque avancée, le texte bidirectionnel UAX #9, la mise en page multi-flux synchronisée et l\'export natif PDF/X-1a:2001 sans moteur de rendu navigateur.',
+      'proj.tokTabPipeline': '01 // PIPELINE DE DONNÉES',
+      'proj.tokTabCrates': '02 // CRATES RUST (7)',
+      'proj.tokTabPrepress': '03 // PRÉ-PRESSE & STOCKAGE',
+      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Val': 'Zéro polyfill navigateur (sans Paged.js/Vivliostyle). Toute la géométrie est calculée en Rust (tok-typeset) en points DTP exacts.',
+      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Val': 'Césure globale Knuth-Plass, solveur Cassowary, MasoreticShaper (rustybuzz GPOS) et justification hébraïque à 3 niveaux.',
+      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Val': 'PageDomVirtualizer maintient uniquement 3 pages actives ([K-1, K, K+1]) dans le DOM avec curseur 120fps et IPC binaire TOKB.',
+      'proj.crateCore': 'Arbre TDM immuable, B-Tree Rope (ropey), ULID, gématrie hébraïque et normalisation canonique du niqqud.',
+      'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, co-pagination 2–4 colonnes et habillage en L par scanline.',
+      'proj.cratePdf': 'Générateur natif pdf-writer pour PDF/X-1a:2001, DeviceCMYK, tons directs, TrimBox/BleedBox et /ToUnicode.',
+      'proj.crateStorage': 'SQLite WAL résilient + archive .tok compressée Zstandard avec vérification SHA-256.',
+      'proj.cratePlugin': 'Hôte de plugins transactionnel déterministe sous quotas Fuel / Mémoire / Capacités.',
+      'proj.crateIpc': 'Protocole binaire TOKB pour le transport inter-processus des commandes et géométries.',
+      'proj.crateCli': 'Binaire CLI batch/CI et pont principal pour le shell Electron durci.',
+      'proj.tokPre1': 'Sortie pré-presse directe avec DeviceCMYK, séparation de tons directs, traits de coupe et Preflight en direct.',
+      'proj.tokPre2': 'Persistance SQLite WAL instantanée et empaquetage atomique .tok Zstandard vérifié par SHA-256.',
+      'proj.tokPre3': 'Shell Electron durci (contextIsolation, sandbox, nodeIntegration: false) avec validation stricte des schémas IPC.',
 
-      'proj.otzariaDesc': 'Moteur de recherche sémantique hybride pour la bibliothèque Otzaria combinant précision lexicale (BM25) et plongements vectoriels.',
-      'proj.otzariaWhy': 'Permettre une recherche conceptuelle et sémantique profonde dans des centaines de milliers de textes en hébreu ancien.',
-      'proj.otzariaHow': 'Modèle Qwen3 0.6B adapté à la morphologie hébraïque avec fusion des rangs réciproques (RRF).',
-      'proj.otzariaOutcome': 'Recherche locale rapide sur plus de 594 000 liens indexés sur un ordinateur ordinaire sans carte graphique dédiée.',
+      'proj.hddeDesc': 'Moteur de décision hiérarchique orienté données (ECS/SoA + Utility AI) écrit en Rust et intégrable via C-API.',
+      'proj.hddePipe': 'Pipeline plat en 7 étapes : Ingestion → Decay → A-Life Needs → Candidates → Utility → Commit → Propagation.',
+      'proj.hddeMem': 'Tableaux statiques SoARegistry pré-alloués — 0 allocation sur le tas dans le chemin critique.',
 
-      'proj.jmDesc': 'Lecteur audio ultra léger et rapide conçu sur les standards web purs sans framework lourd.',
-      'proj.jmWhy': 'Les lecteurs modernes embarquent 50 à 100 Mo de frameworks pour une tâche de lecture audio basique.',
-      'proj.jmHow': 'Implémentation directe Web Audio API en Vanilla JS sans dépendance tierce et avec gestion stricte de la mémoire.',
-      'proj.jmOutcome': 'Démarrage instantané (< 50ms), empreinte RAM minime et streaming audio sans aucune saccade.',
+      'proj.unforceDesc': 'Moteur de forensique Git, CLI et serveur MCP (JSON-RPC 2.0) pour exhumer les commits orphelins et détecter les secrets.',
+      'proj.unforcePipe': 'Analyse .git/objects/ et Reflogs (HEAD@{...}) pour restaurer les fichiers .env et commits perdus après force-push.',
+      'proj.unforceMem': 'Détection par entropie de Shannon, coffre chiffré (Windows DPAPI + PBKDF2), export SARIF 2.1.0 et 109 tests Pytest.',
+
+      'proj.zerachDesc': 'Explorateur de fichiers C#/.NET durci et isolé pour postes publics, éliminant les vecteurs d\'accès système.',
+      'proj.zerachPipe': 'Blocage strict du lecteur C:\\, des fichiers cachés et des partitions logicielles protégées.',
+      'proj.zerachMem': 'Liste blanche d\'extensions (docx, xlsx, pdf, txt, csv, one) et protection contre l\'usurpation d\'extension.',
+
+      'proj.jmDesc': 'Lecteur audio natif en Rust pur architecturé autour d\'un ring buffer sans verrou ni allocation.',
+      'proj.jmPipe': 'Décodage multi-format (MP3, FLAC, WAV, AAC, Opus, ALAC) via Symphonia et sortie directe CPAL.',
+      'proj.jmMem': 'Ring Buffer zéro allocation sur le thread audio, égaliseur graphique intégré et interface bidirectionnelle RTL/LTR.',
+
+      'proj.handoffText': 'Inspection terminée ? Ouvrez un canal direct pour architecture, collaboration open-source ou postes systèmes.',
+      'proj.handoffBtn': 'Passer au canal de contact (06 / CHANNEL)',
 
       'phil.p1Title': 'Le Matériel Précède l\'Abstraction',
       'phil.p1Desc': 'Je me focalise sur les points critiques : accès mémoire, cache L1/L2, vectorisation SIMD et coût du changement de contexte. Avant d\'ajouter des serveurs ou des couches d\'abstraction, il faut comprendre précisément où le code bute sur le matériel.',
@@ -217,8 +331,8 @@
       'exp.i1': 'Vectorisation SIMD (AVX2/NEON) et agencement mémoire pour exécuter des modèles quantifiés sur processeurs standards sans GPU dédié.',
       'exp.t2': 'Bande Passante RAM en MoE',
       'exp.i2': 'Étude des goulets d\'étranglement lors de la permutation dynamique des experts dans les modèles Mixture-of-Experts.',
-      'exp.t3': 'Recherche Vectorielle Hébreu',
-      'exp.i3': 'Évaluation de tokeniseurs morphologiques et d\'embeddings quantifiés (INT4/INT8) pour la recherche sur corpus historiques.',
+      'exp.t3': 'Mise en Forme Masorétique & Bidi',
+      'exp.i3': 'Moteurs déterministes pour l\'hébreu et les cantillations (UAX #9, rustybuzz GPOS), habillage polygonal en L et normalisation canonique.',
       'exp.t4': 'Structures Zéro Allocation',
       'exp.i4': 'Conception d\'allocateurs Arena et de buffers Slab en Rust pour un comportement déterministe sans ramasse-miettes.',
 
@@ -525,27 +639,27 @@
     const nodesData = [
       { id: 'center', label: 'AMLAACH', x: 400, y: 200, r: 12, isCenter: true },
       { id: 'sys', label: 'SYSTEMS', x: 250, y: 120, r: 8 },
-      { id: 'search', label: 'SEARCH', x: 250, y: 280, r: 8 },
-      { id: 'ai', label: 'AI', x: 550, y: 120, r: 8 },
-      { id: 'perf', label: 'PERFORMANCE', x: 550, y: 280, r: 8 },
+      { id: 'typo', label: 'TYPOGRAPHY', x: 250, y: 280, r: 8 },
+      { id: 'sec', label: 'FORENSICS', x: 550, y: 120, r: 8 },
+      { id: 'perf', label: 'RUNTIME', x: 550, y: 280, r: 8 },
       { id: 'hdde', label: 'HDDE', x: 100, y: 80, r: 6, link: '#project-hdde' },
-      { id: 'otz', label: 'OTZARIA', x: 100, y: 320, r: 6, link: '#project-otzaria' },
-      { id: 'jm', label: 'JUST MUSIC', x: 700, y: 80, r: 6, link: '#project-jm' },
-      { id: 'res', label: 'RESEARCH', x: 700, y: 320, r: 6, link: '#experiments' }
+      { id: 'tok', label: 'TYPESETOK', x: 100, y: 320, r: 7, link: '#project-typesetok' },
+      { id: 'unforce', label: 'UNFORCE', x: 700, y: 80, r: 6, link: '#project-unforce' },
+      { id: 'jm', label: 'JUST MUSIC', x: 700, y: 320, r: 6, link: '#project-jm' }
     ];
     
     const linksData = [
       { source: 'center', target: 'sys' },
-      { source: 'center', target: 'search' },
-      { source: 'center', target: 'ai' },
+      { source: 'center', target: 'typo' },
+      { source: 'center', target: 'sec' },
       { source: 'center', target: 'perf' },
       { source: 'sys', target: 'hdde' },
-      { source: 'search', target: 'otz' },
+      { source: 'typo', target: 'tok' },
+      { source: 'sec', target: 'unforce' },
       { source: 'perf', target: 'jm' },
-      { source: 'ai', target: 'res' },
       { source: 'perf', target: 'sys' },
-      { source: 'perf', target: 'search' },
-      { source: 'perf', target: 'ai' }
+      { source: 'perf', target: 'typo' },
+      { source: 'sys', target: 'sec' }
     ];
     
     const linesGroup = document.createElementNS(svgNS, 'g');
@@ -725,13 +839,15 @@
   }
 
   // --------------------------------------------------------------------------
-  // 9. Project Micro-Diagrams
+  // 9. Project Micro-Diagrams (Data-Flow Pipelines)
   // --------------------------------------------------------------------------
   function initProjectDiagrams() {
     const diagrams = {
-      'hdde': ['INPUT', 'EVALUATION', 'UTILITY', 'DECISION', 'OUTPUT'],
-      'otzaria': ['QUERY', 'BM25 + EMBEDDING', 'RANKING', 'RESULT'],
-      'jm': ['AUDIO', 'DECODE', 'PROCESS', 'OUTPUT']
+      'typesetok': ['STORY_UI', 'TOKB_IPC', 'TOK-CORE', 'TOK-TYPESET', 'BOX [pt]', 'PDF/X-1a'],
+      'hdde': ['INGEST', 'DECAY', 'A-LIFE', 'UTILITY', 'COMMIT', 'PROPAGATE'],
+      'unforce': ['.GIT/OBJECTS', 'REFLOG_EXHUME', 'SHANNON_ENTROPY', 'DPAPI_VAULT', 'SARIF_2.1'],
+      'zerach': ['PATH_REQ', 'DRIVE_GUARD', 'ALLOWLIST_FS', 'ANTI_SPOOF', 'SAFE_IO'],
+      'jm': ['SYMPHONIA', 'DECODE', 'LOCKFREE_RING', 'EQ_DSP', 'CPAL_OUT']
     };
     
     Object.keys(diagrams).forEach(key => {
@@ -837,9 +953,257 @@
   }
 
   // --------------------------------------------------------------------------
+  // 11.5. Magnetic Void Gateway & Deterministic Timeline Engine
+  // --------------------------------------------------------------------------
+  function initMagneticVoid() {
+    const stage = document.getElementById('void-stage');
+    const gateway = document.getElementById('void-gateway');
+    const narrativeSection = document.getElementById('void-narrative');
+    const narrativeLine = document.getElementById('narrative-line');
+    const btnJourney = document.getElementById('btn-journey');
+    const btnSkip = document.getElementById('btn-skip');
+    const mainContent = document.getElementById('main-content');
+    const projectsSection = document.getElementById('projects');
+
+    if (!stage || !gateway || !narrativeSection || !narrativeLine) return;
+
+    document.body.classList.add('is-void-locked');
+    if (mainContent) mainContent.setAttribute('inert', '');
+
+    const SCRIPT = [
+      { text: 'חושבים שראיתם הכל?', fadeIn: 650, hold: 1150, fadeOut: 450, gap: 300 },
+      { text: 'עוד לא ראיתם כלום.', fadeIn: 450, hold: 1050, fadeOut: 400, gap: 380 },
+      { text: 'רוב האתרים נבנו כדי שתגללו.', fadeIn: 550, hold: 1200, fadeOut: 420, gap: 260 },
+      { text: 'המערכות שלי נבנו כדי שלא תוכלו להוריד את העיניים.', fadeIn: 600, hold: 1450, fadeOut: 450, gap: 350 },
+      { text: 'אפס הקצאות מיותרות. אפס רעש. הנדסה טהורה.', fadeIn: 550, hold: 1450, fadeOut: 450, gap: 450 },
+      { text: 'תנשמו.', fadeIn: 450, hold: 800, fadeOut: 350, gap: 850 },
+      { text: 'ברוכים הבאים למוח שלי.', fadeIn: 650, hold: 1350, fadeOut: 550, gap: 200 }
+    ];
+
+    let cursor = 0;
+    const beats = SCRIPT.map((item) => {
+      const start = cursor;
+      const end = start + item.fadeIn + item.hold + item.fadeOut;
+      cursor = end + item.gap;
+      return { ...item, start, end };
+    });
+    const TOTAL_DURATION = cursor;
+
+    const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));
+    const easeInCubic = (t) => t * t * t;
+    const clamp01 = (v) => Math.max(0, Math.min(1, v));
+
+    const state = {
+      active: false,
+      paused: false,
+      elapsedMs: 0,
+      lastTs: null,
+      rafId: null,
+      renderedIndex: -1
+    };
+
+    function stopTimeline() {
+      state.active = false;
+      if (state.rafId !== null) {
+        window.cancelAnimationFrame(state.rafId);
+        state.rafId = null;
+      }
+    }
+
+    function releaseToProjects(instant) {
+      stopTimeline();
+      document.body.classList.remove('is-void-locked');
+      if (mainContent) mainContent.removeAttribute('inert');
+
+      stage.classList.add('is-exiting');
+      if (projectsSection) {
+        projectsSection.scrollIntoView({ behavior: instant ? 'auto' : 'smooth', block: 'start' });
+      }
+      window.setTimeout(() => stage.remove(), 750);
+    }
+
+    function renderAt(elapsed) {
+      if (elapsed >= TOTAL_DURATION) {
+        releaseToProjects(false);
+        return;
+      }
+
+      const idx = beats.findIndex((b) => elapsed >= b.start && elapsed <= b.end);
+      if (idx === -1) {
+        narrativeLine.style.opacity = '0';
+        return;
+      }
+
+      const beat = beats[idx];
+      if (state.renderedIndex !== idx) {
+        narrativeLine.textContent = beat.text;
+        state.renderedIndex = idx;
+      }
+
+      const local = elapsed - beat.start;
+      let opacity = 1;
+      let translateY = 0;
+      let spacingEm = 0;
+
+      if (local < beat.fadeIn) {
+        const p = easeOutExpo(clamp01(local / beat.fadeIn));
+        opacity = p;
+        translateY = (1 - p) * 14;
+        spacingEm = (1 - p) * -0.02;
+      } else if (local < beat.fadeIn + beat.hold) {
+        const p = clamp01((local - beat.fadeIn) / beat.hold);
+        opacity = 1;
+        translateY = 0;
+        spacingEm = p * 0.018;
+      } else {
+        const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
+        opacity = 1 - p;
+        translateY = -p * 10;
+        spacingEm = 0.018 + p * 0.01;
+      }
+
+      narrativeLine.style.opacity = opacity.toFixed(4);
+      narrativeLine.style.transform = `translate3d(0, ${translateY.toFixed(2)}px, 0)`;
+      narrativeLine.style.letterSpacing = `${spacingEm.toFixed(4)}em`;
+    }
+
+    function tick(now) {
+      if (!state.active || state.paused) return;
+
+      if (state.lastTs !== null) {
+        const dt = Math.min(now - state.lastTs, 100);
+        state.elapsedMs += dt;
+      }
+      state.lastTs = now;
+
+      renderAt(state.elapsedMs);
+
+      if (state.active && !state.paused) {
+        state.rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    function startTimeline() {
+      state.active = true;
+      state.paused = document.visibilityState !== 'visible';
+      state.elapsedMs = 0;
+      state.lastTs = null;
+      if (!state.paused) {
+        state.rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!state.active) return;
+
+      if (document.visibilityState !== 'visible') {
+        state.paused = true;
+        state.lastTs = null;
+        if (state.rafId !== null) {
+          window.cancelAnimationFrame(state.rafId);
+          state.rafId = null;
+        }
+      } else if (state.paused) {
+        state.paused = false;
+        state.lastTs = null;
+        state.rafId = window.requestAnimationFrame(tick);
+      }
+    });
+
+    if (btnSkip) {
+      btnSkip.addEventListener('click', () => releaseToProjects(true));
+    }
+
+    if (btnJourney) {
+      btnJourney.addEventListener('click', () => {
+        gateway.classList.add('is-dissolving');
+        window.setTimeout(() => {
+          gateway.hidden = true;
+          narrativeSection.hidden = false;
+          startTimeline();
+        }, 420);
+      });
+    }
+  }
+
+  // --------------------------------------------------------------------------
+  // 11.6. Systems Registry Interactions (Filters, Inspector Tabs, Contact Handoff)
+  // --------------------------------------------------------------------------
+  function initProjectsRegistry() {
+    // Domain filter chips
+    const filterChips = document.querySelectorAll('.registry-filters .filter-chip');
+    const systemItems = document.querySelectorAll('#projects [data-domain]');
+
+    filterChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const filter = chip.getAttribute('data-filter');
+        filterChips.forEach((c) => c.classList.toggle('active', c === chip));
+
+        systemItems.forEach((item) => {
+          const domain = item.getAttribute('data-domain');
+          item.hidden = !(filter === 'all' || domain === filter);
+        });
+      });
+    });
+
+    // TypesetOK interactive subsystem tabs
+    const bpTabs = document.querySelectorAll('.blueprint-tabs .bp-tab');
+    const bpPanels = document.querySelectorAll('.sys-blueprint .blueprint-panel');
+
+    bpTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab');
+        bpTabs.forEach((t) => {
+          const isMatch = t === tab;
+          t.classList.toggle('active', isMatch);
+          t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+        bpPanels.forEach((panel) => {
+          const isMatch = panel.getAttribute('data-panel') === target;
+          panel.classList.toggle('active', isMatch);
+          panel.hidden = !isMatch;
+        });
+      });
+    });
+
+    // Seamless handoff from any system or handoff bar to #contact
+    const contactSection = document.getElementById('contact');
+    const contactTitle = document.getElementById('contact-title');
+    const contactMsg = document.getElementById('contact-message');
+
+    document.querySelectorAll('.sys-inquire-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const sysName = btn.getAttribute('data-system') || '';
+        if (contactTitle && sysName) {
+          contactTitle.value = `[Architecture]: ${sysName}`;
+        }
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          window.setTimeout(() => {
+            if (contactMsg) contactMsg.focus();
+          }, 480);
+        }
+      });
+    });
+
+    const handoffBtn = document.getElementById('btn-handoff-contact');
+    if (handoffBtn && contactSection) {
+      handoffBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        window.setTimeout(() => {
+          const nameInput = document.getElementById('contact-name');
+          if (nameInput) nameInput.focus();
+        }, 480);
+      });
+    }
+  }
+
+  // --------------------------------------------------------------------------
   // 12. Initialization
   // --------------------------------------------------------------------------
   document.addEventListener('DOMContentLoaded', () => {
+    initMagneticVoid();
     initYear();
     setLanguage(currentLang);
     setTheme(currentTheme);
@@ -848,6 +1212,7 @@
     initScrollSpy();
     initSectionAnimations();
     initProjectDiagrams();
+    initProjectsRegistry();
     initContactForm();
     initBackToTop();
     

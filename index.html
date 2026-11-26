@@ -8,7 +8,7 @@
   <title>AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI</title>
   <meta name="title" content="AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI">
   <meta name="description" content="Personal engineering site of AMLAACH (המלאך) — software engineer specializing in Rust, zero-allocation systems, hybrid semantic search, and low-level performance optimization.">
-  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, HDDE, Otzaria Semantic Search, חיפוש סמנטי לאוצריא, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, Vector Search">
+  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, TypesetOK, HDDE, UnForce, ForcePush-Breaker, ZerachExplorer, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, C#">
   <meta name="author" content="AMLAACH">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#060a12">
@@ -64,6 +64,14 @@
       },
       {
         "@type": "SoftwareSourceCode",
+        "name": "TypesetOK",
+        "programmingLanguage": ["Rust", "TypeScript"],
+        "description": "Deterministic desktop publishing and Hebrew/Bidi multi-apparatus typesetting engine with native PDF/X-1a:2001 output",
+        "codeRepository": "https://github.com/Amlaach/typesetok",
+        "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
         "name": "HDDE",
         "programmingLanguage": "Rust",
         "description": "Zero-allocation hierarchical utility and decision engine for real-time systems",
@@ -72,10 +80,10 @@
       },
       {
         "@type": "SoftwareSourceCode",
-        "name": "Otzaria Semantic Search",
+        "name": "UnForce (ForcePush-Breaker)",
         "programmingLanguage": "Python",
-        "description": "Hybrid BM25 and vector semantic search engine for Hebrew rabbinic literature",
-        "codeRepository": "https://github.com/Otzaria/otzaria-semantic-search",
+        "description": "Git history forensics engine, dangling commit exhumation, Shannon entropy secret scanner, and MCP server",
+        "codeRepository": "https://github.com/Amlaach/forcepush-breaker",
         "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
       }
     ]
@@ -110,6 +118,31 @@
   <link rel="stylesheet" href="style.css?v=2.0.2">
 </head>
 <body>
+
+  <!-- Magnetic Void Gateway & Deterministic Narrative Overlay -->
+  <div id="void-stage" class="void-stage" role="dialog" aria-modal="true" aria-label="שער כניסה">
+    <div class="void-aura" aria-hidden="true"></div>
+
+    <!-- Stage 1: The Gateway -->
+    <section id="void-gateway" class="void-gateway">
+      <div class="gateway-actions">
+        <button id="btn-journey" class="void-btn void-btn--primary" type="button">
+          <span class="void-btn__label" data-i18n="void.journeyLabel">יש לי 14 שניות. תדהים אותי.</span>
+          <span class="void-btn__sub" data-i18n="void.journeySub">חוויה שקטה — מומלץ לא למצמץ</span>
+        </button>
+
+        <button id="btn-skip" class="void-btn void-btn--ghost" type="button">
+          <span class="void-btn__label" data-i18n="void.skipLabel">אין לי זמן. ישר לתוצאות.</span>
+          <span class="void-btn__sub" data-i18n="void.skipSub">דילוג ישיר לפרויקטים וליצירת קשר</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Stage 2: Deterministic Typographic Narrative -->
+    <section id="void-narrative" class="void-narrative" hidden aria-live="polite">
+      <p id="narrative-line" class="narrative-line"></p>
+    </section>
+  </div>
 
   <!-- Skip-to-content link -->
   <a href="#main-content" class="skip-to-content" data-i18n="a11y.skip">לתוכן המרכזי</a>
@@ -187,7 +220,7 @@
             </div>
 
             <p class="bio-text" data-i18n="intro.bio">
-              בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust ו-Python. מתמחה בתכנון מערכות ללא הקצאות זיכרון (Zero-Allocation), מנועי חיפוש סמנטי היברידיים והרצת מודלי שפה מקומיים על חומרה צרכנית ללא תלות בענן.
+              בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), פורנזיקת Git והקשחת מערכות.
             </p>
           </div>
 
@@ -216,139 +249,310 @@
       </div>
     </section>
 
-    <!-- SECTION 2: SYSTEMS -->
+    <!-- SECTION 2: SYSTEMS REGISTRY -->
     <section class="system-section" id="projects">
       <div class="container layout-grid">
         <div class="section-content">
           <div class="layer-label">
             <span class="layer-num">02</span>
-            <span class="layer-name">/ SYSTEMS</span>
+            <span class="layer-name">/ SYSTEMS_REGISTRY</span>
           </div>
 
-          <!-- Project 1: HDDE -->
-          <article class="sys-module project-featured" id="project-hdde">
-            <div class="module-header">
-              <div class="module-title-wrap">
-                <h2 class="module-title">HDDE</h2>
+          <!-- Clinical Registry Toolbar -->
+          <div class="registry-toolbar" role="region" aria-label="System Filters">
+            <div class="registry-telemetry">
+              <span class="telemetry-dot" aria-hidden="true"></span>
+              <span class="telemetry-code">ACTIVE_SYSTEMS: 05</span>
+              <span class="telemetry-sep">//</span>
+              <span class="telemetry-mode" data-i18n="proj.registryMode">DETERMINISTIC_BUILD</span>
+            </div>
+            <div class="registry-filters" role="group" aria-label="Filter systems by domain">
+              <button type="button" class="filter-chip active" data-filter="all" data-i18n="proj.filterAll">ALL [05]</button>
+              <button type="button" class="filter-chip" data-filter="rust">RUST / KERNEL</button>
+              <button type="button" class="filter-chip" data-filter="forensics">FORENSICS / CLI</button>
+              <button type="button" class="filter-chip" data-filter="security">SECURITY / C#</button>
+            </div>
+          </div>
+
+          <!-- LEAD SYSTEM: SYS-01 TypesetOK (TOK) -->
+          <article class="sys-blueprint sys-blueprint--lead" id="project-typesetok" data-domain="rust">
+            <div class="blueprint-top-bar">
+              <div class="blueprint-id-group">
+                <span class="sys-id">SYS-01</span>
+                <span class="sys-badge-lead" data-i18n="proj.leadBadge">LEAD ARCHITECTURE</span>
+                <span class="sys-ver">v0.35.2 • RUST + TS MONOREPO</span>
+              </div>
+              <div class="module-tags">
+                <span class="tech-tag">Rust (7 Crates)</span>
+                <span class="tech-tag">TypeScript (5 Pkgs)</span>
+                <span class="tech-tag">UAX #9 Bidi</span>
+                <span class="tech-tag">Knuth-Plass</span>
+                <span class="tech-tag">PDF/X-1a:2001</span>
+              </div>
+            </div>
+
+            <div class="blueprint-header">
+              <h2 class="blueprint-title">TypesetOK <span class="blueprint-alias">[TOK]</span></h2>
+              <p class="blueprint-desc" data-i18n="proj.tokDesc">
+                מנוע עימוד שולחני דטרמיניסטי מקצה לקצה עבור טיפוגרפיה עברית מתקדמת, טקסט דו-כיווני (Bidi), עימוד רב-תזרימי מסונכרן ("צורת הדף" חיה) והפקת קובצי דפוס תקניים (ISO 15930-1) ללא תלות במנוע הפריסה של הדפדפן.
+              </p>
+            </div>
+
+            <!-- Interactive Subsystem Inspector Tabs -->
+            <div class="blueprint-tabs" role="tablist" aria-label="TypesetOK Subsystems">
+              <button type="button" class="bp-tab active" role="tab" aria-selected="true" data-tab="pipeline" data-i18n="proj.tokTabPipeline">01 // DATA PIPELINE</button>
+              <button type="button" class="bp-tab" role="tab" aria-selected="false" data-tab="crates" data-i18n="proj.tokTabCrates">02 // RUST CRATES (7)</button>
+              <button type="button" class="bp-tab" role="tab" aria-selected="false" data-tab="prepress" data-i18n="proj.tokTabPrepress">03 // PRE-PRESS &amp; STORAGE</button>
+            </div>
+
+            <!-- Tab Panel 1: Pipeline & Invariants -->
+            <div class="blueprint-panel active" data-panel="pipeline">
+              <div class="project-diagram" id="diagram-typesetok" data-diagram="typesetok" aria-hidden="true"></div>
+              <div class="spec-triad">
+                <div class="spec-cell">
+                  <span class="node-label" data-i18n="proj.tokInv1Lbl">ZERO_BROWSER_LAYOUT</span>
+                  <p class="node-val" data-i18n="proj.tokInv1Val">אפס ספריות Polyfill בדפדפן (ללא Paged.js/Vivliostyle). כל גיאומטריית העמוד מחושבת ב-Rust (tok-typeset) ביחידות DTP Points ומוקרנת להיטל DOM קשיח.</p>
+                </div>
+                <div class="spec-cell">
+                  <span class="node-label" data-i18n="proj.tokInv2Lbl">TYPOGRAPHIC_KERNEL</span>
+                  <p class="node-val" data-i18n="proj.tokInv2Val">שבירת שורות גלובלית Knuth-Plass, פותר אילוצים Cassowary, שייפר מסורה (rustybuzz GPOS), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).</p>
+                </div>
+                <div class="spec-cell">
+                  <span class="node-label" data-i18n="proj.tokInv3Lbl">DOM_VIRTUALIZATION</span>
+                  <p class="node-val" data-i18n="proj.tokInv3Val">PageDomVirtualizer שומר ב-DOM חלון פעיל של 3 עמודים בלבד ([K-1, K, K+1]), עם שכבת סמן דו-כיווני בקצב 120fps ותקשורת IPC בינארית (TOKB).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Panel 2: 7 Rust Crates -->
+            <div class="blueprint-panel" data-panel="crates" hidden>
+              <div class="crates-matrix">
+                <div class="crate-item"><code>tok-core</code><span data-i18n="proj.crateCore">מודל TDM אי-מוטבילי, ropey B-Tree Rope, מזהי ULID, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.</span></div>
+                <div class="crate-item"><code>tok-typeset</code><span data-i18n="proj.crateTypeset">UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, עימוד 2–4 טורים בש"ס וחיתוך Scanline לצורת L.</span></div>
+                <div class="crate-item"><code>tok-pdf</code><span data-i18n="proj.cratePdf">הפקה נייטיבית (pdf-writer) של PDF/X-1a:2001, DeviceCMYK, Spot Colors, TrimBox/BleedBox וטבלאות /ToUnicode.</span></div>
+                <div class="crate-item"><code>tok-storage</code><span data-i18n="proj.crateStorage">SQLite WAL חסין-קריסות + אריזה אטומית לקובץ .tok בדחיסת Zstandard ואימות SHA-256.</span></div>
+                <div class="crate-item"><code>tok-plugin-host</code><span data-i18n="proj.cratePlugin">מנוע הרחבות טרנזקציונלי מוגבל משאבים (Fuel / Memory / Capabilities) לתוספי עימוד.</span></div>
+                <div class="crate-item"><code>tok-ipc</code><span data-i18n="proj.crateIpc">פרוטוקול תקשורת בינארי (TOKB Binary Framing) להעברת פקודות וגיאומטריה בין תהליכים.</span></div>
+                <div class="crate-item"><code>tok-cli</code><span data-i18n="proj.crateCli">בינארי ה-CLI להרצת אצווה (Batch/CI) וגשר העימוד הראשי עבור מעטפת Electron המוקשחת.</span></div>
+              </div>
+            </div>
+
+            <!-- Tab Panel 3: Pre-Press & Storage -->
+            <div class="blueprint-panel" data-panel="prepress" hidden>
+              <div class="spec-triad">
+                <div class="spec-cell">
+                  <span class="node-label">ISO 15930-1 (PDF/X-1a:2001)</span>
+                  <p class="node-val" data-i18n="proj.tokPre1">ייצוא ישיר לדפוס אופסט ודיגיטל עם DeviceCMYK, צבעי ספוט (Separation), סימני חיתוך ורישום, ובדיקות Preflight חיות.</p>
+                </div>
+                <div class="spec-cell">
+                  <span class="node-label">SQLITE WAL + ZSTD .TOK</span>
+                  <p class="node-val" data-i18n="proj.tokPre2">שמירת סביבת עבודה מיידית ב-SQLite WAL וגיבוש חבילות .tok דחוסות ב-Zstandard עם מניפסט מאומת SHA-256.</p>
+                </div>
+                <div class="spec-cell">
+                  <span class="node-label">HARDENED ELECTRON SHELL</span>
+                  <p class="node-val" data-i18n="proj.tokPre3">מעטפת מבודדת (contextIsolation: true, sandbox: true, nodeIntegration: false) המאמתת סכמות IPC וחוסמת ניווט חיצוני.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="blueprint-actions">
+              <a href="https://github.com/Amlaach/typesetok" target="_blank" rel="noopener noreferrer" class="sys-link">
+                <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
+                <span class="arr" aria-hidden="true">&rarr;</span>
+              </a>
+              <button type="button" class="sys-inquire-btn" data-system="TypesetOK (TOK)" data-i18n="proj.inquireBtn">
+                פתיחת ערוץ בנושא המערכת &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- SECONDARY ENGINEERED SYSTEMS GRID -->
+          <div class="systems-grid">
+
+            <!-- SYS-02: HDDE -->
+            <article class="sys-spec-unit" id="project-hdde" data-domain="rust">
+              <div class="unit-header">
+                <div class="unit-id-wrap">
+                  <span class="sys-id">SYS-02</span>
+                  <h3 class="unit-title">HDDE</h3>
+                </div>
                 <span class="module-cat">DECISION ENGINE</span>
               </div>
+
               <div class="module-tags">
                 <span class="tech-tag">Rust</span>
+                <span class="tech-tag">ECS / SoA</span>
                 <span class="tech-tag">Zero-Allocation</span>
-                <span class="tech-tag">ECS/SoA</span>
-                <span class="tech-tag">Deterministic</span>
+                <span class="tech-tag">C-API</span>
               </div>
-            </div>
-            
-            <p class="module-desc" data-i18n="proj.hddeDesc">
-              מנוע החלטות דינמי ללא הקצאות זיכרון (Zero-allocation hierarchical utility & decision engine) המיועד למערכות זמן-אמת בעלות ביצועים קריטיים.
-            </p>
-            
-            <div class="sys-specs-grid">
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
-                <p class="node-val" data-i18n="proj.hddeWhy">ביטול מוחלט של הקצאות זיכרון דינמיות ב-Heap ומניעת פיצול זיכרון בזמן הערכת עצי החלטה.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
-                <p class="node-val" data-i18n="proj.hddeHow">ייצוג הצומתים בחוצצי זיכרון רציפים (מבנה SoA/ECS) השומר על המידע ב-L1/L2 Cache ומצמצם Latency.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
-                <p class="node-val" data-i18n="proj.hddeOutcome">0 הקצאות בנתיב הריצה הקריטי (Hot Path), תזמון דטרמיניסטי ועמידה בעומסים ללא GC pauses.</p>
-              </div>
-            </div>
 
-            <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
+              <p class="unit-desc" data-i18n="proj.hddeDesc">
+                מנוע החלטות היררכי (Hierarchical Distributed Decision Engine) מבוסס Data-Oriented Design ו-Utility AI, המוטמע במנועי משחק וסימולציות דרך C-API.
+              </p>
 
-            <a href="https://github.com/AMLAACH/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="sys-link">
-              <span data-i18n="proj.linkGithub">View System in GitHub</span>
-              <span class="arr" aria-hidden="true">&rarr;</span>
-            </a>
-          </article>
-
-          <!-- Project 2: Otzaria Semantic Search -->
-          <article class="sys-module" id="project-otzaria">
-            <div class="module-header">
-              <div class="module-title-wrap">
-                <h2 class="module-title">Otzaria Semantic Search</h2>
-                <span class="module-cat">SEARCH ENGINE</span>
+              <div class="unit-specs">
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblPipeline">PIPELINE</span>
+                  <span class="node-val" data-i18n="proj.hddePipe">צנרת 7 שלבים רציפה: Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation.</span>
+                </div>
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblMemory">MEMORY MODEL</span>
+                  <span class="node-val" data-i18n="proj.hddeMem">מערכי SoARegistry סטטיים מוקצים מראש — 0 הקצאות Heap בנתיב הריצה הקריטי ושמירה על L1/L2 Cache Locality.</span>
+                </div>
               </div>
+
+              <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
+
+              <div class="unit-footer">
+                <a href="https://github.com/AMLAACH/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture" target="_blank" rel="noopener noreferrer" class="sys-link">
+                  <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
+                  <span class="arr" aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="sys-inquire-btn" data-system="HDDE" data-i18n="proj.inquireShort">ערוץ ישיר &rarr;</button>
+              </div>
+            </article>
+
+            <!-- SYS-03: UnForce (ForcePush-Breaker) -->
+            <article class="sys-spec-unit" id="project-unforce" data-domain="forensics">
+              <div class="unit-header">
+                <div class="unit-id-wrap">
+                  <span class="sys-id">SYS-03</span>
+                  <h3 class="unit-title">UnForce <span class="unit-sub">(ForcePush-Breaker)</span></h3>
+                </div>
+                <span class="module-cat">GIT FORENSICS</span>
+              </div>
+
               <div class="module-tags">
                 <span class="tech-tag">Python</span>
-                <span class="tech-tag">AI & Vector Search</span>
-                <span class="tech-tag">BM25 Hybrid</span>
-                <span class="tech-tag">Hebrew NLP</span>
+                <span class="tech-tag">MCP JSON-RPC 2.0</span>
+                <span class="tech-tag">SARIF 2.1.0</span>
+                <span class="tech-tag">DPAPI + PBKDF2</span>
               </div>
-            </div>
-            
-            <p class="module-desc" data-i18n="proj.otzariaDesc">
-              מנוע חיפוש סמנטי היברידי לספריית "אוצריא" המשלב התאמה לקסיקלית מדויקת (BM25) עם הטמעות וקטוריות צפופות (Dense Embeddings).
-            </p>
-            
-            <div class="sys-specs-grid">
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
-                <p class="node-val" data-i18n="proj.otzariaWhy">אפשרות לחיפוש עמוק לפי משמעות והקשר במאות אלפי טקסטים תורניים, היכן שחיפוש מילים רגיל נכשל.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
-                <p class="node-val" data-i18n="proj.otzariaHow">שימוש במודל Qwen3 0.6B שעבר התאמה למורפולוגיה עברית, עם איחוד תוצאות מבוסס Reciprocal Rank Fusion.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
-                <p class="node-val" data-i18n="proj.otzariaOutcome">שליפה מהירה מעל 594,000 קישורים באופן מקומי לחלוטין (On-device) על מחשב אישי רגיל ללא GPU.</p>
-              </div>
-            </div>
 
-            <div class="project-diagram" id="diagram-otzaria" data-diagram="otzaria" aria-hidden="true"></div>
+              <p class="unit-desc" data-i18n="proj.unforceDesc">
+                מנוע פורנזיקה, CLI ושרת MCP לחילוץ קומיטים יתומים, שחזור ענפים שנמחקו ואיתור מפתחות API שנדרסו בהיסטוריית Git.
+              </p>
 
-            <a href="https://github.com/Otzaria/otzaria-semantic-search" target="_blank" rel="noopener noreferrer" class="sys-link">
-              <span data-i18n="proj.linkGithub">View System in GitHub</span>
-              <span class="arr" aria-hidden="true">&rarr;</span>
-            </a>
-          </article>
+              <div class="unit-specs">
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblEngine">EXHUMATION</span>
+                  <span class="node-val" data-i18n="proj.unforcePipe">סריקת .git/objects/ ו-Reflogs (HEAD@{...}) לשחזור קובצי .env וקומיטים אבודים אחרי git push --force או reset --hard.</span>
+                </div>
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblSecurity">SECURITY &amp; CI</span>
+                  <span class="node-val" data-i18n="proj.unforceMem">זיהוי סודות באנטרופיית שאנון, כספת מוצפנת (Windows DPAPI + PBKDF2), ייצוא SARIF 2.1.0 ו-109 בדיקות Pytest.</span>
+                </div>
+              </div>
 
-          <!-- Project 3: Just Music -->
-          <article class="sys-module" id="project-jm">
-            <div class="module-header">
-              <div class="module-title-wrap">
-                <h2 class="module-title">Just Music</h2>
+              <div class="project-diagram" id="diagram-unforce" data-diagram="unforce" aria-hidden="true"></div>
+
+              <div class="unit-footer">
+                <a href="https://github.com/Amlaach/forcepush-breaker" target="_blank" rel="noopener noreferrer" class="sys-link">
+                  <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
+                  <span class="arr" aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="sys-inquire-btn" data-system="UnForce (ForcePush-Breaker)" data-i18n="proj.inquireShort">ערוץ ישיר &rarr;</button>
+              </div>
+            </article>
+
+            <!-- SYS-04: ZerachExplorer -->
+            <article class="sys-spec-unit" id="project-zerach" data-domain="security">
+              <div class="unit-header">
+                <div class="unit-id-wrap">
+                  <span class="sys-id">SYS-04</span>
+                  <h3 class="unit-title">ZerachExplorer</h3>
+                </div>
+                <span class="module-cat">KIOSK SECURITY</span>
+              </div>
+
+              <div class="module-tags">
+                <span class="tech-tag">C# / .NET</span>
+                <span class="tech-tag">Allowlist FS</span>
+                <span class="tech-tag">Windows Internals</span>
+              </div>
+
+              <p class="unit-desc" data-i18n="proj.zerachDesc">
+                סייר קבצים מוקשח ומבודד לעמדות מחשב ציבוריות, המבטל וקטורי תקיפה וגישה לא מורשית למערכת ההפעלה.
+              </p>
+
+              <div class="unit-specs">
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblIsolation">ISOLATION</span>
+                  <span class="node-val" data-i18n="proj.zerachPipe">חסימה מוחלטת של כונן C:\, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.</span>
+                </div>
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblInvariant">ALLOWLIST GUARD</span>
+                  <span class="node-val" data-i18n="proj.zerachMem">פתיחה והעתקה רק לסיומות מאושרות (docx, xlsx, pdf, txt, csv, one) ומניעת זיוף סיומת בעת שינוי שם.</span>
+                </div>
+              </div>
+
+              <div class="project-diagram" id="diagram-zerach" data-diagram="zerach" aria-hidden="true"></div>
+
+              <div class="unit-footer">
+                <a href="https://github.com/Amlaach/ZerachExplorer" target="_blank" rel="noopener noreferrer" class="sys-link">
+                  <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
+                  <span class="arr" aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="sys-inquire-btn" data-system="ZerachExplorer" data-i18n="proj.inquireShort">ערוץ ישיר &rarr;</button>
+              </div>
+            </article>
+
+            <!-- SYS-05: Just Music -->
+            <article class="sys-spec-unit" id="project-jm" data-domain="rust">
+              <div class="unit-header">
+                <div class="unit-id-wrap">
+                  <span class="sys-id">SYS-05</span>
+                  <h3 class="unit-title">Just Music</h3>
+                </div>
                 <span class="module-cat">AUDIO ENGINE</span>
               </div>
+
               <div class="module-tags">
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Web Audio API</span>
-                <span class="tech-tag">Vanilla</span>
+                <span class="tech-tag">Pure Rust</span>
+                <span class="tech-tag">Symphonia</span>
+                <span class="tech-tag">CPAL</span>
+                <span class="tech-tag">Lock-Free</span>
               </div>
-            </div>
-            
-            <p class="module-desc" data-i18n="proj.jmDesc">
-              נגן אודיו קל משקל ומהיר במיוחד הבנוי על תקני רשת טהורים ללא פרימוורקים כבדים או חבילות צד-שלישי.
-            </p>
-            
-            <div class="sys-specs-grid">
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblWhy">Challenge</span>
-                <p class="node-val" data-i18n="proj.jmWhy">נגני אודיו מודרניים סובלים מ-Bloat של 50MB-100MB של פרימוורקים עבור משימת ניגון בסיסית.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblHow">Solution</span>
-                <p class="node-val" data-i18n="proj.jmHow">מימוש מבוסס Web Audio API ישיר ב-Vanilla JS ללא תלות בספריות חיצוניות ועם ניהול זיכרון הדוק.</p>
-              </div>
-              <div class="spec-node">
-                <span class="node-label" data-i18n="proj.lblOutcome">Outcome</span>
-                <p class="node-val" data-i18n="proj.jmOutcome">פתיחה וטעינה מיידית (< 50ms), צריכת RAM אפסית וניגון שמע נטול השהיות.</p>
-              </div>
-            </div>
 
-            <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
+              <p class="unit-desc" data-i18n="proj.jmDesc">
+                נגן אודיו שולחני נייטיבי ב-Rust טהור עם צנרת שמע חסרת נעילות (Lock-Free) להשהיה אפסית.
+              </p>
 
-            <a href="https://github.com/AMLAACH/just-music" target="_blank" rel="noopener noreferrer" class="sys-link">
-              <span data-i18n="proj.linkGithub">View System in GitHub</span>
+              <div class="unit-specs">
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblPipeline">AUDIO PIPELINE</span>
+                  <span class="node-val" data-i18n="proj.jmPipe">פענוח רב-פורמטי (MP3, FLAC, WAV, AAC, Opus, ALAC) מעל Symphonia ופלט ישיר דרך CPAL.</span>
+                </div>
+                <div class="unit-spec-row">
+                  <span class="node-label" data-i18n="proj.lblMemory">MEMORY &amp; UI</span>
+                  <span class="node-val" data-i18n="proj.jmMem">Ring Buffer ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (RTL/LTR).</span>
+                </div>
+              </div>
+
+              <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
+
+              <div class="unit-footer">
+                <a href="https://github.com/AMLAACH/just-music" target="_blank" rel="noopener noreferrer" class="sys-link">
+                  <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
+                  <span class="arr" aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="sys-inquire-btn" data-system="Just Music" data-i18n="proj.inquireShort">ערוץ ישיר &rarr;</button>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Seamless Transition Handoff to #contact -->
+          <div class="channel-handoff" role="region" aria-label="Transition to Contact">
+            <div class="handoff-meta">
+              <span class="handoff-code">02 / SYSTEMS_END</span>
+              <span class="handoff-text" data-i18n="proj.handoffText">סיימתם לסקור את המערכות? פתחו ערוץ תקשורת ישיר לארכיטקטורה, שיתוף פעולה או משרות ליבה.</span>
+            </div>
+            <a href="#contact" class="sys-btn sys-btn-primary handoff-cta" id="btn-handoff-contact">
+              <span data-i18n="proj.handoffBtn">מעבר ישיר ליצירת קשר (06 / CHANNEL)</span>
               <span class="arr" aria-hidden="true">&rarr;</span>
             </a>
-          </article>
+          </div>
 
         </div>
       </div>
@@ -436,11 +640,11 @@
             <div class="lab-module">
               <div class="lab-header">
                 <span class="active-pulse"></span>
-                <h2 class="lab-title" data-i18n="exp.t3">חיפוש וקטורי בעברית</h2>
+                <h2 class="lab-title" data-i18n="exp.t3">עיצוב טקסט מסורתי ו-Bidi</h2>
               </div>
-              <p class="lab-desc" data-i18n="exp.i3">בדיקת טוקנייזרים מורפולוגיים ייעודיים לעברית והטמעות מקוונטזות (INT4/INT8) לשליפה מדויקת ממאגרי טקסט היסטוריים ותורניים.</p>
+              <p class="lab-desc" data-i18n="exp.i3">שייפרים דטרמיניסטיים לעברית וטעמי מקרא (UAX #9, rustybuzz GPOS), חיתוך פוליגונים בצורת L ונרמול קנוני של ניקוד.</p>
               <div class="signal-tags">
-                <span class="sig-tag">INT4/8</span><span class="sig-tag">NLP</span>
+                <span class="sig-tag">UAX #9</span><span class="sig-tag">Knuth-Plass</span>
               </div>
             </div>
 
