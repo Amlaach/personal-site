@@ -237,7 +237,7 @@ body.is-void-locked {
   font-weight: 800;
   line-height: 1.18;
   color: #f8fafc;
-  will-change: opacity, transform, letter-spacing;
+  will-change: opacity, transform, filter, clip-path;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -623,6 +623,7 @@ main {
   transform: translateY(14px);
 }
 
+.js-anim #projects.system-section,
 .js-anim .system-section.visible {
   opacity: 1;
   transform: translateY(0);
@@ -664,6 +665,7 @@ main {
 
 .layer-name {
   color: var(--text-secondary);
+  text-transform: uppercase;
 }
 
 /* --------------------------------------------------------------------------
@@ -931,6 +933,7 @@ main {
 .telemetry-code {
   color: var(--text-primary);
   font-weight: 600;
+  text-transform: uppercase;
 }
 
 .telemetry-sep {
@@ -940,6 +943,7 @@ main {
 .telemetry-mode {
   color: var(--accent);
   letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .registry-filters {
@@ -983,6 +987,7 @@ main {
   margin-bottom: var(--space-24);
   position: relative;
   box-shadow: 0 0 32px rgba(56, 189, 248, 0.05);
+  contain: layout style paint;
 }
 
 .sys-blueprint::before {
@@ -1177,6 +1182,7 @@ main {
   border-radius: var(--radius-md);
   padding: var(--space-20);
   transition: border-color var(--transition-base), transform var(--transition-base);
+  contain: layout style paint;
 }
 
 .sys-spec-unit:hover {
@@ -1729,6 +1735,40 @@ main {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 2px var(--accent-subtle);
+}
+
+.contact-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.contact-feedback {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-secondary);
+}
+
+.contact-feedback.is-success {
+  border-color: rgba(52, 211, 153, 0.45);
+  background-color: var(--success-subtle);
+  color: var(--success);
+}
+
+.contact-feedback.is-error {
+  border-color: rgba(248, 113, 113, 0.45);
+  background-color: rgba(248, 113, 113, 0.08);
+  color: #f87171;
+}
+
+.contact-feedback a {
+  text-decoration: underline;
+  font-weight: 600;
 }
 
 .channel-sidebar {

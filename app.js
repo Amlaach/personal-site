@@ -39,7 +39,8 @@
       'void.skipLabel': 'אין לי זמן. ישר לתוצאות.',
       'void.skipSub': 'דילוג ישיר לפרויקטים וליצירת קשר',
 
-      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.activeCount': 'Active Systems: 05',
+      'proj.registryMode': 'Deterministic Build',
       'proj.filterAll': 'ALL [05]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'צפייה במאגר הקוד ב-GitHub',
@@ -56,11 +57,11 @@
       'proj.tokTabPipeline': '01 // DATA PIPELINE',
       'proj.tokTabCrates': '02 // RUST CRATES (7)',
       'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
-      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'אפס ספריות Polyfill בדפדפן (ללא Paged.js/Vivliostyle). כל גיאומטריית העמוד מחושבת ב-Rust (tok-typeset) ביחידות DTP Points ומוקרנת להיטל DOM קשיח.',
-      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Lbl': 'Typographic Kernel',
       'proj.tokInv2Val': 'שבירת שורות גלובלית Knuth-Plass, פותר אילוצים Cassowary, שייפר מסורה (rustybuzz GPOS), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).',
-      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Lbl': 'DOM Virtualization',
       'proj.tokInv3Val': 'PageDomVirtualizer שומר ב-DOM חלון פעיל של 3 עמודים בלבד ([K-1, K, K+1]), עם שכבת סמן דו-כיווני בקצב 120fps ותקשורת IPC בינארית (TOKB).',
       'proj.crateCore': 'מודל TDM אי-מוטבילי, ropey B-Tree Rope, מזהי ULID, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.',
       'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, עימוד 2–4 טורים בש"ס וחיתוך Scanline לצורת L.',
@@ -114,18 +115,25 @@
       'tech.lblTooling': 'אבחון וסביבה',
 
       'contact.formTitle': 'שליחת פנייה ישירה',
-      'contact.formBadge': 'GitHub Issue Prefill',
+      'contact.formBadge': 'Direct GitHub Issue',
       'contact.labelName': 'שם / כינוי',
       'contact.phName': 'שם השולח או הארגון',
       'contact.labelTitle': 'נושא הפנייה',
       'contact.phTitle': 'למשל: הזדמנות תעסוקה / ייעוץ במערכות Rust / פרויקט',
       'contact.labelMessage': 'תוכן ההודעה',
       'contact.phMessage': 'תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת...',
-      'contact.btn': 'המשך לפתיחת פנייה ב-GitHub',
+      'contact.btn': 'שליחת פנייה ישירה',
+      'contact.btnSending': 'שולח ל-GitHub Actions...',
+      'contact.sentSuccess': 'הפנייה נשלחה בהצלחה ותיפתח כ-Issue ב-GitHub תוך שניות ספורות.',
+      'contact.sentError': 'שליחת הפנייה נכשלה. נסו שוב בעוד רגע או פנו דרך אחד הערוצים הנוספים.',
+      'contact.noEndpoint': 'כתובת ה-Relay לשליחה ישירה טרם חוברה לטופס (data-endpoint). ניתן לחבר את .github/contact-relay-worker.js כדי לפתוח Issues אוטומטית מהאתר.',
       'contact.infoTitle': 'זמינות וזמן תגובה',
       'contact.statusText': 'מענה תוך 24–48 שעות בימי עבודה',
       'contact.infoText': 'כל פנייה נקראת ישירות. מתאים לפניות בנושאי הצעות עבודה במערכות ליבה, ייעוץ לביצועים, או שיתופי פעולה טכנולוגיים.',
       'contact.channelsTitle': 'ערוצים נוספים',
+      'contact.chGithub': 'פרופיל GitHub',
+      'contact.chMitmachim': 'מתמחים טופ (@המלאך)',
+      'contact.chBina': 'בינה טופ (@המלאך)',
 
       'footer.tagline': 'הנדסת מערכות, ביצועים וקוד פתוח.',
       'footer.top': '↑ חזרה לראש הדף'
@@ -153,7 +161,8 @@
       'void.skipLabel': 'No time. Straight to results.',
       'void.skipSub': 'Skip directly to systems & contact',
 
-      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.activeCount': 'Active Systems: 05',
+      'proj.registryMode': 'Deterministic Build',
       'proj.filterAll': 'ALL [05]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'View Repository on GitHub',
@@ -170,11 +179,11 @@
       'proj.tokTabPipeline': '01 // DATA PIPELINE',
       'proj.tokTabCrates': '02 // RUST CRATES (7)',
       'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
-      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'Zero browser polyfills (no Paged.js/Vivliostyle). All page geometry is computed in Rust (tok-typeset) in exact DTP points and projected onto a rigid DOM.',
-      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Lbl': 'Typographic Kernel',
       'proj.tokInv2Val': 'Global Knuth-Plass line breaking, Cassowary linear constraint solver, MasoreticShaper (rustybuzz GPOS), and 3-tier Hebrew justification (spacing → letter stretching → ±2% micro-tracking).',
-      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Lbl': 'DOM Virtualization',
       'proj.tokInv3Val': 'PageDomVirtualizer keeps only a 3-page active window ([K-1, K, K+1]) in the DOM, paired with a 120fps dual-caret overlay and TOKB binary IPC framing.',
       'proj.crateCore': 'Immutable TDM document tree, ropey B-Tree Rope, ULIDs, Hebrew gematria (taboo table), and canonical niqqud/te\'amim normalizer.',
       'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, 2–4 column Talmudic co-pagination, and Scanline L-shape polygon wrapping.',
@@ -228,18 +237,25 @@
       'tech.lblTooling': 'Diagnostics & Environment',
 
       'contact.formTitle': 'Direct Contact Inquiry',
-      'contact.formBadge': 'GitHub Issue Prefill',
+      'contact.formBadge': 'Direct GitHub Issue',
       'contact.labelName': 'Name / Handle',
       'contact.phName': 'Your name or organization',
       'contact.labelTitle': 'Subject',
       'contact.phTitle': 'e.g., Engineering Role / Rust Systems Consulting / Project',
       'contact.labelMessage': 'Message Content',
       'contact.phMessage': 'Describe the project scope, technical challenge, or opportunity...',
-      'contact.btn': 'Proceed to Open Issue on GitHub',
+      'contact.btn': 'Send Direct Inquiry',
+      'contact.btnSending': 'Dispatching to GitHub Actions...',
+      'contact.sentSuccess': 'Inquiry dispatched successfully and will open as a GitHub Issue within seconds.',
+      'contact.sentError': 'Failed to send inquiry. Please try again shortly or use one of the alternative channels.',
+      'contact.noEndpoint': 'Direct relay endpoint (data-endpoint) is not configured yet. Connect .github/contact-relay-worker.js to open GitHub Issues directly from the site.',
       'contact.infoTitle': 'Availability & Response',
       'contact.statusText': 'Response within 24–48 hours on business days',
       'contact.infoText': 'Every inquiry is read directly. Ideal for inquiries regarding systems engineering positions, performance consulting, or open-source collaboration.',
       'contact.channelsTitle': 'Alternative Channels',
+      'contact.chGithub': 'GitHub Profile',
+      'contact.chMitmachim': 'Mitmachim Top (@המלאך)',
+      'contact.chBina': 'Bina Top (@המלאך)',
 
       'footer.tagline': 'Systems engineering, performance, and open source.',
       'footer.top': '↑ Back to Top'
@@ -267,7 +283,8 @@
       'void.skipLabel': 'Pas le temps. Directement aux résultats.',
       'void.skipSub': 'Accès direct aux systèmes et au contact',
 
-      'proj.registryMode': 'DETERMINISTIC_BUILD',
+      'proj.activeCount': 'Active Systems: 05',
+      'proj.registryMode': 'Deterministic Build',
       'proj.filterAll': 'ALL [05]',
       'proj.leadBadge': 'ARCHITECTURE PRINCIPALE',
       'proj.linkGithub': 'Voir le dépôt sur GitHub',
@@ -284,11 +301,11 @@
       'proj.tokTabPipeline': '01 // PIPELINE DE DONNÉES',
       'proj.tokTabCrates': '02 // CRATES RUST (7)',
       'proj.tokTabPrepress': '03 // PRÉ-PRESSE & STOCKAGE',
-      'proj.tokInv1Lbl': 'ZERO_BROWSER_LAYOUT',
+      'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'Zéro polyfill navigateur (sans Paged.js/Vivliostyle). Toute la géométrie est calculée en Rust (tok-typeset) en points DTP exacts.',
-      'proj.tokInv2Lbl': 'TYPOGRAPHIC_KERNEL',
+      'proj.tokInv2Lbl': 'Typographic Kernel',
       'proj.tokInv2Val': 'Césure globale Knuth-Plass, solveur Cassowary, MasoreticShaper (rustybuzz GPOS) et justification hébraïque à 3 niveaux.',
-      'proj.tokInv3Lbl': 'DOM_VIRTUALIZATION',
+      'proj.tokInv3Lbl': 'DOM Virtualization',
       'proj.tokInv3Val': 'PageDomVirtualizer maintient uniquement 3 pages actives ([K-1, K, K+1]) dans le DOM avec curseur 120fps et IPC binaire TOKB.',
       'proj.crateCore': 'Arbre TDM immuable, B-Tree Rope (ropey), ULID, gématrie hébraïque et normalisation canonique du niqqud.',
       'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, co-pagination 2–4 colonnes et habillage en L par scanline.',
@@ -342,18 +359,25 @@
       'tech.lblTooling': 'Outils & Environnement',
 
       'contact.formTitle': 'Envoyer un Message Direct',
-      'contact.formBadge': 'GitHub Issue Prefill',
+      'contact.formBadge': 'Direct GitHub Issue',
       'contact.labelName': 'Nom / Pseudo',
       'contact.phName': 'Votre nom ou organisation',
       'contact.labelTitle': 'Objet',
       'contact.phTitle': 'ex. Offre d\'emploi / Conseil systèmes Rust / Projet',
       'contact.labelMessage': 'Message',
       'contact.phMessage': 'Décrivez le projet, le défi technique ou l\'opportunité...',
-      'contact.btn': 'Continuer vers GitHub Issue',
+      'contact.btn': 'Envoyer le message',
+      'contact.btnSending': 'Envoi via GitHub Actions...',
+      'contact.sentSuccess': 'Message envoyé avec succès — un ticket GitHub va être ouvert automatiquement.',
+      'contact.sentError': 'Échec de l\'envoi. Veuillez réessayer ou utiliser un autre canal.',
+      'contact.noEndpoint': 'Le relais direct (data-endpoint) n\'est pas encore configuré. Connectez .github/contact-relay-worker.js pour ouvrir des tickets automatiquement.',
       'contact.infoTitle': 'Disponibilité & Réponses',
       'contact.statusText': 'Réponse sous 24 à 48 heures ouvrées',
       'contact.infoText': 'Chaque message est lu personnellement. Idéal pour échanger sur des projets systèmes, de l\'optimisation de code ou de l\'open source.',
       'contact.channelsTitle': 'Autres Canaux',
+      'contact.chGithub': 'Profil GitHub',
+      'contact.chMitmachim': 'Mitmachim Top (@המלאך)',
+      'contact.chBina': 'Bina Top (@המלאך)',
 
       'footer.tagline': 'Ingénierie système, performance et open source.',
       'footer.top': '↑ Haut de page'
@@ -363,7 +387,18 @@
   const supportedLangs = ['he', 'en', 'fr'];
   const langLabels = { he: 'עברית', en: 'EN', fr: 'FR' };
 
-  let currentLang = localStorage.getItem('amlaach_lang') || 'he';
+  function detectInitialLanguage() {
+    try {
+      const saved = localStorage.getItem('amlaach_lang');
+      if (supportedLangs.includes(saved)) return saved;
+    } catch (e) {}
+    const navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    if (navLang.startsWith('he') || navLang.startsWith('iw')) return 'he';
+    if (navLang.startsWith('fr')) return 'fr';
+    return 'en';
+  }
+
+  let currentLang = detectInitialLanguage();
   let currentTheme = localStorage.getItem('amlaach_theme') || 'dark';
 
   // DOM Elements
@@ -401,10 +436,14 @@
     });
   }
 
-  function setLanguage(lang) {
-    if (!supportedLangs.includes(lang)) lang = 'he';
+  function setLanguage(lang, persist = true) {
+    if (!supportedLangs.includes(lang)) lang = 'en';
     currentLang = lang;
-    localStorage.setItem('amlaach_lang', lang);
+    if (persist) {
+      try {
+        localStorage.setItem('amlaach_lang', lang);
+      } catch (e) {}
+    }
 
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
@@ -472,13 +511,60 @@
 
     let width, height, dpr;
     let nodes = [];
+    let activeNodes = [];
     let connections = [];
+    const staticCanvas = document.createElement('canvas');
+    const staticCtx = staticCanvas.getContext('2d');
     const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
     let prefersReducedMotion = motionQuery.matches;
     let rafId = null;
 
     function isAnimated() {
       return !prefersReducedMotion && width >= 768;
+    }
+
+    function buildStaticLayer() {
+      if (!staticCtx || !width || !height) return;
+      staticCanvas.width = Math.floor(width * dpr);
+      staticCanvas.height = Math.floor(height * dpr);
+      staticCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      staticCtx.clearRect(0, 0, width, height);
+
+      const spacing = width < 480 ? 100 : (width < 768 ? 80 : 60);
+      const gridColor = currentTheme === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.05)';
+      const accentRgb = currentTheme === 'dark' ? '100,180,255' : '0,100,200';
+
+      staticCtx.strokeStyle = gridColor;
+      staticCtx.lineWidth = 0.5;
+      staticCtx.beginPath();
+      for (let x = 0; x <= width; x += spacing) {
+        staticCtx.moveTo(x, 0); staticCtx.lineTo(x, height);
+      }
+      for (let y = 0; y <= height; y += spacing) {
+        staticCtx.moveTo(0, y); staticCtx.lineTo(width, y);
+      }
+      staticCtx.stroke();
+
+      nodes.forEach(n => {
+        if (n.active && isAnimated()) return;
+        staticCtx.fillStyle = n.active
+          ? `rgba(${accentRgb},${(n.baseOpacity * 2).toFixed(3)})`
+          : (currentTheme === 'dark' ? `rgba(255,255,255,${n.baseOpacity})` : `rgba(0,0,0,${n.baseOpacity})`);
+        staticCtx.beginPath();
+        staticCtx.arc(n.x, n.y, 2, 0, Math.PI * 2);
+        staticCtx.fill();
+      });
+
+      if (isAnimated()) {
+        staticCtx.strokeStyle = gridColor;
+        staticCtx.lineWidth = 0.5;
+        connections.forEach(c => {
+          staticCtx.beginPath();
+          staticCtx.moveTo(c.n1.x, c.n1.y);
+          staticCtx.lineTo(c.n2.x, c.n2.y);
+          staticCtx.stroke();
+        });
+      }
     }
 
     function resize() {
@@ -489,12 +575,14 @@
       canvas.height = Math.floor(height * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       initNodes();
+      buildStaticLayer();
       renderFrame(performance.now());
       syncLoop();
     }
 
     function initNodes() {
       nodes = [];
+      activeNodes = [];
       connections = [];
       const spacing = width < 480 ? 100 : (width < 768 ? 80 : 60);
       const cols = Math.ceil(width / spacing);
@@ -503,13 +591,15 @@
       for (let i = 0; i <= cols; i++) {
         for (let j = 0; j <= rows; j++) {
           if (Math.random() > 0.7) {
-            nodes.push({
+            const node = {
               x: i * spacing,
               y: j * spacing,
               baseOpacity: Math.random() * 0.07 + 0.08,
               pulsePhase: Math.random() * Math.PI * 2,
               active: Math.random() > 0.9
-            });
+            };
+            nodes.push(node);
+            if (node.active) activeNodes.push(node);
           }
         }
       }
@@ -529,58 +619,33 @@
 
     function renderFrame(time) {
       ctx.clearRect(0, 0, width, height);
+      ctx.drawImage(staticCanvas, 0, 0, width, height);
 
-      const spacing = width < 480 ? 100 : (width < 768 ? 80 : 60);
-      const animate = isAnimated();
+      if (!isAnimated()) return;
 
-      const gridColor = currentTheme === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.05)';
       const accentRgb = currentTheme === 'dark' ? '100,180,255' : '0,100,200';
       const accentColor = `rgba(${accentRgb},0.8)`;
 
-      ctx.strokeStyle = gridColor;
-      ctx.lineWidth = 0.5;
-      ctx.beginPath();
-      for (let x = 0; x <= width; x += spacing) {
-        ctx.moveTo(x, 0); ctx.lineTo(x, height);
-      }
-      for (let y = 0; y <= height; y += spacing) {
-        ctx.moveTo(0, y); ctx.lineTo(width, y);
-      }
-      ctx.stroke();
-
-      nodes.forEach(n => {
-        let op = n.baseOpacity;
-        if (animate && n.active) {
-          op = n.baseOpacity + Math.sin(time / 1000 + n.pulsePhase) * 0.07;
-        }
-        ctx.fillStyle = n.active
-          ? `rgba(${accentRgb},${(op * 2).toFixed(3)})`
-          : (currentTheme === 'dark' ? `rgba(255,255,255,${op})` : `rgba(0,0,0,${op})`);
+      activeNodes.forEach(n => {
+        const op = n.baseOpacity + Math.sin(time / 1000 + n.pulsePhase) * 0.07;
+        ctx.fillStyle = `rgba(${accentRgb},${(op * 2).toFixed(3)})`;
         ctx.beginPath();
         ctx.arc(n.x, n.y, 2, 0, Math.PI * 2);
         ctx.fill();
       });
 
-      if (animate) {
-        connections.forEach(c => {
-          ctx.strokeStyle = gridColor;
-          ctx.beginPath();
-          ctx.moveTo(c.n1.x, c.n1.y);
-          ctx.lineTo(c.n2.x, c.n2.y);
-          ctx.stroke();
+      connections.forEach(c => {
+        c.progress += (fpsInterval / 8000);
+        if (c.progress > 1) c.progress = 0;
 
-          c.progress += (fpsInterval / 8000); // 8 seconds to travel
-          if (c.progress > 1) c.progress = 0;
+        const px = c.n1.x + (c.n2.x - c.n1.x) * c.progress;
+        const py = c.n1.y + (c.n2.y - c.n1.y) * c.progress;
 
-          const px = c.n1.x + (c.n2.x - c.n1.x) * c.progress;
-          const py = c.n1.y + (c.n2.y - c.n1.y) * c.progress;
-
-          ctx.fillStyle = accentColor;
-          ctx.beginPath();
-          ctx.arc(px, py, 1.5, 0, Math.PI * 2);
-          ctx.fill();
-        });
-      }
+        ctx.fillStyle = accentColor;
+        ctx.beginPath();
+        ctx.arc(px, py, 1.5, 0, Math.PI * 2);
+        ctx.fill();
+      });
     }
 
     function draw(time) {
@@ -604,6 +669,7 @@
     }
 
     redrawStaticGrid = () => {
+      buildStaticLayer();
       if (!isAnimated()) {
         renderFrame(performance.now());
       }
@@ -824,6 +890,11 @@
 
     document.documentElement.classList.add('js-anim');
 
+    const projectsEl = document.getElementById('projects');
+    if (projectsEl) {
+      projectsEl.classList.add('visible');
+    }
+
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -834,6 +905,7 @@
     }, { threshold: 0.08 });
 
     sections.forEach(s => {
+      if (s.id === 'projects') return;
       observer.observe(s);
     });
   }
@@ -901,40 +973,67 @@
   }
 
   // --------------------------------------------------------------------------
-  // 10. Contact Form Logic — Prefilled GitHub Issue
+  // 10. Contact Form Logic — Direct On-Site Dispatch to GitHub Actions
   // --------------------------------------------------------------------------
   function initContactForm() {
     if (!contactForm) return;
 
-    contactForm.addEventListener('submit', (e) => {
+    const submitBtn = document.getElementById('contact-submit-btn');
+    const feedbackEl = document.getElementById('contact-feedback');
+
+    function showFeedback(message, type) {
+      if (!feedbackEl) return;
+      feedbackEl.textContent = message;
+      feedbackEl.className = `contact-feedback ${type ? `is-${type}` : ''}`.trim();
+      feedbackEl.hidden = false;
+    }
+
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const nameInput = document.getElementById('contact-name');
       const titleInput = document.getElementById('contact-title');
       const msgInput = document.getElementById('contact-message');
 
-      const senderName = nameInput ? nameInput.value.trim() : '';
+      const name = nameInput ? nameInput.value.trim() : '';
       const subject = titleInput ? titleInput.value.trim() : '';
-      const messageContent = msgInput ? msgInput.value.trim() : '';
+      const message = msgInput ? msgInput.value.trim() : '';
 
-      if (!subject || !messageContent) return;
+      if (!subject || !message) return;
 
-      const issueTitle = `[Contact]: ${subject}`;
-      const issueBody = [
-        '### Portfolio Contact Inquiry',
-        '',
-        `**From:** ${senderName || 'Anonymous'}`,
-        `**Subject:** ${subject}`,
-        `**Date:** ${new Date().toISOString()}`,
-        '',
-        '---',
-        '',
-        messageContent
-      ].join('\n');
+      const endpoint = (contactForm.getAttribute('data-endpoint') || '').trim();
+      const dict = translations[currentLang] || translations.en;
 
-      const githubUrl = `https://github.com/AMLAACH/personal-site/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+      if (!endpoint) {
+        showFeedback(dict['contact.noEndpoint'], 'error');
+        return;
+      }
 
-      window.open(githubUrl, '_blank', 'noopener,noreferrer');
+      const btnSpan = submitBtn ? submitBtn.querySelector('span') : null;
+      const originalLabel = btnSpan ? btnSpan.textContent : '';
+      if (submitBtn) submitBtn.disabled = true;
+      if (btnSpan && dict['contact.btnSending']) {
+        btnSpan.textContent = dict['contact.btnSending'];
+      }
+      if (feedbackEl) feedbackEl.hidden = true;
+
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, subject, message })
+        });
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        contactForm.reset();
+        showFeedback(dict['contact.sentSuccess'], 'success');
+      } catch (err) {
+        showFeedback(dict['contact.sentError'], 'error');
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (btnSpan) btnSpan.textContent = originalLabel;
+      }
     });
   }
 
@@ -970,28 +1069,55 @@
     document.body.classList.add('is-void-locked');
     if (mainContent) mainContent.setAttribute('inert', '');
 
-    const SCRIPT = [
-      { text: 'חושבים שראיתם הכל?', fadeIn: 650, hold: 1150, fadeOut: 450, gap: 300 },
-      { text: 'עוד לא ראיתם כלום.', fadeIn: 450, hold: 1050, fadeOut: 400, gap: 380 },
-      { text: 'רוב האתרים נבנו כדי שתגללו.', fadeIn: 550, hold: 1200, fadeOut: 420, gap: 260 },
-      { text: 'המערכות שלי נבנו כדי שלא תוכלו להוריד את העיניים.', fadeIn: 600, hold: 1450, fadeOut: 450, gap: 350 },
-      { text: 'אפס הקצאות מיותרות. אפס רעש. הנדסה טהורה.', fadeIn: 550, hold: 1450, fadeOut: 450, gap: 450 },
-      { text: 'תנשמו.', fadeIn: 450, hold: 800, fadeOut: 350, gap: 850 },
-      { text: 'ברוכים הבאים למוח שלי.', fadeIn: 650, hold: 1350, fadeOut: 550, gap: 200 }
-    ];
+    const SCRIPTS = {
+      he: [
+        { text: 'חושבים שראיתם הכל?', mode: 'rise', fadeIn: 650, hold: 1150, fadeOut: 450, gap: 300 },
+        { text: 'עוד לא ראיתם כלום.', mode: 'focus', fadeIn: 480, hold: 1050, fadeOut: 400, gap: 380 },
+        { text: 'רוב האתרים נבנו כדי שתגללו.', mode: 'sweep', fadeIn: 580, hold: 1200, fadeOut: 420, gap: 260 },
+        { text: 'המערכות שלי נבנו כדי שלא תוכלו להוריד את העיניים.', mode: 'focus', fadeIn: 620, hold: 1450, fadeOut: 450, gap: 350 },
+        { text: 'אפס הקצאות מיותרות. אפס רעש. הנדסה טהורה.', mode: 'sweep', fadeIn: 560, hold: 1450, fadeOut: 450, gap: 450 },
+        { text: 'תנשמו.', mode: 'breath', fadeIn: 480, hold: 820, fadeOut: 380, gap: 820 },
+        { text: 'ברוכים הבאים למוח שלי.', mode: 'breath', fadeIn: 680, hold: 1350, fadeOut: 550, gap: 200 }
+      ],
+      en: [
+        { text: 'Think you have seen it all?', mode: 'rise', fadeIn: 650, hold: 1150, fadeOut: 450, gap: 300 },
+        { text: 'You haven\'t seen anything yet.', mode: 'focus', fadeIn: 480, hold: 1050, fadeOut: 400, gap: 380 },
+        { text: 'Most sites are built for scrolling.', mode: 'sweep', fadeIn: 580, hold: 1200, fadeOut: 420, gap: 260 },
+        { text: 'My systems are built so you cannot look away.', mode: 'focus', fadeIn: 620, hold: 1450, fadeOut: 450, gap: 350 },
+        { text: 'Zero wasted allocations. Zero noise. Pure engineering.', mode: 'sweep', fadeIn: 560, hold: 1450, fadeOut: 450, gap: 450 },
+        { text: 'Breathe.', mode: 'breath', fadeIn: 480, hold: 820, fadeOut: 380, gap: 820 },
+        { text: 'Welcome to my mind.', mode: 'breath', fadeIn: 680, hold: 1350, fadeOut: 550, gap: 200 }
+      ],
+      fr: [
+        { text: 'Vous pensez avoir tout vu ?', mode: 'rise', fadeIn: 650, hold: 1150, fadeOut: 450, gap: 300 },
+        { text: 'Vous n\'avez encore rien vu.', mode: 'focus', fadeIn: 480, hold: 1050, fadeOut: 400, gap: 380 },
+        { text: 'La plupart des sites sont faits pour défiler.', mode: 'sweep', fadeIn: 580, hold: 1200, fadeOut: 420, gap: 260 },
+        { text: 'Mes systèmes sont conçus pour captiver votre regard.', mode: 'focus', fadeIn: 620, hold: 1450, fadeOut: 450, gap: 350 },
+        { text: 'Zéro allocation superflue. Zéro bruit. Ingénierie pure.', mode: 'sweep', fadeIn: 560, hold: 1450, fadeOut: 450, gap: 450 },
+        { text: 'Respirez.', mode: 'breath', fadeIn: 480, hold: 820, fadeOut: 380, gap: 820 },
+        { text: 'Bienvenue dans mon esprit.', mode: 'breath', fadeIn: 680, hold: 1350, fadeOut: 550, gap: 200 }
+      ]
+    };
 
-    let cursor = 0;
-    const beats = SCRIPT.map((item) => {
-      const start = cursor;
-      const end = start + item.fadeIn + item.hold + item.fadeOut;
-      cursor = end + item.gap;
-      return { ...item, start, end };
-    });
-    const TOTAL_DURATION = cursor;
+    let beats = [];
+    let TOTAL_DURATION = 0;
+
+    function buildBeats(lang) {
+      const script = SCRIPTS[lang] || SCRIPTS.en;
+      let cursor = 0;
+      beats = script.map((item) => {
+        const start = cursor;
+        const end = start + item.fadeIn + item.hold + item.fadeOut;
+        cursor = end + item.gap;
+        return { ...item, start, end };
+      });
+      TOTAL_DURATION = cursor;
+    }
 
     const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));
     const easeInCubic = (t) => t * t * t;
     const clamp01 = (v) => Math.max(0, Math.min(1, v));
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const state = {
       active: false,
@@ -1010,21 +1136,23 @@
       }
     }
 
-    function releaseToProjects(instant) {
+    function releaseOverlay(targetSection, instant) {
       stopTimeline();
       document.body.classList.remove('is-void-locked');
       if (mainContent) mainContent.removeAttribute('inert');
 
       stage.classList.add('is-exiting');
-      if (projectsSection) {
-        projectsSection.scrollIntoView({ behavior: instant ? 'auto' : 'smooth', block: 'start' });
+      if (targetSection) {
+        targetSection.scrollIntoView({ behavior: instant ? 'auto' : 'smooth', block: 'start' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'auto' });
       }
       window.setTimeout(() => stage.remove(), 750);
     }
 
     function renderAt(elapsed) {
       if (elapsed >= TOTAL_DURATION) {
-        releaseToProjects(false);
+        releaseOverlay(null, false);
         return;
       }
 
@@ -1042,28 +1170,85 @@
 
       const local = elapsed - beat.start;
       let opacity = 1;
-      let translateY = 0;
+      let transform = 'translate3d(0, 0, 0)';
+      let filter = 'none';
+      let clipPath = 'inset(0 0% 0 0%)';
       let spacingEm = 0;
 
-      if (local < beat.fadeIn) {
-        const p = easeOutExpo(clamp01(local / beat.fadeIn));
-        opacity = p;
-        translateY = (1 - p) * 14;
-        spacingEm = (1 - p) * -0.02;
-      } else if (local < beat.fadeIn + beat.hold) {
-        const p = clamp01((local - beat.fadeIn) / beat.hold);
-        opacity = 1;
-        translateY = 0;
-        spacingEm = p * 0.018;
+      if (prefersReducedMotion) {
+        if (local < beat.fadeIn) opacity = clamp01(local / beat.fadeIn);
+        else if (local >= beat.fadeIn + beat.hold) {
+          opacity = 1 - clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut);
+        }
+      } else if (beat.mode === 'focus') {
+        if (local < beat.fadeIn) {
+          const p = easeOutExpo(clamp01(local / beat.fadeIn));
+          opacity = p;
+          transform = `scale(${(1.07 - p * 0.07).toFixed(4)})`;
+          filter = `blur(${((1 - p) * 8).toFixed(2)}px)`;
+        } else if (local < beat.fadeIn + beat.hold) {
+          const p = clamp01((local - beat.fadeIn) / beat.hold);
+          transform = `scale(${(1 - p * 0.01).toFixed(4)})`;
+        } else {
+          const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
+          opacity = 1 - p;
+          transform = `scale(${(0.99 - p * 0.04).toFixed(4)})`;
+          filter = `blur(${(p * 4).toFixed(2)}px)`;
+        }
+      } else if (beat.mode === 'sweep') {
+        if (local < beat.fadeIn) {
+          const p = easeOutExpo(clamp01(local / beat.fadeIn));
+          opacity = Math.min(1, p * 1.4);
+          const insetX = ((1 - p) * 48).toFixed(2);
+          clipPath = `inset(0 ${insetX}% 0 ${insetX}%)`;
+          spacingEm = (1 - p) * 0.04;
+        } else if (local < beat.fadeIn + beat.hold) {
+          const p = clamp01((local - beat.fadeIn) / beat.hold);
+          spacingEm = p * 0.012;
+        } else {
+          const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
+          opacity = 1 - p;
+          const insetX = (p * 46).toFixed(2);
+          clipPath = `inset(0 ${insetX}% 0 ${insetX}%)`;
+          spacingEm = 0.012 + p * 0.02;
+        }
+      } else if (beat.mode === 'breath') {
+        if (local < beat.fadeIn) {
+          const p = easeOutExpo(clamp01(local / beat.fadeIn));
+          opacity = p;
+          transform = `scale(${(0.97 + p * 0.03).toFixed(4)})`;
+        } else if (local < beat.fadeIn + beat.hold) {
+          const p = clamp01((local - beat.fadeIn) / beat.hold);
+          transform = `scale(${(1 + Math.sin(p * Math.PI) * 0.018).toFixed(4)})`;
+        } else {
+          const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
+          opacity = 1 - p;
+          transform = `scale(${(1 + p * 0.025).toFixed(4)})`;
+          filter = `blur(${(p * 3).toFixed(2)}px)`;
+        }
       } else {
-        const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
-        opacity = 1 - p;
-        translateY = -p * 10;
-        spacingEm = 0.018 + p * 0.01;
+        // Default: 'rise'
+        if (local < beat.fadeIn) {
+          const p = easeOutExpo(clamp01(local / beat.fadeIn));
+          opacity = p;
+          transform = `translate3d(0, ${((1 - p) * 18).toFixed(2)}px, 0)`;
+          filter = `blur(${((1 - p) * 5).toFixed(2)}px)`;
+          spacingEm = (1 - p) * -0.02;
+        } else if (local < beat.fadeIn + beat.hold) {
+          const p = clamp01((local - beat.fadeIn) / beat.hold);
+          spacingEm = p * 0.016;
+        } else {
+          const p = easeInCubic(clamp01((local - beat.fadeIn - beat.hold) / beat.fadeOut));
+          opacity = 1 - p;
+          transform = `translate3d(0, ${(-p * 12).toFixed(2)}px, 0)`;
+          spacingEm = 0.016 + p * 0.01;
+        }
       }
 
       narrativeLine.style.opacity = opacity.toFixed(4);
-      narrativeLine.style.transform = `translate3d(0, ${translateY.toFixed(2)}px, 0)`;
+      narrativeLine.style.transform = transform;
+      narrativeLine.style.filter = filter;
+      narrativeLine.style.clipPath = clipPath;
       narrativeLine.style.letterSpacing = `${spacingEm.toFixed(4)}em`;
     }
 
@@ -1084,10 +1269,12 @@
     }
 
     function startTimeline() {
+      buildBeats(currentLang);
       state.active = true;
       state.paused = document.visibilityState !== 'visible';
       state.elapsedMs = 0;
       state.lastTs = null;
+      state.renderedIndex = -1;
       if (!state.paused) {
         state.rafId = window.requestAnimationFrame(tick);
       }
@@ -1111,7 +1298,7 @@
     });
 
     if (btnSkip) {
-      btnSkip.addEventListener('click', () => releaseToProjects(true));
+      btnSkip.addEventListener('click', () => releaseOverlay(projectsSection, true));
     }
 
     if (btnJourney) {
@@ -1203,9 +1390,9 @@
   // 12. Initialization
   // --------------------------------------------------------------------------
   document.addEventListener('DOMContentLoaded', () => {
+    setLanguage(currentLang, false);
     initMagneticVoid();
     initYear();
-    setLanguage(currentLang);
     setTheme(currentTheme);
     initGrid();
     initSystemMap();

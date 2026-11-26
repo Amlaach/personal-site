@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl" data-theme="dark">
+<html lang="he" dir="rtl" data-theme="dark" translate="yes">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -49,7 +49,8 @@
         "url": "https://amlaach.github.io/personal-site/",
         "sameAs": [
           "https://github.com/AMLAACH",
-          "https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A"
+          "https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A",
+          "https://bina.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A"
         ],
         "knowsAbout": [
           "Rust",
@@ -103,10 +104,14 @@
     (function () {
       try {
         var lang = localStorage.getItem('amlaach_lang');
-        if (lang === 'en' || lang === 'fr' || lang === 'he') {
-          document.documentElement.lang = lang;
-          document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+        if (lang !== 'en' && lang !== 'fr' && lang !== 'he') {
+          var navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+          if (navLang.indexOf('he') === 0 || navLang.indexOf('iw') === 0) lang = 'he';
+          else if (navLang.indexOf('fr') === 0) lang = 'fr';
+          else lang = 'en';
         }
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
         var theme = localStorage.getItem('amlaach_theme');
         if (theme === 'light' || theme === 'dark') {
           document.documentElement.setAttribute('data-theme', theme);
@@ -115,7 +120,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="style.css?v=2.0.2">
+  <link rel="stylesheet" href="style.css?v=2.0.3">
 </head>
 <body>
 
@@ -255,16 +260,16 @@
         <div class="section-content">
           <div class="layer-label">
             <span class="layer-num">02</span>
-            <span class="layer-name">/ SYSTEMS_REGISTRY</span>
+            <span class="layer-name">/ Systems Registry</span>
           </div>
 
           <!-- Clinical Registry Toolbar -->
           <div class="registry-toolbar" role="region" aria-label="System Filters">
             <div class="registry-telemetry">
               <span class="telemetry-dot" aria-hidden="true"></span>
-              <span class="telemetry-code">ACTIVE_SYSTEMS: 05</span>
+              <span class="telemetry-code" data-i18n="proj.activeCount">Active Systems: 05</span>
               <span class="telemetry-sep">//</span>
-              <span class="telemetry-mode" data-i18n="proj.registryMode">DETERMINISTIC_BUILD</span>
+              <span class="telemetry-mode" data-i18n="proj.registryMode">Deterministic Build</span>
             </div>
             <div class="registry-filters" role="group" aria-label="Filter systems by domain">
               <button type="button" class="filter-chip active" data-filter="all" data-i18n="proj.filterAll">ALL [05]</button>
@@ -310,15 +315,15 @@
               <div class="project-diagram" id="diagram-typesetok" data-diagram="typesetok" aria-hidden="true"></div>
               <div class="spec-triad">
                 <div class="spec-cell">
-                  <span class="node-label" data-i18n="proj.tokInv1Lbl">ZERO_BROWSER_LAYOUT</span>
+                  <span class="node-label" data-i18n="proj.tokInv1Lbl">Zero Browser Layout</span>
                   <p class="node-val" data-i18n="proj.tokInv1Val">אפס ספריות Polyfill בדפדפן (ללא Paged.js/Vivliostyle). כל גיאומטריית העמוד מחושבת ב-Rust (tok-typeset) ביחידות DTP Points ומוקרנת להיטל DOM קשיח.</p>
                 </div>
                 <div class="spec-cell">
-                  <span class="node-label" data-i18n="proj.tokInv2Lbl">TYPOGRAPHIC_KERNEL</span>
+                  <span class="node-label" data-i18n="proj.tokInv2Lbl">Typographic Kernel</span>
                   <p class="node-val" data-i18n="proj.tokInv2Val">שבירת שורות גלובלית Knuth-Plass, פותר אילוצים Cassowary, שייפר מסורה (rustybuzz GPOS), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).</p>
                 </div>
                 <div class="spec-cell">
-                  <span class="node-label" data-i18n="proj.tokInv3Lbl">DOM_VIRTUALIZATION</span>
+                  <span class="node-label" data-i18n="proj.tokInv3Lbl">DOM Virtualization</span>
                   <p class="node-val" data-i18n="proj.tokInv3Val">PageDomVirtualizer שומר ב-DOM חלון פעיל של 3 עמודים בלבד ([K-1, K, K+1]), עם שכבת סמן דו-כיווני בקצב 120fps ותקשורת IPC בינארית (TOKB).</p>
                 </div>
               </div>
@@ -734,10 +739,10 @@
             <div class="channel-form-box">
               <div class="channel-header">
                 <h2 class="channel-title" data-i18n="contact.formTitle">שליחת פנייה ישירה</h2>
-                <span class="channel-status" data-i18n="contact.formBadge">GitHub Issue Prefill</span>
+                <span class="channel-status" data-i18n="contact.formBadge">Direct GitHub Issue</span>
               </div>
               
-              <form id="contact-form" class="sys-form">
+              <form id="contact-form" class="sys-form" data-endpoint="">
                 <div class="sys-form-group">
                   <label for="contact-name" data-i18n="contact.labelName">שם / כינוי</label>
                   <input type="text" id="contact-name" class="sys-input" placeholder="שם השולח או הארגון" required data-i18n-placeholder="contact.phName">
@@ -753,9 +758,12 @@
                   <textarea id="contact-message" class="sys-input sys-textarea" rows="4" placeholder="תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת..." required data-i18n-placeholder="contact.phMessage"></textarea>
                 </div>
 
-                <button type="submit" class="sys-btn sys-btn-primary">
-                  <span data-i18n="contact.btn">המשך לפתיחת פנייה ב-GitHub</span>
-                </button>
+                <div class="contact-form-actions">
+                  <button type="submit" class="sys-btn sys-btn-primary" id="contact-submit-btn">
+                    <span data-i18n="contact.btn">שליחת פנייה ישירה</span>
+                  </button>
+                </div>
+                <div id="contact-feedback" class="contact-feedback" role="status" aria-live="polite" hidden></div>
               </form>
             </div>
 
@@ -774,8 +782,9 @@
               <div class="sys-info-block">
                 <h3 class="sys-info-title" data-i18n="contact.channelsTitle">ערוצים נוספים</h3>
                 <ul class="sys-links-list">
-                  <li><a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer">GitHub Profile &rarr;</a></li>
-                  <li><a href="https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer">מתמחים טופ (@המלאך) &rarr;</a></li>
+                  <li><a href="https://github.com/AMLAACH" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.chGithub">GitHub Profile</span> <span class="arr" aria-hidden="true">&rarr;</span></a></li>
+                  <li><a href="https://mitmachim.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.chMitmachim">מתמחים טופ (@המלאך)</span> <span class="arr" aria-hidden="true">&rarr;</span></a></li>
+                  <li><a href="https://bina.top/user/%D7%94%D7%9E%D7%9C%D7%90%D7%9A" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.chBina">בינה טופ (@המלאך)</span> <span class="arr" aria-hidden="true">&rarr;</span></a></li>
                 </ul>
               </div>
             </div>
@@ -797,6 +806,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=2.0.2"></script>
+  <script src="app.js?v=2.0.3"></script>
 </body>
 </html>
