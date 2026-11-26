@@ -739,10 +739,10 @@
             <div class="channel-form-box">
               <div class="channel-header">
                 <h2 class="channel-title" data-i18n="contact.formTitle">שליחת פנייה ישירה</h2>
-                <span class="channel-status" data-i18n="contact.formBadge">Direct GitHub Issue</span>
+                <span class="channel-status" data-i18n="contact.formBadge">GitHub Issue Prefill</span>
               </div>
               
-              <form id="contact-form" class="sys-form" data-endpoint="">
+              <form id="contact-form" class="sys-form">
                 <div class="sys-form-group">
                   <label for="contact-name" data-i18n="contact.labelName">שם / כינוי</label>
                   <input type="text" id="contact-name" class="sys-input" placeholder="שם השולח או הארגון" required data-i18n-placeholder="contact.phName">
@@ -758,12 +758,9 @@
                   <textarea id="contact-message" class="sys-input sys-textarea" rows="4" placeholder="תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת..." required data-i18n-placeholder="contact.phMessage"></textarea>
                 </div>
 
-                <div class="contact-form-actions">
-                  <button type="submit" class="sys-btn sys-btn-primary" id="contact-submit-btn">
-                    <span data-i18n="contact.btn">שליחת פנייה ישירה</span>
-                  </button>
-                </div>
-                <div id="contact-feedback" class="contact-feedback" role="status" aria-live="polite" hidden></div>
+                <button type="submit" class="sys-btn sys-btn-primary">
+                  <span data-i18n="contact.btn">המשך לפתיחת פנייה ב-GitHub</span>
+                </button>
               </form>
             </div>
 

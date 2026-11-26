@@ -115,18 +115,14 @@
       'tech.lblTooling': 'אבחון וסביבה',
 
       'contact.formTitle': 'שליחת פנייה ישירה',
-      'contact.formBadge': 'Direct GitHub Issue',
+      'contact.formBadge': 'GitHub Issue Prefill',
       'contact.labelName': 'שם / כינוי',
       'contact.phName': 'שם השולח או הארגון',
       'contact.labelTitle': 'נושא הפנייה',
       'contact.phTitle': 'למשל: הזדמנות תעסוקה / ייעוץ במערכות Rust / פרויקט',
       'contact.labelMessage': 'תוכן ההודעה',
       'contact.phMessage': 'תארו את הפרויקט, האתגר הטכנולוגי או המשרה המוצעת...',
-      'contact.btn': 'שליחת פנייה ישירה',
-      'contact.btnSending': 'שולח ל-GitHub Actions...',
-      'contact.sentSuccess': 'הפנייה נשלחה בהצלחה ותיפתח כ-Issue ב-GitHub תוך שניות ספורות.',
-      'contact.sentError': 'שליחת הפנייה נכשלה. נסו שוב בעוד רגע או פנו דרך אחד הערוצים הנוספים.',
-      'contact.noEndpoint': 'כתובת ה-Relay לשליחה ישירה טרם חוברה לטופס (data-endpoint). ניתן לחבר את .github/contact-relay-worker.js כדי לפתוח Issues אוטומטית מהאתר.',
+      'contact.btn': 'המשך לפתיחת פנייה ב-GitHub',
       'contact.infoTitle': 'זמינות וזמן תגובה',
       'contact.statusText': 'מענה תוך 24–48 שעות בימי עבודה',
       'contact.infoText': 'כל פנייה נקראת ישירות. מתאים לפניות בנושאי הצעות עבודה במערכות ליבה, ייעוץ לביצועים, או שיתופי פעולה טכנולוגיים.',
@@ -237,18 +233,14 @@
       'tech.lblTooling': 'Diagnostics & Environment',
 
       'contact.formTitle': 'Direct Contact Inquiry',
-      'contact.formBadge': 'Direct GitHub Issue',
+      'contact.formBadge': 'GitHub Issue Prefill',
       'contact.labelName': 'Name / Handle',
       'contact.phName': 'Your name or organization',
       'contact.labelTitle': 'Subject',
       'contact.phTitle': 'e.g., Engineering Role / Rust Systems Consulting / Project',
       'contact.labelMessage': 'Message Content',
       'contact.phMessage': 'Describe the project scope, technical challenge, or opportunity...',
-      'contact.btn': 'Send Direct Inquiry',
-      'contact.btnSending': 'Dispatching to GitHub Actions...',
-      'contact.sentSuccess': 'Inquiry dispatched successfully and will open as a GitHub Issue within seconds.',
-      'contact.sentError': 'Failed to send inquiry. Please try again shortly or use one of the alternative channels.',
-      'contact.noEndpoint': 'Direct relay endpoint (data-endpoint) is not configured yet. Connect .github/contact-relay-worker.js to open GitHub Issues directly from the site.',
+      'contact.btn': 'Proceed to Open Issue on GitHub',
       'contact.infoTitle': 'Availability & Response',
       'contact.statusText': 'Response within 24–48 hours on business days',
       'contact.infoText': 'Every inquiry is read directly. Ideal for inquiries regarding systems engineering positions, performance consulting, or open-source collaboration.',
@@ -359,18 +351,14 @@
       'tech.lblTooling': 'Outils & Environnement',
 
       'contact.formTitle': 'Envoyer un Message Direct',
-      'contact.formBadge': 'Direct GitHub Issue',
+      'contact.formBadge': 'GitHub Issue Prefill',
       'contact.labelName': 'Nom / Pseudo',
       'contact.phName': 'Votre nom ou organisation',
       'contact.labelTitle': 'Objet',
       'contact.phTitle': 'ex. Offre d\'emploi / Conseil systèmes Rust / Projet',
       'contact.labelMessage': 'Message',
       'contact.phMessage': 'Décrivez le projet, le défi technique ou l\'opportunité...',
-      'contact.btn': 'Envoyer le message',
-      'contact.btnSending': 'Envoi via GitHub Actions...',
-      'contact.sentSuccess': 'Message envoyé avec succès — un ticket GitHub va être ouvert automatiquement.',
-      'contact.sentError': 'Échec de l\'envoi. Veuillez réessayer ou utiliser un autre canal.',
-      'contact.noEndpoint': 'Le relais direct (data-endpoint) n\'est pas encore configuré. Connectez .github/contact-relay-worker.js pour ouvrir des tickets automatiquement.',
+      'contact.btn': 'Continuer vers GitHub Issue',
       'contact.infoTitle': 'Disponibilité & Réponses',
       'contact.statusText': 'Réponse sous 24 à 48 heures ouvrées',
       'contact.infoText': 'Chaque message est lu personnellement. Idéal pour échanger sur des projets systèmes, de l\'optimisation de code ou de l\'open source.',
@@ -973,67 +961,40 @@
   }
 
   // --------------------------------------------------------------------------
-  // 10. Contact Form Logic — Direct On-Site Dispatch to GitHub Actions
+  // 10. Contact Form Logic — Prefilled GitHub Issue
   // --------------------------------------------------------------------------
   function initContactForm() {
     if (!contactForm) return;
 
-    const submitBtn = document.getElementById('contact-submit-btn');
-    const feedbackEl = document.getElementById('contact-feedback');
-
-    function showFeedback(message, type) {
-      if (!feedbackEl) return;
-      feedbackEl.textContent = message;
-      feedbackEl.className = `contact-feedback ${type ? `is-${type}` : ''}`.trim();
-      feedbackEl.hidden = false;
-    }
-
-    contactForm.addEventListener('submit', async (e) => {
+    contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
 
       const nameInput = document.getElementById('contact-name');
       const titleInput = document.getElementById('contact-title');
       const msgInput = document.getElementById('contact-message');
 
-      const name = nameInput ? nameInput.value.trim() : '';
+      const senderName = nameInput ? nameInput.value.trim() : '';
       const subject = titleInput ? titleInput.value.trim() : '';
-      const message = msgInput ? msgInput.value.trim() : '';
+      const messageContent = msgInput ? msgInput.value.trim() : '';
 
-      if (!subject || !message) return;
+      if (!subject || !messageContent) return;
 
-      const endpoint = (contactForm.getAttribute('data-endpoint') || '').trim();
-      const dict = translations[currentLang] || translations.en;
+      const issueTitle = `[Contact]: ${subject}`;
+      const issueBody = [
+        '### Portfolio Contact Inquiry',
+        '',
+        `**From:** ${senderName || 'Anonymous'}`,
+        `**Subject:** ${subject}`,
+        `**Date:** ${new Date().toISOString()}`,
+        '',
+        '---',
+        '',
+        messageContent
+      ].join('\n');
 
-      if (!endpoint) {
-        showFeedback(dict['contact.noEndpoint'], 'error');
-        return;
-      }
+      const githubUrl = `https://github.com/AMLAACH/personal-site/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
 
-      const btnSpan = submitBtn ? submitBtn.querySelector('span') : null;
-      const originalLabel = btnSpan ? btnSpan.textContent : '';
-      if (submitBtn) submitBtn.disabled = true;
-      if (btnSpan && dict['contact.btnSending']) {
-        btnSpan.textContent = dict['contact.btnSending'];
-      }
-      if (feedbackEl) feedbackEl.hidden = true;
-
-      try {
-        const res = await fetch(endpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, subject, message })
-        });
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status}`);
-        }
-        contactForm.reset();
-        showFeedback(dict['contact.sentSuccess'], 'success');
-      } catch (err) {
-        showFeedback(dict['contact.sentError'], 'error');
-      } finally {
-        if (submitBtn) submitBtn.disabled = false;
-        if (btnSpan) btnSpan.textContent = originalLabel;
-      }
+      window.open(githubUrl, '_blank', 'noopener,noreferrer');
     });
   }
 
