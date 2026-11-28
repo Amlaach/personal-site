@@ -1245,6 +1245,44 @@ main {
   margin-bottom: var(--space-16);
 }
 
+/* Fork / Original Project Attribution */
+.fork-attribution {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: var(--space-8);
+  margin-bottom: var(--space-12);
+  padding: 0.45rem 0.75rem;
+  background-color: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-xs);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.fork-attribution .fork-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.fork-attribution a {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.fork-attribution a:hover {
+  color: var(--text-primary);
+}
+
 .unit-spec-row {
   display: flex;
   flex-direction: column;
