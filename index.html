@@ -108,6 +108,9 @@
         if (theme === 'light' || theme === 'dark') {
           document.documentElement.setAttribute('data-theme', theme);
         }
+        if (sessionStorage.getItem('amlaach_void_entered') === '1' || (window.location.hash && window.location.hash.length > 1)) {
+          document.documentElement.classList.add('void-skipped');
+        }
       } catch (e) {}
     })();
   </script>
