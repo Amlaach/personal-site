@@ -115,7 +115,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="style.css?v=2.0.4">
+  <link rel="stylesheet" href="style.css?v=2.0.5">
 </head>
 <body>
 
@@ -308,6 +308,7 @@
               <button type="button" class="bp-tab active" role="tab" aria-selected="true" data-tab="pipeline" data-i18n="proj.tokTabPipeline">01 // DATA PIPELINE</button>
               <button type="button" class="bp-tab" role="tab" aria-selected="false" data-tab="crates" data-i18n="proj.tokTabCrates">02 // RUST CRATES (7)</button>
               <button type="button" class="bp-tab" role="tab" aria-selected="false" data-tab="prepress" data-i18n="proj.tokTabPrepress">03 // PRE-PRESS &amp; STORAGE</button>
+              <button type="button" class="bp-tab" role="tab" aria-selected="false" data-tab="output" data-i18n="proj.tokTabOutput">04 // OUTPUT &amp; BENCHMARKS</button>
             </div>
 
             <!-- Tab Panel 1: Pipeline & Invariants -->
@@ -347,15 +348,72 @@
               <div class="spec-triad">
                 <div class="spec-cell">
                   <span class="node-label">ISO 15930-1 (PDF/X-1a:2001)</span>
-                  <p class="node-val" data-i18n="proj.tokPre1">ייצוא ישיר לדפוס אופסט ודיגיטל עם DeviceCMYK, צבעי ספוט (Separation), סימני חיתוך ורישום, ובדיקות Preflight חיות.</p>
+                  <p class="node-val" data-i18n="proj.tokPre1">ייצוא ישיר לדפוס אופסט ודיגיטל עם <bdi dir="ltr">DeviceCMYK</bdi>, צבעי ספוט (<bdi dir="ltr">Separation</bdi>), סימני חיתוך ורישום, ובדיקות <bdi dir="ltr">Preflight</bdi> חיות.</p>
                 </div>
                 <div class="spec-cell">
                   <span class="node-label">SQLITE WAL + ZSTD .TOK</span>
-                  <p class="node-val" data-i18n="proj.tokPre2">שמירת סביבת עבודה מיידית ב-SQLite WAL וגיבוש חבילות .tok דחוסות ב-Zstandard עם מניפסט מאומת SHA-256.</p>
+                  <p class="node-val" data-i18n="proj.tokPre2">שמירת סביבת עבודה מיידית ב-<bdi dir="ltr">SQLite WAL</bdi> וגיבוש חבילות <bdi dir="ltr">.tok</bdi> דחוסות ב-<bdi dir="ltr">Zstandard</bdi> עם מניפסט מאומת <bdi dir="ltr">SHA-256</bdi>.</p>
                 </div>
                 <div class="spec-cell">
                   <span class="node-label">HARDENED ELECTRON SHELL</span>
-                  <p class="node-val" data-i18n="proj.tokPre3">מעטפת מבודדת (contextIsolation: true, sandbox: true, nodeIntegration: false) המאמתת סכמות IPC וחוסמת ניווט חיצוני.</p>
+                  <p class="node-val" data-i18n="proj.tokPre3">מעטפת מבודדת (<bdi dir="ltr">contextIsolation: true, sandbox: true, nodeIntegration: false</bdi>) המאמתת סכמות <bdi dir="ltr">IPC</bdi> וחוסמת ניווט חיצוני.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Panel 4: Output & Benchmarks -->
+            <div class="blueprint-panel" data-panel="output" hidden>
+              <div class="output-preview-grid">
+                <div class="shas-preview-card">
+                  <div class="shas-preview-header">
+                    <span data-i18n="proj.tokOutTitle">LIVE SHAS MULTI-APPARATUS PREVIEW (DTP PT)</span>
+                    <span>PDF/X-1a • 595×842pt</span>
+                  </div>
+                  <div class="shas-page-frame" aria-label="Miniaturized Talmudic multi-column layout preview">
+                    <div class="shas-crop-marks">
+                      <span>+ TRIM 0,0</span>
+                      <span>דף ב׳ ע״א • SCANLINE L-WRAP</span>
+                      <span>CMYK 0/0/0/100 +</span>
+                    </div>
+                    <div class="shas-columns">
+                      <div class="shas-col-rashi">
+                        <span class="shas-col-label">רש״י</span>
+                        מתני׳ מאימתי קורין את שמע בערבין. משעה שהכהנים נכנסים לאכול בתרומתן:
+                      </div>
+                      <div class="shas-col-gemara">
+                        <span class="shas-col-label">גמרא</span>
+                        מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בְּעַרְבִין? מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִים לֶאֱכֹל בִּתְרוּמָתָן, עַד סוֹף הָאַשְׁמוּרָה הָרִאשׁוֹנָה.
+                      </div>
+                      <div class="shas-col-tosafot">
+                        <span class="shas-col-label">תוספות</span>
+                        מאימתי תנא היכא קאי דקתני מאימתי. ותנא אקרא קאי דכתיב בשכבך ובקומך:
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bench-metrics-list">
+                  <div class="bench-metric-item">
+                    <div class="bench-metric-top">
+                      <span class="node-label" data-i18n="proj.tokBench1Lbl">DOM VIRTUALIZATION</span>
+                      <span class="bench-metric-val">3 Pages [K-1..K+1]</span>
+                    </div>
+                    <p class="bench-metric-desc" data-i18n="proj.tokBench1Desc">חלון רינדור קבוע ב-<bdi dir="ltr">DOM</bdi> ללא תלות באורך הספר (אלפי עמודים).</p>
+                  </div>
+                  <div class="bench-metric-item">
+                    <div class="bench-metric-top">
+                      <span class="node-label" data-i18n="proj.tokBench2Lbl">CARET &amp; IPC SYNC</span>
+                      <span class="bench-metric-val">120fps / TOKB</span>
+                    </div>
+                    <p class="bench-metric-desc" data-i18n="proj.tokBench2Desc">תקשורת בינארית בין תהליכים לחישוב גיאומטריית עמוד ב-<bdi dir="ltr">Rust</bdi>.</p>
+                  </div>
+                  <div class="bench-metric-item">
+                    <div class="bench-metric-top">
+                      <span class="node-label" data-i18n="proj.tokBench3Lbl">JUSTIFICATION TIERS</span>
+                      <span class="bench-metric-val">Knuth-Plass + ±2%</span>
+                    </div>
+                    <p class="bench-metric-desc" data-i18n="proj.tokBench3Desc">שייפר <bdi dir="ltr">rustybuzz GPOS</bdi> עם מדרג יישור תלת-שלבי והתרחבות אותיות.</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -401,18 +459,18 @@
               </button>
 
               <div class="unit-accordion-body is-collapsed">
-<div class="unit-specs">
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblPipeline">PIPELINE</span>
-                  <span class="node-val" data-i18n="proj.hddePipe">צנרת 7 שלבים רציפה: <bdi dir="ltr">Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation</bdi>.</span>
+                <div class="unit-specs">
+                  <div class="unit-spec-row">
+                    <span class="node-label" data-i18n="proj.lblPipeline">PIPELINE</span>
+                    <span class="node-val" data-i18n="proj.hddePipe">צנרת 7 שלבים רציפה: <bdi dir="ltr">Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation</bdi>.</span>
+                  </div>
+                  <div class="unit-spec-row">
+                    <span class="node-label" data-i18n="proj.lblMemory">MEMORY MODEL</span>
+                    <span class="node-val" data-i18n="proj.hddeMem">מערכי <bdi dir="ltr">SoARegistry</bdi> סטטיים מוקצים מראש — 0 הקצאות <bdi dir="ltr">Heap</bdi> בנתיב הריצה הקריטי ושמירה על <bdi dir="ltr">L1/L2 Cache Locality</bdi>.</span>
+                  </div>
                 </div>
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblMemory">MEMORY MODEL</span>
-                  <span class="node-val" data-i18n="proj.hddeMem">מערכי <bdi dir="ltr">SoARegistry</bdi> סטטיים מוקצים מראש — 0 הקצאות <bdi dir="ltr">Heap</bdi> בנתיב הריצה הקריטי ושמירה על <bdi dir="ltr">L1/L2 Cache Locality</bdi>.</span>
-                </div>
-              </div>
 
-              <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
+                <div class="project-diagram" id="diagram-hdde" data-diagram="hdde" aria-hidden="true"></div>
               </div>
 
               <div class="unit-footer">
@@ -456,18 +514,18 @@
               </button>
 
               <div class="unit-accordion-body is-collapsed">
-<div class="unit-specs">
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblIsolation">ISOLATION</span>
-                  <span class="node-val" data-i18n="proj.zerachPipe">חסימה מוחלטת של כונן <bdi dir="ltr">C:\</bdi>, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.</span>
+                <div class="unit-specs">
+                  <div class="unit-spec-row">
+                    <span class="node-label" data-i18n="proj.lblIsolation">ISOLATION</span>
+                    <span class="node-val" data-i18n="proj.zerachPipe">חסימה מוחלטת של כונן <bdi dir="ltr">C:\</bdi>, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.</span>
+                  </div>
+                  <div class="unit-spec-row">
+                    <span class="node-label" data-i18n="proj.lblInvariant">ALLOWLIST GUARD</span>
+                    <span class="node-val" data-i18n="proj.zerachMem">פתיחה והעתקה רק לסיומות מאושרות (<bdi dir="ltr">docx, xlsx, pdf, txt, csv, one</bdi>) ומניעת זיוף סיומת בעת שינוי שם.</span>
+                  </div>
                 </div>
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblInvariant">ALLOWLIST GUARD</span>
-                  <span class="node-val" data-i18n="proj.zerachMem">פתיחה והעתקה רק לסיומות מאושרות (<bdi dir="ltr">docx, xlsx, pdf, txt, csv, one</bdi>) ומניעת זיוף סיומת בעת שינוי שם.</span>
-                </div>
-              </div>
 
-              <div class="project-diagram" id="diagram-zerach" data-diagram="zerach" aria-hidden="true"></div>
+                <div class="project-diagram" id="diagram-zerach" data-diagram="zerach" aria-hidden="true"></div>
               </div>
 
               <div class="unit-footer">
@@ -506,18 +564,47 @@
               </button>
 
               <div class="unit-accordion-body is-collapsed">
-<div class="unit-specs">
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblPipeline">AUDIO PIPELINE</span>
-                  <span class="node-val" data-i18n="proj.jmPipe">פענוח רב-פורמטי (<bdi dir="ltr">MP3, FLAC, WAV, AAC, Opus, ALAC</bdi>) מעל <bdi dir="ltr">Symphonia</bdi> ופלט ישיר דרך <bdi dir="ltr">CPAL</bdi>.</span>
+                <div class="unit-tabs" role="tablist" aria-label="Just Music Views">
+                  <button type="button" class="unit-tab active" role="tab" aria-selected="true" data-unit-tab="arch" data-i18n="proj.jmTabArch">01 // ARCHITECTURE</button>
+                  <button type="button" class="unit-tab" role="tab" aria-selected="false" data-unit-tab="telemetry" data-i18n="proj.jmTabTelemetry">02 // AUDIO TELEMETRY</button>
                 </div>
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblMemory">MEMORY &amp; UI</span>
-                  <span class="node-val" data-i18n="proj.jmMem"><bdi dir="ltr">Ring Buffer</bdi> ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (<bdi dir="ltr">RTL/LTR</bdi>).</span>
-                </div>
-              </div>
 
-              <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
+                <div class="unit-panel active" data-unit-panel="arch">
+                  <div class="unit-specs">
+                    <div class="unit-spec-row">
+                      <span class="node-label" data-i18n="proj.lblPipeline">AUDIO PIPELINE</span>
+                      <span class="node-val" data-i18n="proj.jmPipe">פענוח רב-פורמטי (<bdi dir="ltr">MP3, FLAC, WAV, AAC, Opus, ALAC</bdi>) מעל <bdi dir="ltr">Symphonia</bdi> ופלט ישיר דרך <bdi dir="ltr">CPAL</bdi>.</span>
+                    </div>
+                    <div class="unit-spec-row">
+                      <span class="node-label" data-i18n="proj.lblMemory">MEMORY &amp; UI</span>
+                      <span class="node-val" data-i18n="proj.jmMem"><bdi dir="ltr">Ring Buffer</bdi> ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (<bdi dir="ltr">RTL/LTR</bdi>).</span>
+                    </div>
+                  </div>
+                  <div class="project-diagram" id="diagram-jm" data-diagram="jm" aria-hidden="true"></div>
+                </div>
+
+                <div class="unit-panel" data-unit-panel="telemetry" hidden>
+                  <div class="audio-telemetry-box">
+                    <div class="eq-bars" aria-label="Graphic Equalizer DSP Spectrum Preview">
+                      <span class="eq-bar" style="--bar-h: 42%"></span>
+                      <span class="eq-bar" style="--bar-h: 68%"></span>
+                      <span class="eq-bar" style="--bar-h: 85%"></span>
+                      <span class="eq-bar" style="--bar-h: 58%"></span>
+                      <span class="eq-bar" style="--bar-h: 74%"></span>
+                      <span class="eq-bar" style="--bar-h: 92%"></span>
+                      <span class="eq-bar" style="--bar-h: 64%"></span>
+                      <span class="eq-bar" style="--bar-h: 48%"></span>
+                      <span class="eq-bar" style="--bar-h: 76%"></span>
+                      <span class="eq-bar" style="--bar-h: 54%"></span>
+                    </div>
+                    <div class="audio-stats-grid">
+                      <div class="audio-stat">AUDIO HEAP ALLOCS<strong>0 B/frame</strong></div>
+                      <div class="audio-stat">RING BUFFER<strong>Lock-Free SPSC</strong></div>
+                      <div class="audio-stat">CODEC SUITE<strong>6 Lossless/Lossy</strong></div>
+                      <div class="audio-stat">UI LAYOUT<strong>Native RTL/LTR</strong></div>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <div class="unit-footer">
@@ -787,6 +874,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=2.0.4"></script>
+  <script src="app.js?v=2.0.5"></script>
 </body>
 </html>

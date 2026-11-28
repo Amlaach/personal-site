@@ -45,9 +45,6 @@
       'proj.registryMode': 'Deterministic Build',
       'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
-      'proj.forkContrib': 'Contributed to the original project:',
-      'proj.toggleSpecsShow': '+ Technical Specs & Diagram',
-      'proj.toggleSpecsHide': '− Hide Technical Specs',
       'proj.forkContrib': 'תרמתי ופיתחתי בפרויקט המקורי:',
       'proj.toggleSpecsShow': '+ פרטים טכניים ודיאגרמה',
       'proj.toggleSpecsHide': '− הסתר פרטים טכניים',
@@ -63,6 +60,14 @@
       'proj.tokTabPipeline': '01 // DATA PIPELINE',
       'proj.tokTabCrates': '02 // RUST CRATES (7)',
       'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
+      'proj.tokTabOutput': '04 // OUTPUT & BENCHMARKS',
+      'proj.tokOutTitle': 'LIVE SHAS MULTI-APPARATUS PREVIEW (DTP PT)',
+      'proj.tokBench1Lbl': 'DOM VIRTUALIZATION',
+      'proj.tokBench1Desc': 'חלון רינדור קבוע ב-<bdi dir="ltr">DOM</bdi> ללא תלות באורך הספר (אלפי עמודים).',
+      'proj.tokBench2Lbl': 'CARET & IPC SYNC',
+      'proj.tokBench2Desc': 'תקשורת בינארית בין תהליכים לחישוב גיאומטריית עמוד ב-<bdi dir="ltr">Rust</bdi>.',
+      'proj.tokBench3Lbl': 'JUSTIFICATION TIERS',
+      'proj.tokBench3Desc': 'שייפר <bdi dir="ltr">rustybuzz GPOS</bdi> עם מדרג יישור תלת-שלבי והתרחבות אותיות.',
       'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'אפס ספריות <bdi dir="ltr">Polyfill</bdi> בדפדפן (ללא <bdi dir="ltr">Paged.js/Vivliostyle</bdi>). כל גיאומטריית העמוד מחושבת ב-<bdi dir="ltr">Rust (tok-typeset)</bdi> ביחידות <bdi dir="ltr">DTP Points</bdi> ומוקרנת להיטל <bdi dir="ltr">DOM</bdi> קשיח.',
       'proj.tokInv2Lbl': 'Typographic Kernel',
@@ -71,7 +76,7 @@
       'proj.tokInv3Val': '<bdi dir="ltr">PageDomVirtualizer</bdi> שומר ב-<bdi dir="ltr">DOM</bdi> חלון פעיל של 3 עמודים בלבד (<bdi dir="ltr">[K-1, K, K+1]</bdi>), עם שכבת סמן דו-כיווני בקצב <bdi dir="ltr">120fps</bdi> ותקשורת <bdi dir="ltr">IPC</bdi> בינארית (<bdi dir="ltr">TOKB</bdi>).',
       'proj.crateCore': 'מודל <bdi dir="ltr">TDM</bdi> אי-מוטבילי, <bdi dir="ltr">ropey B-Tree Rope</bdi>, מזהי <bdi dir="ltr">ULID</bdi>, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.',
       'proj.crateTypeset': '<bdi dir="ltr">UAX #9 Bidi</bdi>, <bdi dir="ltr">MasoreticShaper</bdi>, <bdi dir="ltr">Knuth-Plass</bdi>, <bdi dir="ltr">Cassowary</bdi>, עימוד 2–4 טורים בש"ס וחיתוך <bdi dir="ltr">Scanline</bdi> לצורת <bdi dir="ltr">L</bdi>.',
-      'proj.cratePdf': 'הפקה נייטיבית (pdf-writer) של PDF/X-1a:2001, DeviceCMYK, Spot Colors, TrimBox/BleedBox וטבלאות /ToUnicode.',
+      'proj.cratePdf': 'הפקה נייטיבית (<bdi dir="ltr">pdf-writer</bdi>) של <bdi dir="ltr">PDF/X-1a:2001</bdi>, <bdi dir="ltr">DeviceCMYK</bdi>, <bdi dir="ltr">Spot Colors</bdi>, <bdi dir="ltr">TrimBox/BleedBox</bdi> וטבלאות <bdi dir="ltr">/ToUnicode</bdi>.',
       'proj.crateStorage': '<bdi dir="ltr">SQLite WAL</bdi> חסין-קריסות + אריזה אטומית לקובץ <bdi dir="ltr">.tok</bdi> בדחיסת <bdi dir="ltr">Zstandard</bdi> ואימות <bdi dir="ltr">SHA-256</bdi>.',
       'proj.cratePlugin': 'מנוע הרחבות טרנזקציונלי מוגבל משאבים (<bdi dir="ltr">Fuel / Memory / Capabilities</bdi>) לתוספי עימוד.',
       'proj.crateIpc': 'פרוטוקול תקשורת בינארי (<bdi dir="ltr">TOKB Binary Framing</bdi>) להעברת פקודות וגיאומטריה בין תהליכים.',
@@ -89,11 +94,13 @@
       'proj.zerachMem': 'פתיחה והעתקה רק לסיומות מאושרות (<bdi dir="ltr">docx, xlsx, pdf, txt, csv, one</bdi>) ומניעת זיוף סיומת בעת שינוי שם.',
 
       'proj.jmDesc': 'נגן אודיו שולחני נייטיבי ב-<bdi dir="ltr">Rust</bdi> טהור עם צנרת שמע חסרת נעילות (<bdi dir="ltr">Lock-Free</bdi>) להשהיה אפסית.',
+      'proj.jmTabArch': '01 // ARCHITECTURE',
+      'proj.jmTabTelemetry': '02 // AUDIO TELEMETRY',
       'proj.jmPipe': 'פענוח רב-פורמטי (<bdi dir="ltr">MP3, FLAC, WAV, AAC, Opus, ALAC</bdi>) מעל <bdi dir="ltr">Symphonia</bdi> ופלט ישיר דרך <bdi dir="ltr">CPAL</bdi>.',
       'proj.jmMem': '<bdi dir="ltr">Ring Buffer</bdi> ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (<bdi dir="ltr">RTL/LTR</bdi>).',
 
       'proj.handoffText': 'סיימתם לסקור את המערכות? פתחו ערוץ תקשורת ישיר לארכיטקטורה, שיתוף פעולה או משרות ליבה.',
-      'proj.handoffBtn': 'מעבר ישיר ליצירת קשר (06 / CHANNEL)',
+      'proj.handoffBtn': 'מעבר ישיר ליצירת קשר <bdi dir="ltr">(06 / CHANNEL)</bdi>',
 
       'phil.p1Title': 'חומרה קודמת לאבסטרקציה',
       'phil.p1Desc': 'אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול <bdi dir="ltr">L1/L2 Cache</bdi>, וקטוריזציה ומחיר ה-<bdi dir="ltr">Context Switching</bdi>. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.',
@@ -148,8 +155,6 @@
       'nav.tech': 'Tech Stack',
       'nav.contact': 'Contact',
       'nav.menuToggle': '☰ Menu',
-      'nav.menuClose': '✕ Fermer',
-      'nav.menuToggle': '☰ Menu',
       'nav.menuClose': '✕ Close',
 
       'intro.status': 'Available for systems engineering, performance challenges & architecture',
@@ -167,6 +172,9 @@
       'proj.registryMode': 'Deterministic Build',
       'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
+      'proj.forkContrib': 'Contributed to the original project:',
+      'proj.toggleSpecsShow': '+ Technical Specs & Diagram',
+      'proj.toggleSpecsHide': '− Hide Technical Specs',
       'proj.linkGithub': 'View Repository on GitHub',
       'proj.inquireBtn': 'Open Channel About System →',
       'proj.inquireShort': 'Direct Channel →',
@@ -179,6 +187,14 @@
       'proj.tokTabPipeline': '01 // DATA PIPELINE',
       'proj.tokTabCrates': '02 // RUST CRATES (7)',
       'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
+      'proj.tokTabOutput': '04 // OUTPUT & BENCHMARKS',
+      'proj.tokOutTitle': 'LIVE SHAS MULTI-APPARATUS PREVIEW (DTP PT)',
+      'proj.tokBench1Lbl': 'DOM VIRTUALIZATION',
+      'proj.tokBench1Desc': 'Fixed 3-page DOM rendering window regardless of book length (thousands of pages).',
+      'proj.tokBench2Lbl': 'CARET & IPC SYNC',
+      'proj.tokBench2Desc': 'Binary cross-process IPC framing for page geometry computed in Rust.',
+      'proj.tokBench3Lbl': 'JUSTIFICATION TIERS',
+      'proj.tokBench3Desc': 'rustybuzz GPOS Masoretic shaper with 3-tier justification & letter stretching.',
       'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'Zero browser polyfills (no Paged.js/Vivliostyle). All page geometry is computed in Rust (tok-typeset) in exact DTP points and projected onto a rigid DOM.',
       'proj.tokInv2Lbl': 'Typographic Kernel',
@@ -205,6 +221,8 @@
       'proj.zerachMem': 'Strict extension allowlist (docx, xlsx, pdf, txt, csv, one) for open/copy operations and anti-spoofing rename guards.',
 
       'proj.jmDesc': 'Native Pure Rust desktop audio player engineered around a lock-free, zero-allocation ring buffer pipeline.',
+      'proj.jmTabArch': '01 // ARCHITECTURE',
+      'proj.jmTabTelemetry': '02 // AUDIO TELEMETRY',
       'proj.jmPipe': 'Multi-format decoding (MP3, FLAC, WAV, AAC, Opus, ALAC) via Symphonia with direct CPAL audio output.',
       'proj.jmMem': 'Zero-allocation lock-free ring buffer in the audio thread, built-in graphic equalizer, and native RTL/LTR bidirectional UI.',
 
@@ -263,6 +281,8 @@
       'nav.experiments': 'Recherche',
       'nav.tech': 'Stack Tech',
       'nav.contact': 'Contact',
+      'nav.menuToggle': '☰ Menu',
+      'nav.menuClose': '✕ Fermer',
 
       'intro.status': 'Disponible pour missions d\'ingénierie système, performance & architecture',
       'intro.role': 'Ingénieur Logiciel • Systèmes, Algorithmes & Haute Performance',
@@ -294,6 +314,14 @@
       'proj.tokTabPipeline': '01 // PIPELINE DE DONNÉES',
       'proj.tokTabCrates': '02 // CRATES RUST (7)',
       'proj.tokTabPrepress': '03 // PRÉ-PRESSE & STOCKAGE',
+      'proj.tokTabOutput': '04 // RENDU & BENCHMARKS',
+      'proj.tokOutTitle': 'APERÇU MULTI-FLUX SHAS EN DIRECT (DTP PT)',
+      'proj.tokBench1Lbl': 'VIRTUALISATION DOM',
+      'proj.tokBench1Desc': 'Fenêtre DOM fixe de 3 pages quelle que soit la taille du livre (milliers de pages).',
+      'proj.tokBench2Lbl': 'CURSEUR & IPC',
+      'proj.tokBench2Desc': 'Protocole binaire IPC pour la géométrie calculée en Rust.',
+      'proj.tokBench3Lbl': 'JUSTIFICATION',
+      'proj.tokBench3Desc': 'Shaper rustybuzz GPOS avec justification à 3 niveaux et micro-tracking.',
       'proj.tokInv1Lbl': 'Zero Browser Layout',
       'proj.tokInv1Val': 'Zéro polyfill navigateur (sans Paged.js/Vivliostyle). Toute la géométrie est calculée en Rust (tok-typeset) en points DTP exacts.',
       'proj.tokInv2Lbl': 'Typographic Kernel',
@@ -320,6 +348,8 @@
       'proj.zerachMem': 'Liste blanche d\'extensions (docx, xlsx, pdf, txt, csv, one) et protection contre l\'usurpation d\'extension.',
 
       'proj.jmDesc': 'Lecteur audio natif en Rust pur architecturé autour d\'un ring buffer sans verrou ni allocation.',
+      'proj.jmTabArch': '01 // ARCHITECTURE',
+      'proj.jmTabTelemetry': '02 // TÉLÉMÉTRIE AUDIO',
       'proj.jmPipe': 'Décodage multi-format (MP3, FLAC, WAV, AAC, Opus, ALAC) via Symphonia et sortie directe CPAL.',
       'proj.jmMem': 'Ring Buffer zéro allocation sur le thread audio, égaliseur graphique intégré et interface bidirectionnelle RTL/LTR.',
 
@@ -703,7 +733,7 @@
     const svg = document.createElementNS(svgNS, 'svg');
     svg.setAttribute('width', '100%');
     svg.setAttribute('height', '100%');
-    svg.setAttribute('viewBox', '0 0 800 400');
+    svg.setAttribute('viewBox', '30 35 740 335');
     svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', 'AMLAACH System Map connecting domain areas to projects');
     
@@ -777,12 +807,16 @@
       
       const text = document.createElementNS(svgNS, 'text');
       text.setAttribute('x', n.x);
-      text.setAttribute('y', n.y + n.r + 17);
+      text.setAttribute('y', n.y + n.r + 15);
       text.setAttribute('text-anchor', 'middle');
       text.setAttribute('fill', 'currentColor');
-      text.setAttribute('font-size', n.isCenter ? '16px' : '13px');
+      text.setAttribute('font-size', n.isCenter ? '17px' : '14px');
       text.setAttribute('font-weight', '600');
       text.setAttribute('font-family', 'monospace');
+      text.style.paintOrder = 'stroke';
+      text.style.stroke = 'var(--bg-deep)';
+      text.style.strokeWidth = '4px';
+      text.style.strokeLinejoin = 'round';
       text.textContent = n.label;
       
       if (n.link) {
@@ -870,11 +904,15 @@
 
     const observerOptions = {
       root: null,
-      rootMargin: '-15% 0px -65% 0px',
+      rootMargin: '-25% 0px -65% 0px',
       threshold: 0
     };
 
     const observer = new IntersectionObserver((entries) => {
+      if (window.scrollY < 100) {
+        setActiveSection(sections[0].getAttribute('id'));
+        return;
+      }
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           setActiveSection(entry.target.getAttribute('id'));
@@ -886,7 +924,9 @@
 
     const lastSectionId = sections[sections.length - 1].getAttribute('id');
     window.addEventListener('scroll', () => {
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      if (window.scrollY < 100) {
+        setActiveSection(sections[0].getAttribute('id'));
+      } else if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
         setActiveSection(lastSectionId);
       }
     }, { passive: true });
@@ -940,48 +980,27 @@
       const containers = document.querySelectorAll(`.project-diagram[data-diagram="${key}"]`);
       containers.forEach(container => {
         const steps = diagrams[key];
-        const svgNS = "http://www.w3.org/2000/svg";
-        const svg = document.createElementNS(svgNS, 'svg');
-        svg.setAttribute('width', '100%');
-        svg.setAttribute('height', '40');
-        svg.setAttribute('viewBox', `0 0 ${steps.length * 120} 40`);
-        
+        const flow = document.createElement('div');
+        flow.className = 'diagram-flow';
+        flow.setAttribute('dir', 'ltr');
+
         steps.forEach((step, i) => {
-          const x = i * 120;
-          
-          const rect = document.createElementNS(svgNS, 'rect');
-          rect.setAttribute('x', x.toString());
-          rect.setAttribute('y', '5');
-          rect.setAttribute('width', '100');
-          rect.setAttribute('height', '30');
-          rect.setAttribute('fill', 'none');
-          rect.setAttribute('stroke', 'currentColor');
-          rect.setAttribute('stroke-opacity', '0.3');
-          rect.setAttribute('rx', '4');
-          
-          const text = document.createElementNS(svgNS, 'text');
-          text.setAttribute('x', (x + 50).toString());
-          text.setAttribute('y', '23');
-          text.setAttribute('text-anchor', 'middle');
-          text.setAttribute('fill', 'currentColor');
-          text.setAttribute('font-size', '10px');
-          text.setAttribute('font-family', 'monospace');
-          text.textContent = step;
-          
-          svg.appendChild(rect);
-          svg.appendChild(text);
-          
+          const node = document.createElement('span');
+          node.className = 'diagram-node';
+          node.textContent = step;
+          flow.appendChild(node);
+
           if (i < steps.length - 1) {
-            const arrow = document.createElementNS(svgNS, 'path');
-            arrow.setAttribute('d', `M ${x + 100} 20 L ${x + 115} 20 L ${x + 110} 15 M ${x + 115} 20 L ${x + 110} 25`);
-            arrow.setAttribute('fill', 'none');
-            arrow.setAttribute('stroke', 'currentColor');
-            arrow.setAttribute('stroke-opacity', '0.5');
-            svg.appendChild(arrow);
+            const arrow = document.createElement('span');
+            arrow.className = 'diagram-arrow';
+            arrow.setAttribute('aria-hidden', 'true');
+            arrow.textContent = '→';
+            flow.appendChild(arrow);
           }
         });
+
         container.innerHTML = '';
-        container.appendChild(svg);
+        container.appendChild(flow);
       });
     });
   }
@@ -1413,6 +1432,29 @@
           labelEl.setAttribute('data-i18n', key);
           labelEl.textContent = translations[currentLang][key] || labelEl.textContent;
         }
+      });
+    });
+
+    // Just Music compact unit tabs
+    document.querySelectorAll('.unit-tabs').forEach((tabGroup) => {
+      const card = tabGroup.closest('.sys-spec-unit');
+      const tabs = tabGroup.querySelectorAll('.unit-tab');
+      const panels = card ? card.querySelectorAll('.unit-panel') : [];
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-unit-tab');
+          tabs.forEach((t) => {
+            const isMatch = t === tab;
+            t.classList.toggle('active', isMatch);
+            t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          });
+          panels.forEach((panel) => {
+            const isMatch = panel.getAttribute('data-unit-panel') === target;
+            panel.classList.toggle('active', isMatch);
+            panel.hidden = !isMatch;
+          });
+        });
       });
     });
   }
