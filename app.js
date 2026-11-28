@@ -30,7 +30,7 @@
 
       'intro.status': 'זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה',
       'intro.role': 'מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה',
-      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), פורנזיקת Git והקשחת מערכות.',
+      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), אודיו בזמן אמת והקשחת מערכות.',
       'intro.ctaProjects': 'סקירת פרויקטים וקוד',
       'intro.githubLink': 'פרופיל GitHub',
 
@@ -39,17 +39,15 @@
       'void.skipLabel': 'אין לי זמן. ישר לתוצאות.',
       'void.skipSub': 'דילוג ישיר לפרויקטים וליצירת קשר',
 
-      'proj.activeCount': 'Active Systems: 05',
+      'proj.activeCount': 'Active Systems: 04',
       'proj.registryMode': 'Deterministic Build',
-      'proj.filterAll': 'ALL [05]',
+      'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'צפייה במאגר הקוד ב-GitHub',
       'proj.inquireBtn': 'פתיחת ערוץ בנושא המערכת →',
       'proj.inquireShort': 'ערוץ ישיר →',
       'proj.lblPipeline': 'PIPELINE',
       'proj.lblMemory': 'MEMORY MODEL',
-      'proj.lblEngine': 'EXHUMATION',
-      'proj.lblSecurity': 'SECURITY & CI',
       'proj.lblIsolation': 'ISOLATION',
       'proj.lblInvariant': 'ALLOWLIST GUARD',
 
@@ -77,10 +75,6 @@
       'proj.hddeDesc': 'מנוע החלטות היררכי (Hierarchical Distributed Decision Engine) מבוסס Data-Oriented Design ו-Utility AI, המוטמע במנועי משחק וסימולציות דרך C-API.',
       'proj.hddePipe': 'צנרת 7 שלבים רציפה: Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation.',
       'proj.hddeMem': 'מערכי SoARegistry סטטיים מוקצים מראש — 0 הקצאות Heap בנתיב הריצה הקריטי ושמירה על L1/L2 Cache Locality.',
-
-      'proj.unforceDesc': 'מנוע פורנזיקה, CLI ושרת MCP לחילוץ קומיטים יתומים, שחזור ענפים שנמחקו ואיתור מפתחות API שנדרסו בהיסטוריית Git.',
-      'proj.unforcePipe': 'סריקת .git/objects/ ו-Reflogs (HEAD@{...}) לשחזור קובצי .env וקומיטים אבודים אחרי git push --force או reset --hard.',
-      'proj.unforceMem': 'זיהוי סודות באנטרופיית שאנון, כספת מוצפנת (Windows DPAPI + PBKDF2), ייצוא SARIF 2.1.0 ו-109 בדיקות Pytest.',
 
       'proj.zerachDesc': 'סייר קבצים מוקשח ומבודד לעמדות מחשב ציבוריות, המבטל וקטורי תקיפה וגישה לא מורשית למערכת ההפעלה.',
       'proj.zerachPipe': 'חסימה מוחלטת של כונן C:\\, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.',
@@ -148,7 +142,7 @@
 
       'intro.status': 'Available for systems engineering, performance challenges & architecture',
       'intro.role': 'Software Engineer • Systems, Algorithms & High Performance',
-      'intro.bio': 'Building deterministic, high-performance systems in Rust, Python, and C#. Specializing in typesetting kernels, zero-allocation memory architectures, Git history forensics, and hardened system tooling.',
+      'intro.bio': 'Building deterministic, high-performance systems in Rust, Python, and C#. Specializing in typesetting kernels, zero-allocation memory architectures, real-time audio, and hardened system tooling.',
       'intro.ctaProjects': 'Explore Projects & Code',
       'intro.githubLink': 'GitHub Profile',
 
@@ -157,17 +151,15 @@
       'void.skipLabel': 'No time. Straight to results.',
       'void.skipSub': 'Skip directly to systems & contact',
 
-      'proj.activeCount': 'Active Systems: 05',
+      'proj.activeCount': 'Active Systems: 04',
       'proj.registryMode': 'Deterministic Build',
-      'proj.filterAll': 'ALL [05]',
+      'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.linkGithub': 'View Repository on GitHub',
       'proj.inquireBtn': 'Open Channel About System →',
       'proj.inquireShort': 'Direct Channel →',
       'proj.lblPipeline': 'PIPELINE',
       'proj.lblMemory': 'MEMORY MODEL',
-      'proj.lblEngine': 'EXHUMATION',
-      'proj.lblSecurity': 'SECURITY & CI',
       'proj.lblIsolation': 'ISOLATION',
       'proj.lblInvariant': 'ALLOWLIST GUARD',
 
@@ -195,10 +187,6 @@
       'proj.hddeDesc': 'Data-oriented Hierarchical Distributed Decision Engine (ECS/SoA + Utility AI) written in Rust and embeddable via a zero-overhead C-API.',
       'proj.hddePipe': '7-stage flat-array pipeline: Ingestion → Decay → A-Life Needs → Candidates → Utility → Commit → Propagation.',
       'proj.hddeMem': 'Pre-allocated static SoARegistry arrays — 0 heap allocations in the hot path with strict L1/L2 cache locality.',
-
-      'proj.unforceDesc': 'Git history forensics engine, CLI, and MCP server (JSON-RPC 2.0) to exhume dangling commits, restore deleted branches, and hunt leaked secrets.',
-      'proj.unforcePipe': 'Scans .git/objects/ and Reflogs (HEAD@{...}) to recover .env files and overwritten commits after git push --force or reset --hard.',
-      'proj.unforceMem': 'Shannon entropy secret detection, zero-knowledge vault (Windows DPAPI + PBKDF2), SARIF 2.1.0 export, and 109 Pytest tests.',
 
       'proj.zerachDesc': 'Hardened, sandboxed C#/.NET file explorer engineered for locked-down public computer stations, eliminating OS traversal vectors.',
       'proj.zerachPipe': 'Hard blocks C:\\ drive access, hidden files/folders, and protected software partitions at the explorer boundary.',
@@ -266,7 +254,7 @@
 
       'intro.status': 'Disponible pour missions d\'ingénierie système, performance & architecture',
       'intro.role': 'Ingénieur Logiciel • Systèmes, Algorithmes & Haute Performance',
-      'intro.bio': 'Conception de systèmes déterministes et haute performance en Rust, Python et C#. Spécialisé dans les moteurs de mise en page, les architectures zéro allocation, la forensique Git et les outils durcis.',
+      'intro.bio': 'Conception de systèmes déterministes et haute performance en Rust, Python et C#. Spécialisé dans les moteurs de mise en page, les architectures zéro allocation, l\'audio temps réel et les outils durcis.',
       'intro.ctaProjects': 'Explorer les projets',
       'intro.githubLink': 'Profil GitHub',
 
@@ -275,17 +263,15 @@
       'void.skipLabel': 'Pas le temps. Directement aux résultats.',
       'void.skipSub': 'Accès direct aux systèmes et au contact',
 
-      'proj.activeCount': 'Active Systems: 05',
+      'proj.activeCount': 'Active Systems: 04',
       'proj.registryMode': 'Deterministic Build',
-      'proj.filterAll': 'ALL [05]',
+      'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'ARCHITECTURE PRINCIPALE',
       'proj.linkGithub': 'Voir le dépôt sur GitHub',
       'proj.inquireBtn': 'Ouvrir un canal sur ce système →',
       'proj.inquireShort': 'Canal direct →',
       'proj.lblPipeline': 'PIPELINE',
       'proj.lblMemory': 'MODÈLE MÉMOIRE',
-      'proj.lblEngine': 'EXHUMATION',
-      'proj.lblSecurity': 'SÉCURITÉ & CI',
       'proj.lblIsolation': 'ISOLATION',
       'proj.lblInvariant': 'LISTE BLANCHE',
 
@@ -313,10 +299,6 @@
       'proj.hddeDesc': 'Moteur de décision hiérarchique orienté données (ECS/SoA + Utility AI) écrit en Rust et intégrable via C-API.',
       'proj.hddePipe': 'Pipeline plat en 7 étapes : Ingestion → Decay → A-Life Needs → Candidates → Utility → Commit → Propagation.',
       'proj.hddeMem': 'Tableaux statiques SoARegistry pré-alloués — 0 allocation sur le tas dans le chemin critique.',
-
-      'proj.unforceDesc': 'Moteur de forensique Git, CLI et serveur MCP (JSON-RPC 2.0) pour exhumer les commits orphelins et détecter les secrets.',
-      'proj.unforcePipe': 'Analyse .git/objects/ et Reflogs (HEAD@{...}) pour restaurer les fichiers .env et commits perdus après force-push.',
-      'proj.unforceMem': 'Détection par entropie de Shannon, coffre chiffré (Windows DPAPI + PBKDF2), export SARIF 2.1.0 et 109 tests Pytest.',
 
       'proj.zerachDesc': 'Explorateur de fichiers C#/.NET durci et isolé pour postes publics, éliminant les vecteurs d\'accès système.',
       'proj.zerachPipe': 'Blocage strict du lecteur C:\\, des fichiers cachés et des partitions logicielles protégées.',
@@ -694,11 +676,11 @@
       { id: 'center', label: 'AMLAACH', x: 400, y: 200, r: 12, isCenter: true },
       { id: 'sys', label: 'SYSTEMS', x: 250, y: 120, r: 8 },
       { id: 'typo', label: 'TYPOGRAPHY', x: 250, y: 280, r: 8 },
-      { id: 'sec', label: 'FORENSICS', x: 550, y: 120, r: 8 },
+      { id: 'sec', label: 'SECURITY', x: 550, y: 120, r: 8 },
       { id: 'perf', label: 'RUNTIME', x: 550, y: 280, r: 8 },
       { id: 'hdde', label: 'HDDE', x: 100, y: 80, r: 6, link: '#project-hdde' },
       { id: 'tok', label: 'TYPESETOK', x: 100, y: 320, r: 7, link: '#project-typesetok' },
-      { id: 'unforce', label: 'UNFORCE', x: 700, y: 80, r: 6, link: '#project-unforce' },
+      { id: 'zerach', label: 'ZERACH', x: 700, y: 80, r: 6, link: '#project-zerach' },
       { id: 'jm', label: 'JUST MUSIC', x: 700, y: 320, r: 6, link: '#project-jm' }
     ];
     
@@ -709,7 +691,7 @@
       { source: 'center', target: 'perf' },
       { source: 'sys', target: 'hdde' },
       { source: 'typo', target: 'tok' },
-      { source: 'sec', target: 'unforce' },
+      { source: 'sec', target: 'zerach' },
       { source: 'perf', target: 'jm' },
       { source: 'perf', target: 'sys' },
       { source: 'perf', target: 'typo' },
@@ -915,7 +897,6 @@
     const diagrams = {
       'typesetok': ['STORY_UI', 'TOKB_IPC', 'TOK-CORE', 'TOK-TYPESET', 'BOX [pt]', 'PDF/X-1a'],
       'hdde': ['INGEST', 'DECAY', 'A-LIFE', 'UTILITY', 'COMMIT', 'PROPAGATE'],
-      'unforce': ['.GIT/OBJECTS', 'REFLOG_EXHUME', 'SHANNON_ENTROPY', 'DPAPI_VAULT', 'SARIF_2.1'],
       'zerach': ['PATH_REQ', 'DRIVE_GUARD', 'ALLOWLIST_FS', 'ANTI_SPOOF', 'SAFE_IO'],
       'jm': ['SYMPHONIA', 'DECODE', 'LOCKFREE_RING', 'EQ_DSP', 'CPAL_OUT']
     };

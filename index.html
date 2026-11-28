@@ -8,7 +8,7 @@
   <title>AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI</title>
   <meta name="title" content="AMLAACH (המלאך) — Software Engineer | Systems, Algorithms & AI">
   <meta name="description" content="Personal engineering site of AMLAACH (המלאך) — software engineer specializing in Rust, zero-allocation systems, hybrid semantic search, and low-level performance optimization.">
-  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, TypesetOK, HDDE, UnForce, ForcePush-Breaker, ZerachExplorer, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, C#">
+  <meta name="keywords" content="AMLAACH, המלאך, AMLAACH GitHub, מהנדס תוכנה, TypesetOK, HDDE, ZerachExplorer, Just Music, Software Engineer, Algorithms, Systems Architecture, Zero Allocation, Rust, Python, C#">
   <meta name="author" content="AMLAACH">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#060a12">
@@ -77,14 +77,6 @@
         "programmingLanguage": "Rust",
         "description": "Zero-allocation hierarchical utility and decision engine for real-time systems",
         "codeRepository": "https://github.com/AMLAACH/HDDE-A-Zero-Allocation-Hierarchical-Utility-Architecture",
-        "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
-      },
-      {
-        "@type": "SoftwareSourceCode",
-        "name": "UnForce (ForcePush-Breaker)",
-        "programmingLanguage": "Python",
-        "description": "Git history forensics engine, dangling commit exhumation, Shannon entropy secret scanner, and MCP server",
-        "codeRepository": "https://github.com/Amlaach/forcepush-breaker",
         "author": { "@id": "https://amlaach.github.io/personal-site/#person" }
       }
     ]
@@ -225,7 +217,7 @@
             </div>
 
             <p class="bio-text" data-i18n="intro.bio">
-              בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), פורנזיקת Git והקשחת מערכות.
+              בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), אודיו בזמן אמת והקשחת מערכות.
             </p>
           </div>
 
@@ -267,14 +259,13 @@
           <div class="registry-toolbar" role="region" aria-label="System Filters">
             <div class="registry-telemetry">
               <span class="telemetry-dot" aria-hidden="true"></span>
-              <span class="telemetry-code" data-i18n="proj.activeCount">Active Systems: 05</span>
+              <span class="telemetry-code" data-i18n="proj.activeCount">Active Systems: 04</span>
               <span class="telemetry-sep">//</span>
               <span class="telemetry-mode" data-i18n="proj.registryMode">Deterministic Build</span>
             </div>
             <div class="registry-filters" role="group" aria-label="Filter systems by domain">
-              <button type="button" class="filter-chip active" data-filter="all" data-i18n="proj.filterAll">ALL [05]</button>
+              <button type="button" class="filter-chip active" data-filter="all" data-i18n="proj.filterAll">ALL [04]</button>
               <button type="button" class="filter-chip" data-filter="rust">RUST / KERNEL</button>
-              <button type="button" class="filter-chip" data-filter="forensics">FORENSICS / CLI</button>
               <button type="button" class="filter-chip" data-filter="security">SECURITY / C#</button>
             </div>
           </div>
@@ -417,54 +408,11 @@
               </div>
             </article>
 
-            <!-- SYS-03: UnForce (ForcePush-Breaker) -->
-            <article class="sys-spec-unit" id="project-unforce" data-domain="forensics">
-              <div class="unit-header">
-                <div class="unit-id-wrap">
-                  <span class="sys-id">SYS-03</span>
-                  <h3 class="unit-title">UnForce <span class="unit-sub">(ForcePush-Breaker)</span></h3>
-                </div>
-                <span class="module-cat">GIT FORENSICS</span>
-              </div>
-
-              <div class="module-tags">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">MCP JSON-RPC 2.0</span>
-                <span class="tech-tag">SARIF 2.1.0</span>
-                <span class="tech-tag">DPAPI + PBKDF2</span>
-              </div>
-
-              <p class="unit-desc" data-i18n="proj.unforceDesc">
-                מנוע פורנזיקה, CLI ושרת MCP לחילוץ קומיטים יתומים, שחזור ענפים שנמחקו ואיתור מפתחות API שנדרסו בהיסטוריית Git.
-              </p>
-
-              <div class="unit-specs">
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblEngine">EXHUMATION</span>
-                  <span class="node-val" data-i18n="proj.unforcePipe">סריקת .git/objects/ ו-Reflogs (HEAD@{...}) לשחזור קובצי .env וקומיטים אבודים אחרי git push --force או reset --hard.</span>
-                </div>
-                <div class="unit-spec-row">
-                  <span class="node-label" data-i18n="proj.lblSecurity">SECURITY &amp; CI</span>
-                  <span class="node-val" data-i18n="proj.unforceMem">זיהוי סודות באנטרופיית שאנון, כספת מוצפנת (Windows DPAPI + PBKDF2), ייצוא SARIF 2.1.0 ו-109 בדיקות Pytest.</span>
-                </div>
-              </div>
-
-              <div class="project-diagram" id="diagram-unforce" data-diagram="unforce" aria-hidden="true"></div>
-
-              <div class="unit-footer">
-                <a href="https://github.com/Amlaach/forcepush-breaker" target="_blank" rel="noopener noreferrer" class="sys-link">
-                  <span data-i18n="proj.linkGithub">צפייה במאגר הקוד ב-GitHub</span>
-                  <span class="arr" aria-hidden="true">&rarr;</span>
-                </a>
-                <button type="button" class="sys-inquire-btn" data-system="UnForce (ForcePush-Breaker)" data-i18n="proj.inquireShort">ערוץ ישיר &rarr;</button>
-              </div>
-            </article>
-
-            <!-- SYS-04: ZerachExplorer -->
+            <!-- SYS-03: ZerachExplorer -->
             <article class="sys-spec-unit" id="project-zerach" data-domain="security">
               <div class="unit-header">
                 <div class="unit-id-wrap">
-                  <span class="sys-id">SYS-04</span>
+                  <span class="sys-id">SYS-03</span>
                   <h3 class="unit-title">ZerachExplorer</h3>
                 </div>
                 <span class="module-cat">KIOSK SECURITY</span>
@@ -502,11 +450,11 @@
               </div>
             </article>
 
-            <!-- SYS-05: Just Music -->
+            <!-- SYS-04: Just Music -->
             <article class="sys-spec-unit" id="project-jm" data-domain="rust">
               <div class="unit-header">
                 <div class="unit-id-wrap">
-                  <span class="sys-id">SYS-05</span>
+                  <span class="sys-id">SYS-04</span>
                   <h3 class="unit-title">Just Music</h3>
                 </div>
                 <span class="module-cat">AUDIO ENGINE</span>
