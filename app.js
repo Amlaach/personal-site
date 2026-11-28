@@ -46,7 +46,11 @@
       'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'LEAD ARCHITECTURE',
       'proj.forkContrib': 'Contributed to the original project:',
+      'proj.toggleSpecsShow': '+ Technical Specs & Diagram',
+      'proj.toggleSpecsHide': '− Hide Technical Specs',
       'proj.forkContrib': 'תרמתי ופיתחתי בפרויקט המקורי:',
+      'proj.toggleSpecsShow': '+ פרטים טכניים ודיאגרמה',
+      'proj.toggleSpecsHide': '− הסתר פרטים טכניים',
       'proj.linkGithub': 'צפייה במאגר הקוד ב-GitHub',
       'proj.inquireBtn': 'פתיחת ערוץ בנושא המערכת →',
       'proj.inquireShort': 'ערוץ ישיר →',
@@ -276,6 +280,8 @@
       'proj.filterAll': 'ALL [04]',
       'proj.leadBadge': 'ARCHITECTURE PRINCIPALE',
       'proj.forkContrib': 'Contribution au projet original :',
+      'proj.toggleSpecsShow': '+ Détails techniques & diagramme',
+      'proj.toggleSpecsHide': '− Masquer les détails',
       'proj.linkGithub': 'Voir le dépôt sur GitHub',
       'proj.inquireBtn': 'Ouvrir un canal sur ce système →',
       'proj.inquireShort': 'Canal direct →',
@@ -445,6 +451,15 @@
       const isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
       mobileMenuBtn.textContent = translations[lang][isOpen ? 'nav.menuClose' : 'nav.menuToggle'] || mobileMenuBtn.textContent;
     }
+
+    document.querySelectorAll('.unit-specs-toggle').forEach(btn => {
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      const labelEl = btn.querySelector('[data-i18n]');
+      if (labelEl && translations[lang]) {
+        const key = isExpanded ? 'proj.toggleSpecsHide' : 'proj.toggleSpecsShow';
+        labelEl.textContent = translations[lang][key] || labelEl.textContent;
+      }
+    });
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
       const key = el.getAttribute('data-i18n-placeholder');
@@ -1374,6 +1389,27 @@
         }, 480);
       });
     }
+
+    // Mobile accordion for secondary system cards (SYS-02..SYS-04)
+    document.querySelectorAll('.unit-specs-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.sys-spec-unit');
+        const body = card ? card.querySelector('.unit-accordion-body') : null;
+        if (!body) return;
+
+        const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+        const nextExpanded = !isExpanded;
+        btn.setAttribute('aria-expanded', nextExpanded ? 'true' : 'false');
+        body.classList.toggle('is-collapsed', !nextExpanded);
+
+        const labelEl = btn.querySelector('[data-i18n]');
+        if (labelEl && translations[currentLang]) {
+          const key = nextExpanded ? 'proj.toggleSpecsHide' : 'proj.toggleSpecsShow';
+          labelEl.setAttribute('data-i18n', key);
+          labelEl.textContent = translations[currentLang][key] || labelEl.textContent;
+        }
+      });
+    });
   }
 
   // --------------------------------------------------------------------------

@@ -1278,6 +1278,39 @@ main {
   margin-bottom: var(--space-16);
 }
 
+.unit-specs-toggle {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: var(--bg-deep);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: var(--space-12);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.unit-specs-toggle:hover,
+.unit-specs-toggle[aria-expanded="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: var(--accent-subtle);
+}
+
+.unit-specs-toggle .toggle-chevron {
+  transition: transform var(--transition-fast);
+}
+
+.unit-specs-toggle[aria-expanded="true"] .toggle-chevron {
+  transform: rotate(180deg);
+}
+
 /* Fork / Original Project Attribution */
 .fork-attribution {
   display: flex;
@@ -2030,6 +2063,14 @@ main {
   .header-actions {
     width: 100%;
     justify-content: space-between;
+  }
+
+  .unit-specs-toggle {
+    display: flex;
+  }
+
+  .sys-spec-unit .unit-accordion-body.is-collapsed {
+    display: none;
   }
 
   .hero-title {
