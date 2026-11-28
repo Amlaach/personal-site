@@ -27,6 +27,8 @@
       'nav.experiments': 'מחקר',
       'nav.tech': 'טכנולוגיות',
       'nav.contact': 'צור קשר',
+      'nav.menuToggle': '☰ תפריט',
+      'nav.menuClose': '✕ סגור',
 
       'intro.status': 'זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה',
       'intro.role': 'מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה',
@@ -141,6 +143,10 @@
       'nav.experiments': 'Research',
       'nav.tech': 'Tech Stack',
       'nav.contact': 'Contact',
+      'nav.menuToggle': '☰ Menu',
+      'nav.menuClose': '✕ Fermer',
+      'nav.menuToggle': '☰ Menu',
+      'nav.menuClose': '✕ Close',
 
       'intro.status': 'Available for systems engineering, performance challenges & architecture',
       'intro.role': 'Software Engineer • Systems, Algorithms & High Performance',
@@ -433,6 +439,12 @@
         el.textContent = translations[lang][key];
       }
     });
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    if (mobileMenuBtn && translations[lang]) {
+      const isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.textContent = translations[lang][isOpen ? 'nav.menuClose' : 'nav.menuToggle'] || mobileMenuBtn.textContent;
+    }
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
       const key = el.getAttribute('data-i18n-placeholder');
@@ -1365,11 +1377,45 @@
   }
 
   // --------------------------------------------------------------------------
+  // 11.7. Collapsible Mobile Header Drawer
+  // --------------------------------------------------------------------------
+  function initMobileMenu() {
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const drawer = document.getElementById('header-drawer');
+    if (!menuBtn || !drawer) return;
+
+    function setOpen(open) {
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      drawer.classList.toggle('is-open', open);
+      if (translations[currentLang]) {
+        menuBtn.textContent = translations[currentLang][open ? 'nav.menuClose' : 'nav.menuToggle'] || menuBtn.textContent;
+      }
+    }
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+      setOpen(!isOpen);
+    });
+
+    drawer.querySelectorAll('.nav-item').forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+        setOpen(false);
+        menuBtn.focus();
+      }
+    });
+  }
+
+  // --------------------------------------------------------------------------
   // 12. Initialization
   // --------------------------------------------------------------------------
   document.addEventListener('DOMContentLoaded', () => {
     setLanguage(currentLang, false);
     initMagneticVoid();
+    initMobileMenu();
     initYear();
     setTheme(currentTheme);
     initGrid();

@@ -170,19 +170,25 @@
         <span class="brand-name">AMLAACH</span>
       </a>
 
-      <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
-        <a href="#projects" class="nav-item" data-i18n="nav.projects">פרויקטים</a>
-        <a href="#philosophy" class="nav-item" data-i18n="nav.philosophy">עקרונות ליבה</a>
-        <a href="#experiments" class="nav-item" data-i18n="nav.experiments">מחקר</a>
-        <a href="#tech" class="nav-item" data-i18n="nav.tech">טכנולוגיות</a>
-        <a href="#contact" class="nav-item" data-i18n="nav.contact">צור קשר</a>
-      </nav>
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="header-drawer" data-i18n="nav.menuToggle">
+        ☰ תפריט
+      </button>
 
-      <div class="header-actions">
-        <div class="lang-selector" id="lang-selector" role="group" aria-label="Language Selector"></div>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="החלפת ערכת נושא (בהיר/כהה)">
-          <span class="theme-icon" aria-hidden="true">◐</span>
-        </button>
+      <div class="header-drawer" id="header-drawer">
+        <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+          <a href="#projects" class="nav-item" data-i18n="nav.projects">פרויקטים</a>
+          <a href="#philosophy" class="nav-item" data-i18n="nav.philosophy">עקרונות ליבה</a>
+          <a href="#experiments" class="nav-item" data-i18n="nav.experiments">מחקר</a>
+          <a href="#tech" class="nav-item" data-i18n="nav.tech">טכנולוגיות</a>
+          <a href="#contact" class="nav-item" data-i18n="nav.contact">צור קשר</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-selector" id="lang-selector" role="group" aria-label="Language Selector"></div>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="החלפת ערכת נושא (בהיר/כהה)">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
