@@ -32,7 +32,7 @@
 
       'intro.status': 'זמין לאתגרי מערכות ליבה, ביצועי קצה וארכיטקטורה',
       'intro.role': 'מהנדס תוכנה • מערכות ליבה, אלגוריתמים וביצועי קצה',
-      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-Rust, Python ו-C#. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (Zero-Allocation), אודיו בזמן אמת והקשחת מערכות.',
+      'intro.bio': 'בונה תשתיות קוד ביצועיות ודטרמיניסטיות ב-<bdi dir="ltr">Rust</bdi>, <bdi dir="ltr">Python</bdi> ו-<bdi dir="ltr">C#</bdi>. מתמחה במנועי עימוד דטרמיניסטיים, ארכיטקטורות ללא הקצאות זיכרון (<bdi dir="ltr">Zero-Allocation</bdi>), אודיו בזמן אמת והקשחת מערכות.',
       'intro.ctaProjects': 'סקירת פרויקטים וקוד',
       'intro.githubLink': 'פרופיל GitHub',
 
@@ -59,57 +59,57 @@
       'proj.lblIsolation': 'ISOLATION',
       'proj.lblInvariant': 'ALLOWLIST GUARD',
 
-      'proj.tokDesc': 'מנוע עימוד שולחני דטרמיניסטי מקצה לקצה עבור טיפוגרפיה עברית מתקדמת, טקסט דו-כיווני (Bidi), עימוד רב-תזרימי מסונכרן ("צורת הדף" חיה) והפקת קובצי דפוס תקניים (ISO 15930-1) ללא תלות במנוע הפריסה של הדפדפן.',
+      'proj.tokDesc': 'מנוע עימוד שולחני דטרמיניסטי מקצה לקצה עבור טיפוגרפיה עברית מתקדמת, טקסט דו-כיווני (<bdi dir="ltr">Bidi</bdi>), עימוד רב-תזרימי מסונכרן ("צורת הדף" חיה) והפקת קובצי דפוס תקניים (<bdi dir="ltr">ISO 15930-1</bdi>) ללא תלות במנוע הפריסה של הדפדפן.',
       'proj.tokTabPipeline': '01 // DATA PIPELINE',
       'proj.tokTabCrates': '02 // RUST CRATES (7)',
       'proj.tokTabPrepress': '03 // PRE-PRESS & STORAGE',
       'proj.tokInv1Lbl': 'Zero Browser Layout',
-      'proj.tokInv1Val': 'אפס ספריות Polyfill בדפדפן (ללא Paged.js/Vivliostyle). כל גיאומטריית העמוד מחושבת ב-Rust (tok-typeset) ביחידות DTP Points ומוקרנת להיטל DOM קשיח.',
+      'proj.tokInv1Val': 'אפס ספריות <bdi dir="ltr">Polyfill</bdi> בדפדפן (ללא <bdi dir="ltr">Paged.js/Vivliostyle</bdi>). כל גיאומטריית העמוד מחושבת ב-<bdi dir="ltr">Rust (tok-typeset)</bdi> ביחידות <bdi dir="ltr">DTP Points</bdi> ומוקרנת להיטל <bdi dir="ltr">DOM</bdi> קשיח.',
       'proj.tokInv2Lbl': 'Typographic Kernel',
-      'proj.tokInv2Val': 'שבירת שורות גלובלית Knuth-Plass, פותר אילוצים Cassowary, שייפר מסורה (rustybuzz GPOS), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).',
+      'proj.tokInv2Val': 'שבירת שורות גלובלית <bdi dir="ltr">Knuth-Plass</bdi>, פותר אילוצים <bdi dir="ltr">Cassowary</bdi>, שייפר מסורה (<bdi dir="ltr">rustybuzz GPOS</bdi>), ומדרג יישור עברי תלת-שלבי (רווחים ← אהלתר"ם ← מיקרו-טרקינג ±2%).',
       'proj.tokInv3Lbl': 'DOM Virtualization',
-      'proj.tokInv3Val': 'PageDomVirtualizer שומר ב-DOM חלון פעיל של 3 עמודים בלבד ([K-1, K, K+1]), עם שכבת סמן דו-כיווני בקצב 120fps ותקשורת IPC בינארית (TOKB).',
-      'proj.crateCore': 'מודל TDM אי-מוטבילי, ropey B-Tree Rope, מזהי ULID, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.',
-      'proj.crateTypeset': 'UAX #9 Bidi, MasoreticShaper, Knuth-Plass, Cassowary, עימוד 2–4 טורים בש"ס וחיתוך Scanline לצורת L.',
+      'proj.tokInv3Val': '<bdi dir="ltr">PageDomVirtualizer</bdi> שומר ב-<bdi dir="ltr">DOM</bdi> חלון פעיל של 3 עמודים בלבד (<bdi dir="ltr">[K-1, K, K+1]</bdi>), עם שכבת סמן דו-כיווני בקצב <bdi dir="ltr">120fps</bdi> ותקשורת <bdi dir="ltr">IPC</bdi> בינארית (<bdi dir="ltr">TOKB</bdi>).',
+      'proj.crateCore': 'מודל <bdi dir="ltr">TDM</bdi> אי-מוטבילי, <bdi dir="ltr">ropey B-Tree Rope</bdi>, מזהי <bdi dir="ltr">ULID</bdi>, גימטריה עברית (טבלת טאבו) ונרמול ניקוד וטעמים.',
+      'proj.crateTypeset': '<bdi dir="ltr">UAX #9 Bidi</bdi>, <bdi dir="ltr">MasoreticShaper</bdi>, <bdi dir="ltr">Knuth-Plass</bdi>, <bdi dir="ltr">Cassowary</bdi>, עימוד 2–4 טורים בש"ס וחיתוך <bdi dir="ltr">Scanline</bdi> לצורת <bdi dir="ltr">L</bdi>.',
       'proj.cratePdf': 'הפקה נייטיבית (pdf-writer) של PDF/X-1a:2001, DeviceCMYK, Spot Colors, TrimBox/BleedBox וטבלאות /ToUnicode.',
-      'proj.crateStorage': 'SQLite WAL חסין-קריסות + אריזה אטומית לקובץ .tok בדחיסת Zstandard ואימות SHA-256.',
-      'proj.cratePlugin': 'מנוע הרחבות טרנזקציונלי מוגבל משאבים (Fuel / Memory / Capabilities) לתוספי עימוד.',
-      'proj.crateIpc': 'פרוטוקול תקשורת בינארי (TOKB Binary Framing) להעברת פקודות וגיאומטריה בין תהליכים.',
-      'proj.crateCli': 'בינארי ה-CLI להרצת אצווה (Batch/CI) וגשר העימוד הראשי עבור מעטפת Electron המוקשחת.',
-      'proj.tokPre1': 'ייצוא ישיר לדפוס אופסט ודיגיטל עם DeviceCMYK, צבעי ספוט (Separation), סימני חיתוך ורישום, ובדיקות Preflight חיות.',
-      'proj.tokPre2': 'שמירת סביבת עבודה מיידית ב-SQLite WAL וגיבוש חבילות .tok דחוסות ב-Zstandard עם מניפסט מאומת SHA-256.',
-      'proj.tokPre3': 'מעטפת מבודדת (contextIsolation: true, sandbox: true, nodeIntegration: false) המאמתת סכמות IPC וחוסמת ניווט חיצוני.',
+      'proj.crateStorage': '<bdi dir="ltr">SQLite WAL</bdi> חסין-קריסות + אריזה אטומית לקובץ <bdi dir="ltr">.tok</bdi> בדחיסת <bdi dir="ltr">Zstandard</bdi> ואימות <bdi dir="ltr">SHA-256</bdi>.',
+      'proj.cratePlugin': 'מנוע הרחבות טרנזקציונלי מוגבל משאבים (<bdi dir="ltr">Fuel / Memory / Capabilities</bdi>) לתוספי עימוד.',
+      'proj.crateIpc': 'פרוטוקול תקשורת בינארי (<bdi dir="ltr">TOKB Binary Framing</bdi>) להעברת פקודות וגיאומטריה בין תהליכים.',
+      'proj.crateCli': 'בינארי ה-<bdi dir="ltr">CLI</bdi> להרצת אצווה (<bdi dir="ltr">Batch/CI</bdi>) וגשר העימוד הראשי עבור מעטפת <bdi dir="ltr">Electron</bdi> המוקשחת.',
+      'proj.tokPre1': 'ייצוא ישיר לדפוס אופסט ודיגיטל עם <bdi dir="ltr">DeviceCMYK</bdi>, צבעי ספוט (<bdi dir="ltr">Separation</bdi>), סימני חיתוך ורישום, ובדיקות <bdi dir="ltr">Preflight</bdi> חיות.',
+      'proj.tokPre2': 'שמירת סביבת עבודה מיידית ב-<bdi dir="ltr">SQLite WAL</bdi> וגיבוש חבילות <bdi dir="ltr">.tok</bdi> דחוסות ב-<bdi dir="ltr">Zstandard</bdi> עם מניפסט מאומת <bdi dir="ltr">SHA-256</bdi>.',
+      'proj.tokPre3': 'מעטפת מבודדת (<bdi dir="ltr">contextIsolation: true, sandbox: true, nodeIntegration: false</bdi>) המאמתת סכמות <bdi dir="ltr">IPC</bdi> וחוסמת ניווט חיצוני.',
 
-      'proj.hddeDesc': 'מנוע החלטות היררכי (Hierarchical Distributed Decision Engine) מבוסס Data-Oriented Design ו-Utility AI, המוטמע במנועי משחק וסימולציות דרך C-API.',
-      'proj.hddePipe': 'צנרת 7 שלבים רציפה: Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation.',
-      'proj.hddeMem': 'מערכי SoARegistry סטטיים מוקצים מראש — 0 הקצאות Heap בנתיב הריצה הקריטי ושמירה על L1/L2 Cache Locality.',
+      'proj.hddeDesc': 'מנוע החלטות היררכי (<bdi dir="ltr">Hierarchical Distributed Decision Engine</bdi>) מבוסס <bdi dir="ltr">Data-Oriented Design</bdi> ו-<bdi dir="ltr">Utility AI</bdi>, המוטמע במנועי משחק וסימולציות דרך <bdi dir="ltr">C-API</bdi>.',
+      'proj.hddePipe': 'צנרת 7 שלבים רציפה: <bdi dir="ltr">Ingestion ← Decay ← A-Life Needs ← Candidates ← Utility ← Commit ← Propagation</bdi>.',
+      'proj.hddeMem': 'מערכי <bdi dir="ltr">SoARegistry</bdi> סטטיים מוקצים מראש — 0 הקצאות <bdi dir="ltr">Heap</bdi> בנתיב הריצה הקריטי ושמירה על <bdi dir="ltr">L1/L2 Cache Locality</bdi>.',
 
       'proj.zerachDesc': 'סייר קבצים מוקשח ומבודד לעמדות מחשב ציבוריות, המבטל וקטורי תקיפה וגישה לא מורשית למערכת ההפעלה.',
-      'proj.zerachPipe': 'חסימה מוחלטת של כונן C:\\, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.',
-      'proj.zerachMem': 'פתיחה והעתקה רק לסיומות מאושרות (docx, xlsx, pdf, txt, csv, one) ומניעת זיוף סיומת בעת שינוי שם.',
+      'proj.zerachPipe': 'חסימה מוחלטת של כונן <bdi dir="ltr">C:\\</bdi>, תיקיות וקבצים נסתרים ומחיצות תוכנה מוגנות ברמת הסייר.',
+      'proj.zerachMem': 'פתיחה והעתקה רק לסיומות מאושרות (<bdi dir="ltr">docx, xlsx, pdf, txt, csv, one</bdi>) ומניעת זיוף סיומת בעת שינוי שם.',
 
-      'proj.jmDesc': 'נגן אודיו שולחני נייטיבי ב-Rust טהור עם צנרת שמע חסרת נעילות (Lock-Free) להשהיה אפסית.',
-      'proj.jmPipe': 'פענוח רב-פורמטי (MP3, FLAC, WAV, AAC, Opus, ALAC) מעל Symphonia ופלט ישיר דרך CPAL.',
-      'proj.jmMem': 'Ring Buffer ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (RTL/LTR).',
+      'proj.jmDesc': 'נגן אודיו שולחני נייטיבי ב-<bdi dir="ltr">Rust</bdi> טהור עם צנרת שמע חסרת נעילות (<bdi dir="ltr">Lock-Free</bdi>) להשהיה אפסית.',
+      'proj.jmPipe': 'פענוח רב-פורמטי (<bdi dir="ltr">MP3, FLAC, WAV, AAC, Opus, ALAC</bdi>) מעל <bdi dir="ltr">Symphonia</bdi> ופלט ישיר דרך <bdi dir="ltr">CPAL</bdi>.',
+      'proj.jmMem': '<bdi dir="ltr">Ring Buffer</bdi> ללא הקצאות זיכרון בנתיב האודיו, אקולייזר גרפי מובנה ומנוע פריסה דו-כיווני (<bdi dir="ltr">RTL/LTR</bdi>).',
 
       'proj.handoffText': 'סיימתם לסקור את המערכות? פתחו ערוץ תקשורת ישיר לארכיטקטורה, שיתוף פעולה או משרות ליבה.',
       'proj.handoffBtn': 'מעבר ישיר ליצירת קשר (06 / CHANNEL)',
 
       'phil.p1Title': 'חומרה קודמת לאבסטרקציה',
-      'phil.p1Desc': 'אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול L1/L2 Cache, וקטוריזציה ומחיר ה-Context Switching. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.',
+      'phil.p1Desc': 'אני מתמקד בפרטים שקל לפספס: דפוסי גישה לזיכרון, ניצול <bdi dir="ltr">L1/L2 Cache</bdi>, וקטוריזציה ומחיר ה-<bdi dir="ltr">Context Switching</bdi>. לפני שמוסיפים שרתים או שכבות עקיפה — מבינים בדיוק היכן הקוד נעצר על החומרה הקיימת.',
       'phil.p2Title': 'דטרמיניזם וניהול זיכרון',
-      'phil.p2Desc': 'במערכות ביצועים, הקצאות ב-Heap הן חוב טכני שמביא לפיצול זיכרון והשהיות בלתי צפויות. תכנון בעזרת Arena Allocators, SoA וחוצצים רציפים מאפשר תזמון מובטח וביצועים יציבים תחת עומס.',
-      'phil.p3Title': 'פשטות רדיקלית (Zero Slop)',
+      'phil.p2Desc': 'במערכות ביצועים, הקצאות ב-<bdi dir="ltr">Heap</bdi> הן חוב טכני שמביא לפיצול זיכרון והשהיות בלתי צפויות. תכנון בעזרת <bdi dir="ltr">Arena Allocators</bdi>, <bdi dir="ltr">SoA</bdi> וחוצצים רציפים מאפשר תזמון מובטח וביצועים יציבים תחת עומס.',
+      'phil.p3Title': 'פשטות רדיקלית (<bdi dir="ltr">Zero Slop</bdi>)',
       'phil.p3Desc': 'כל תלות חיצונית וכל שכבת הפשטה חייבות להצדיק את קיומן מדי יום. קוד נקי, ממוקד ומדויק מייצר פחות שטח פנים לתקלות, קל יותר לאימות ומחזיק מעמד לאורך שנים.',
 
       'exp.t1': 'הרצת AI על מעבדי CPU',
-      'exp.i1': 'וקטוריזציית SIMD (AVX2/NEON) ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-GPU ייעודי.',
+      'exp.i1': 'וקטוריזציית <bdi dir="ltr">SIMD (AVX2/NEON)</bdi> ומבני זיכרון מותאמים להרצה מהירה של מודלי שפה מקוונטזים על מעבדים ביתיים ללא תלות ב-<bdi dir="ltr">GPU</bdi> ייעודי.',
       'exp.t2': 'רוחב פס ב-MoE',
-      'exp.i2': 'חקירת צווארי בקבוק ב-RAM בעת החלפה דינמית של משקולות מומחים ברשתות Mixture-of-Experts ואופטימיזציית Cache Locality.',
+      'exp.i2': 'חקירת צווארי בקבוק ב-<bdi dir="ltr">RAM</bdi> בעת החלפה דינמית של משקולות מומחים ברשתות <bdi dir="ltr">Mixture-of-Experts</bdi> ואופטימיזציית <bdi dir="ltr">Cache Locality</bdi>.',
       'exp.t3': 'עיצוב טקסט מסורתי ו-Bidi',
-      'exp.i3': 'שייפרים דטרמיניסטיים לעברית וטעמי מקרא (UAX #9, rustybuzz GPOS), חיתוך פוליגונים בצורת L ונרמול קנוני של ניקוד.',
+      'exp.i3': 'שייפרים דטרמיניסטיים לעברית וטעמי מקרא (<bdi dir="ltr">UAX #9, rustybuzz GPOS</bdi>), חיתוך פוליגונים בצורת <bdi dir="ltr">L</bdi> ונרמול קנוני של ניקוד.',
       'exp.t4': 'מבני נתונים ללא הקצאות',
-      'exp.i4': 'תכנון ומימוש של Arena Allocators ו-Slab Buffers ב-Rust לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (Garbage Collector).',
+      'exp.i4': 'תכנון ומימוש של <bdi dir="ltr">Arena Allocators</bdi> ו-<bdi dir="ltr">Slab Buffers</bdi> ב-<bdi dir="ltr">Rust</bdi> לפעולה דטרמיניסטית במערכות ללא מערכת איסוף זבל (<bdi dir="ltr">Garbage Collector</bdi>).',
 
       'tech.lblCore': 'שפות וליבה',
       'tech.lblSystems': 'מערכות וביצועים',
@@ -442,7 +442,12 @@
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       if (translations[lang] && translations[lang][key]) {
-        el.textContent = translations[lang][key];
+        const val = translations[lang][key];
+        if (val.indexOf('<bdi') !== -1) {
+          el.innerHTML = val;
+        } else {
+          el.textContent = val;
+        }
       }
     });
 
