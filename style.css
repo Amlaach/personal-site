@@ -2093,6 +2093,32 @@ main {
   box-shadow: 0 0 0 2px var(--accent-subtle);
 }
 
+.sys-form-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.75rem 0.95rem;
+  background-color: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.sys-form-notice-icon {
+  flex-shrink: 0;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.sys-form-notice-text {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
 .channel-sidebar {
   display: flex;
   flex-direction: column;
